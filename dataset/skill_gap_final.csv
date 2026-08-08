@@ -1,0 +1,10001 @@
+EmployeeID,CurrentSkill,ProficiencyLevel,ProjectSkillRequired,GapNumeric
+E0,Data Analysis,1,3,2
+E1,SQL,1,3,2
+E2,Excel,2,3,1
+E3,Java,3,3,0
+E4,Data Analysis,1,3,2
+E5,Python,1,4,3
+E6,Excel,2,3,1
+E7,Data Analysis,1,4,3
+E8,Python,3,4,1
+E9,Python,1,3,2
+E10,Excel,2,3,1
+E11,SQL,3,3,0
+E12,ML,1,3,2
+E13,Data Analysis,2,3,1
+E14,Java,2,4,2
+E15,Java,1,3,2
+E16,Java,3,4,1
+E17,Data Analysis,3,4,1
+E18,ML,1,3,2
+E19,ML,1,4,3
+E20,SQL,2,3,1
+E21,Data Analysis,3,3,0
+E22,ML,3,3,0
+E23,Python,3,3,0
+E24,Excel,3,3,0
+E25,ML,1,3,2
+E26,Data Analysis,3,3,0
+E27,Excel,3,3,0
+E28,SQL,2,3,1
+E29,SQL,2,3,1
+E30,ML,3,3,0
+E31,Excel,1,4,3
+E32,Java,3,3,0
+E33,Python,3,3,0
+E34,Excel,3,4,1
+E35,ML,3,4,1
+E36,Python,2,3,1
+E37,Data Analysis,2,3,1
+E38,SQL,2,3,1
+E39,Excel,1,3,2
+E40,SQL,2,3,1
+E41,ML,1,4,3
+E42,ML,1,3,2
+E43,Python,3,3,0
+E44,Excel,2,4,2
+E45,Data Analysis,1,3,2
+E46,Java,3,3,0
+E47,Data Analysis,3,3,0
+E48,SQL,2,3,1
+E49,SQL,3,3,0
+E50,Excel,2,3,1
+E51,Python,3,4,1
+E52,Excel,3,3,0
+E53,Data Analysis,1,4,3
+E54,Data Analysis,3,4,1
+E55,SQL,3,4,1
+E56,ML,2,3,1
+E57,SQL,3,3,0
+E58,Python,1,3,2
+E59,SQL,3,3,0
+E60,ML,1,3,2
+E61,Excel,3,3,0
+E62,Python,3,3,0
+E63,Python,3,4,1
+E64,ML,3,4,1
+E65,Python,3,3,0
+E66,Excel,1,4,3
+E67,Excel,1,3,2
+E68,Python,2,3,1
+E69,SQL,3,3,0
+E70,ML,1,3,2
+E71,Excel,2,3,1
+E72,Python,3,3,0
+E73,Excel,1,3,2
+E74,Data Analysis,2,3,1
+E75,SQL,3,3,0
+E76,SQL,1,4,3
+E77,ML,3,3,0
+E78,Java,1,4,3
+E79,SQL,3,3,0
+E80,Java,2,3,1
+E81,Excel,3,3,0
+E82,ML,1,3,2
+E83,Java,3,3,0
+E84,Excel,3,3,0
+E85,Data Analysis,2,3,1
+E86,ML,2,4,2
+E87,Python,2,3,1
+E88,Java,1,3,2
+E89,Data Analysis,1,3,2
+E90,Data Analysis,3,3,0
+E91,Java,3,3,0
+E92,Java,1,3,2
+E93,Java,2,3,1
+E94,Java,1,3,2
+E95,Python,2,3,1
+E96,Excel,2,4,2
+E97,SQL,3,3,0
+E98,Excel,3,3,0
+E99,Python,1,3,2
+E100,Excel,3,3,0
+E101,Python,1,3,2
+E102,Excel,2,3,1
+E103,Java,3,4,1
+E104,Excel,1,4,3
+E105,Java,2,3,1
+E106,Java,2,4,2
+E107,ML,3,3,0
+E108,Data Analysis,3,3,0
+E109,Java,1,3,2
+E110,Java,2,3,1
+E111,SQL,3,3,0
+E112,Data Analysis,1,4,3
+E113,Excel,2,3,1
+E114,Java,2,3,1
+E115,Java,3,4,1
+E116,ML,2,3,1
+E117,Excel,3,3,0
+E118,Python,1,3,2
+E119,SQL,1,3,2
+E120,SQL,3,3,0
+E121,Data Analysis,3,3,0
+E122,Python,2,3,1
+E123,Python,2,4,2
+E124,SQL,3,3,0
+E125,SQL,3,3,0
+E126,Data Analysis,1,3,2
+E127,Excel,2,3,1
+E128,Data Analysis,3,3,0
+E129,Excel,3,3,0
+E130,Python,2,4,2
+E131,Excel,3,3,0
+E132,ML,1,3,2
+E133,ML,2,3,1
+E134,Java,3,3,0
+E135,Data Analysis,1,3,2
+E136,Python,2,3,1
+E137,Python,1,4,3
+E138,SQL,3,4,1
+E139,SQL,1,3,2
+E140,SQL,3,3,0
+E141,Python,1,3,2
+E142,Data Analysis,2,3,1
+E143,ML,3,4,1
+E144,Java,3,3,0
+E145,Java,2,3,1
+E146,SQL,2,3,1
+E147,ML,2,3,1
+E148,Excel,3,3,0
+E149,Java,2,3,1
+E150,SQL,3,3,0
+E151,Python,2,3,1
+E152,Excel,1,3,2
+E153,SQL,1,3,2
+E154,Data Analysis,1,3,2
+E155,Data Analysis,2,3,1
+E156,Excel,2,3,1
+E157,SQL,3,3,0
+E158,Python,1,3,2
+E159,Data Analysis,1,3,2
+E160,ML,1,3,2
+E161,Excel,3,3,0
+E162,Excel,1,4,3
+E163,Java,1,3,2
+E164,Excel,3,4,1
+E165,Data Analysis,3,4,1
+E166,ML,1,3,2
+E167,Java,3,4,1
+E168,Java,3,3,0
+E169,Python,3,3,0
+E170,SQL,3,3,0
+E171,ML,1,3,2
+E172,Excel,3,3,0
+E173,Java,3,4,1
+E174,Data Analysis,1,4,3
+E175,Java,1,4,3
+E176,Data Analysis,3,3,0
+E177,Python,2,3,1
+E178,ML,3,3,0
+E179,Python,2,4,2
+E180,Java,2,4,2
+E181,ML,3,4,1
+E182,SQL,1,3,2
+E183,ML,3,3,0
+E184,Data Analysis,1,3,2
+E185,ML,1,4,3
+E186,ML,2,4,2
+E187,Java,3,4,1
+E188,Data Analysis,3,3,0
+E189,Java,3,3,0
+E190,Excel,2,3,1
+E191,Java,1,3,2
+E192,Java,1,3,2
+E193,Excel,2,4,2
+E194,SQL,3,3,0
+E195,Excel,2,3,1
+E196,Java,1,4,3
+E197,ML,1,3,2
+E198,Python,1,3,2
+E199,Java,1,3,2
+E200,Excel,1,3,2
+E201,SQL,1,3,2
+E202,Java,1,3,2
+E203,SQL,2,3,1
+E204,SQL,1,3,2
+E205,ML,2,3,1
+E206,ML,1,3,2
+E207,Python,1,3,2
+E208,Python,2,3,1
+E209,Java,3,4,1
+E210,Data Analysis,1,3,2
+E211,Data Analysis,1,3,2
+E212,Data Analysis,3,3,0
+E213,Java,2,4,2
+E214,ML,3,3,0
+E215,SQL,1,3,2
+E216,Java,2,3,1
+E217,Excel,3,3,0
+E218,Python,3,4,1
+E219,ML,3,3,0
+E220,Java,2,3,1
+E221,ML,3,3,0
+E222,SQL,1,3,2
+E223,Data Analysis,1,4,3
+E224,Python,3,3,0
+E225,Python,2,3,1
+E226,Java,3,3,0
+E227,Excel,1,3,2
+E228,Data Analysis,1,3,2
+E229,Data Analysis,1,3,2
+E230,Data Analysis,1,3,2
+E231,Data Analysis,1,3,2
+E232,SQL,1,3,2
+E233,SQL,2,3,1
+E234,ML,2,3,1
+E235,SQL,1,3,2
+E236,Python,3,3,0
+E237,Java,2,4,2
+E238,Data Analysis,2,3,1
+E239,Excel,3,3,0
+E240,Excel,3,3,0
+E241,ML,1,3,2
+E242,Python,1,3,2
+E243,Data Analysis,1,3,2
+E244,SQL,3,4,1
+E245,Excel,1,3,2
+E246,Excel,3,3,0
+E247,Excel,2,3,1
+E248,SQL,3,3,0
+E249,Data Analysis,2,3,1
+E250,ML,2,3,1
+E251,Java,3,3,0
+E252,Excel,3,3,0
+E253,SQL,3,3,0
+E254,ML,1,3,2
+E255,Java,3,4,1
+E256,Java,1,3,2
+E257,Data Analysis,1,3,2
+E258,Java,2,4,2
+E259,Java,1,3,2
+E260,Excel,2,3,1
+E261,Python,2,4,2
+E262,Excel,1,3,2
+E263,Python,3,3,0
+E264,Java,1,3,2
+E265,Python,1,3,2
+E266,Python,2,3,1
+E267,ML,1,3,2
+E268,ML,2,3,1
+E269,SQL,1,3,2
+E270,SQL,3,3,0
+E271,ML,1,4,3
+E272,Data Analysis,3,3,0
+E273,Data Analysis,2,3,1
+E274,SQL,1,3,2
+E275,Data Analysis,2,3,1
+E276,Python,1,3,2
+E277,Data Analysis,3,3,0
+E278,Excel,3,3,0
+E279,ML,2,3,1
+E280,Java,3,3,0
+E281,ML,1,3,2
+E282,Excel,2,4,2
+E283,Python,1,3,2
+E284,SQL,2,3,1
+E285,Excel,3,4,1
+E286,Excel,3,3,0
+E287,Excel,1,3,2
+E288,Data Analysis,1,3,2
+E289,ML,2,3,1
+E290,Excel,3,3,0
+E291,Java,3,3,0
+E292,SQL,2,3,1
+E293,Java,1,3,2
+E294,SQL,2,3,1
+E295,Data Analysis,1,3,2
+E296,Excel,2,4,2
+E297,ML,3,3,0
+E298,Java,3,3,0
+E299,Java,3,4,1
+E300,Java,3,3,0
+E301,Excel,1,4,3
+E302,Data Analysis,2,3,1
+E303,ML,2,3,1
+E304,Data Analysis,1,3,2
+E305,Python,3,3,0
+E306,ML,2,3,1
+E307,Data Analysis,2,4,2
+E308,Python,2,3,1
+E309,Python,3,3,0
+E310,SQL,2,3,1
+E311,SQL,2,4,2
+E312,ML,1,3,2
+E313,Python,2,3,1
+E314,Python,3,3,0
+E315,SQL,2,3,1
+E316,Data Analysis,3,3,0
+E317,Data Analysis,3,4,1
+E318,Python,2,4,2
+E319,Python,3,4,1
+E320,Python,2,4,2
+E321,Python,1,4,3
+E322,ML,3,3,0
+E323,ML,2,3,1
+E324,Data Analysis,2,4,2
+E325,Data Analysis,2,3,1
+E326,Java,1,3,2
+E327,Data Analysis,1,3,2
+E328,Excel,2,4,2
+E329,Excel,2,4,2
+E330,Data Analysis,2,3,1
+E331,Java,1,3,2
+E332,SQL,3,4,1
+E333,ML,1,3,2
+E334,ML,1,3,2
+E335,Python,1,4,3
+E336,Data Analysis,3,3,0
+E337,ML,3,3,0
+E338,Data Analysis,3,4,1
+E339,Data Analysis,3,3,0
+E340,Excel,3,3,0
+E341,SQL,3,4,1
+E342,Excel,3,3,0
+E343,Python,2,3,1
+E344,ML,1,3,2
+E345,ML,2,3,1
+E346,Data Analysis,3,3,0
+E347,ML,1,3,2
+E348,Data Analysis,1,4,3
+E349,SQL,1,4,3
+E350,ML,2,3,1
+E351,ML,3,3,0
+E352,Java,3,4,1
+E353,Java,2,3,1
+E354,Java,1,3,2
+E355,Excel,1,4,3
+E356,ML,2,4,2
+E357,Python,2,4,2
+E358,Excel,1,3,2
+E359,Excel,3,3,0
+E360,Excel,1,4,3
+E361,Python,3,3,0
+E362,ML,2,3,1
+E363,Data Analysis,2,3,1
+E364,Excel,1,3,2
+E365,Excel,1,3,2
+E366,Python,1,4,3
+E367,Java,2,3,1
+E368,Excel,3,4,1
+E369,Python,2,3,1
+E370,ML,3,3,0
+E371,Data Analysis,2,4,2
+E372,Data Analysis,1,3,2
+E373,Java,3,3,0
+E374,Data Analysis,1,3,2
+E375,Java,3,3,0
+E376,Python,3,3,0
+E377,Python,1,4,3
+E378,Data Analysis,3,3,0
+E379,Java,2,3,1
+E380,Excel,3,3,0
+E381,Java,1,3,2
+E382,Data Analysis,3,3,0
+E383,ML,2,3,1
+E384,Java,3,3,0
+E385,Excel,2,3,1
+E386,ML,3,3,0
+E387,Excel,2,3,1
+E388,SQL,2,3,1
+E389,Java,2,4,2
+E390,ML,3,3,0
+E391,Java,1,3,2
+E392,ML,2,4,2
+E393,ML,2,3,1
+E394,SQL,2,3,1
+E395,Java,2,3,1
+E396,Java,2,4,2
+E397,Excel,1,3,2
+E398,ML,3,4,1
+E399,Data Analysis,2,3,1
+E400,Python,3,4,1
+E401,ML,1,3,2
+E402,Data Analysis,1,3,2
+E403,Excel,2,3,1
+E404,Data Analysis,1,4,3
+E405,Excel,1,4,3
+E406,Data Analysis,2,3,1
+E407,Data Analysis,1,4,3
+E408,Java,3,3,0
+E409,Data Analysis,2,3,1
+E410,Data Analysis,1,3,2
+E411,SQL,3,3,0
+E412,ML,1,3,2
+E413,SQL,1,3,2
+E414,Excel,3,3,0
+E415,ML,1,3,2
+E416,Java,3,3,0
+E417,Data Analysis,3,3,0
+E418,Excel,3,3,0
+E419,Excel,2,3,1
+E420,Python,3,3,0
+E421,Excel,3,3,0
+E422,Excel,1,3,2
+E423,Python,3,3,0
+E424,Java,3,4,1
+E425,ML,1,3,2
+E426,Python,1,4,3
+E427,Java,2,3,1
+E428,ML,3,3,0
+E429,Data Analysis,1,3,2
+E430,Excel,2,3,1
+E431,Python,3,3,0
+E432,Data Analysis,2,3,1
+E433,Excel,2,3,1
+E434,SQL,1,4,3
+E435,Java,1,3,2
+E436,Data Analysis,2,4,2
+E437,SQL,2,3,1
+E438,Python,1,3,2
+E439,Data Analysis,3,4,1
+E440,Data Analysis,1,3,2
+E441,Java,1,3,2
+E442,Python,2,3,1
+E443,Python,3,3,0
+E444,Data Analysis,3,3,0
+E445,ML,3,3,0
+E446,SQL,2,4,2
+E447,Data Analysis,3,3,0
+E448,Java,3,3,0
+E449,Java,3,4,1
+E450,Java,2,3,1
+E451,Python,2,3,1
+E452,Excel,2,3,1
+E453,SQL,1,3,2
+E454,Data Analysis,1,4,3
+E455,SQL,2,3,1
+E456,Java,2,3,1
+E457,ML,2,4,2
+E458,Excel,3,4,1
+E459,Excel,2,4,2
+E460,SQL,2,3,1
+E461,Data Analysis,1,3,2
+E462,Excel,3,3,0
+E463,Excel,1,4,3
+E464,Data Analysis,2,4,2
+E465,SQL,3,3,0
+E466,ML,2,3,1
+E467,Java,2,4,2
+E468,SQL,2,3,1
+E469,Data Analysis,1,3,2
+E470,Excel,2,4,2
+E471,SQL,2,3,1
+E472,Excel,2,4,2
+E473,SQL,3,4,1
+E474,ML,1,4,3
+E475,Excel,3,3,0
+E476,Java,3,3,0
+E477,Python,3,4,1
+E478,Excel,3,3,0
+E479,SQL,3,4,1
+E480,Java,1,3,2
+E481,Data Analysis,1,3,2
+E482,Python,1,3,2
+E483,Excel,3,3,0
+E484,Data Analysis,1,3,2
+E485,SQL,3,3,0
+E486,Data Analysis,3,3,0
+E487,ML,1,3,2
+E488,Data Analysis,2,3,1
+E489,Data Analysis,1,3,2
+E490,Excel,2,4,2
+E491,ML,2,3,1
+E492,Python,2,3,1
+E493,Python,2,3,1
+E494,Python,2,3,1
+E495,Data Analysis,3,4,1
+E496,Python,1,3,2
+E497,Data Analysis,1,3,2
+E498,Java,1,3,2
+E499,Excel,3,3,0
+E500,ML,1,3,2
+E501,Data Analysis,3,3,0
+E502,Excel,3,4,1
+E503,Python,2,4,2
+E504,Data Analysis,2,3,1
+E505,Java,3,3,0
+E506,Excel,2,3,1
+E507,Excel,3,3,0
+E508,SQL,3,3,0
+E509,Data Analysis,3,3,0
+E510,ML,3,3,0
+E511,ML,2,3,1
+E512,SQL,3,3,0
+E513,ML,2,4,2
+E514,Java,1,4,3
+E515,Data Analysis,1,3,2
+E516,Data Analysis,3,3,0
+E517,Excel,2,3,1
+E518,Python,1,3,2
+E519,ML,3,3,0
+E520,Python,3,3,0
+E521,ML,2,4,2
+E522,Data Analysis,1,3,2
+E523,Java,3,4,1
+E524,Excel,3,3,0
+E525,Data Analysis,3,3,0
+E526,Java,3,3,0
+E527,Excel,1,3,2
+E528,ML,3,3,0
+E529,Python,3,3,0
+E530,ML,2,3,1
+E531,SQL,1,4,3
+E532,SQL,2,4,2
+E533,ML,1,4,3
+E534,ML,3,3,0
+E535,Excel,3,3,0
+E536,Python,2,3,1
+E537,SQL,2,3,1
+E538,ML,2,3,1
+E539,ML,2,3,1
+E540,Java,2,3,1
+E541,ML,1,3,2
+E542,Excel,2,3,1
+E543,ML,1,3,2
+E544,Python,2,3,1
+E545,Excel,2,3,1
+E546,ML,1,4,3
+E547,SQL,3,3,0
+E548,Data Analysis,2,3,1
+E549,Python,3,4,1
+E550,Java,1,3,2
+E551,SQL,3,4,1
+E552,Java,1,3,2
+E553,Data Analysis,3,3,0
+E554,SQL,2,3,1
+E555,SQL,3,3,0
+E556,SQL,3,3,0
+E557,Excel,2,3,1
+E558,SQL,1,3,2
+E559,ML,2,3,1
+E560,Data Analysis,1,4,3
+E561,Data Analysis,2,3,1
+E562,ML,1,3,2
+E563,ML,2,3,1
+E564,Java,2,4,2
+E565,SQL,3,3,0
+E566,Data Analysis,1,4,3
+E567,Java,1,3,2
+E568,Java,2,3,1
+E569,SQL,2,3,1
+E570,ML,3,4,1
+E571,ML,3,3,0
+E572,ML,1,3,2
+E573,ML,2,3,1
+E574,SQL,2,3,1
+E575,Data Analysis,3,4,1
+E576,Excel,2,3,1
+E577,Python,3,3,0
+E578,ML,1,3,2
+E579,Excel,1,3,2
+E580,Data Analysis,3,4,1
+E581,Data Analysis,3,3,0
+E582,SQL,2,3,1
+E583,Excel,1,3,2
+E584,Python,2,4,2
+E585,SQL,3,3,0
+E586,Python,2,4,2
+E587,ML,2,3,1
+E588,SQL,3,3,0
+E589,Python,3,4,1
+E590,SQL,3,3,0
+E591,Data Analysis,1,3,2
+E592,Java,3,3,0
+E593,ML,1,4,3
+E594,Excel,3,3,0
+E595,Java,2,3,1
+E596,Java,2,3,1
+E597,SQL,1,3,2
+E598,SQL,3,3,0
+E599,Java,1,3,2
+E600,Python,1,3,2
+E601,Data Analysis,3,4,1
+E602,Excel,1,4,3
+E603,Excel,2,3,1
+E604,SQL,3,4,1
+E605,ML,1,4,3
+E606,Data Analysis,3,3,0
+E607,Java,3,3,0
+E608,ML,3,3,0
+E609,Java,2,4,2
+E610,SQL,2,3,1
+E611,SQL,3,3,0
+E612,Data Analysis,1,4,3
+E613,Data Analysis,1,3,2
+E614,Excel,3,4,1
+E615,Java,2,4,2
+E616,ML,3,3,0
+E617,SQL,3,4,1
+E618,Java,3,4,1
+E619,Excel,1,3,2
+E620,Java,1,3,2
+E621,Data Analysis,3,3,0
+E622,SQL,1,4,3
+E623,ML,2,3,1
+E624,Data Analysis,1,3,2
+E625,SQL,3,3,0
+E626,ML,3,4,1
+E627,Java,1,3,2
+E628,Excel,1,3,2
+E629,ML,1,3,2
+E630,ML,2,3,1
+E631,Excel,1,3,2
+E632,Data Analysis,1,3,2
+E633,ML,1,3,2
+E634,Excel,1,4,3
+E635,Python,3,4,1
+E636,SQL,1,3,2
+E637,Java,3,4,1
+E638,Data Analysis,3,4,1
+E639,Excel,3,3,0
+E640,ML,2,3,1
+E641,Data Analysis,2,3,1
+E642,Java,2,3,1
+E643,Java,2,3,1
+E644,Data Analysis,1,3,2
+E645,ML,1,4,3
+E646,ML,2,3,1
+E647,SQL,1,4,3
+E648,Java,3,4,1
+E649,ML,3,3,0
+E650,ML,3,4,1
+E651,Python,3,3,0
+E652,SQL,2,3,1
+E653,Excel,2,4,2
+E654,SQL,1,3,2
+E655,Java,1,3,2
+E656,ML,3,3,0
+E657,Java,3,4,1
+E658,ML,2,3,1
+E659,Excel,1,3,2
+E660,SQL,2,4,2
+E661,SQL,1,3,2
+E662,Java,1,4,3
+E663,ML,1,3,2
+E664,Excel,1,3,2
+E665,Java,3,3,0
+E666,ML,3,4,1
+E667,Excel,2,3,1
+E668,Java,3,3,0
+E669,Python,2,3,1
+E670,SQL,1,3,2
+E671,SQL,3,3,0
+E672,Java,1,3,2
+E673,Data Analysis,2,3,1
+E674,Data Analysis,2,3,1
+E675,Data Analysis,2,3,1
+E676,ML,3,3,0
+E677,SQL,1,4,3
+E678,Python,2,4,2
+E679,SQL,1,4,3
+E680,Excel,2,3,1
+E681,Java,1,3,2
+E682,Data Analysis,3,4,1
+E683,Excel,1,3,2
+E684,Excel,1,3,2
+E685,Excel,3,3,0
+E686,Python,2,3,1
+E687,Data Analysis,2,3,1
+E688,SQL,3,3,0
+E689,Java,3,3,0
+E690,Excel,2,3,1
+E691,Java,1,3,2
+E692,Excel,2,4,2
+E693,SQL,1,3,2
+E694,ML,3,3,0
+E695,Python,2,3,1
+E696,Data Analysis,2,3,1
+E697,ML,1,3,2
+E698,SQL,1,4,3
+E699,Python,3,3,0
+E700,Python,1,4,3
+E701,SQL,2,3,1
+E702,Excel,3,4,1
+E703,SQL,1,4,3
+E704,Data Analysis,1,3,2
+E705,Python,1,3,2
+E706,Python,1,3,2
+E707,ML,2,3,1
+E708,ML,2,3,1
+E709,Python,3,3,0
+E710,ML,3,3,0
+E711,SQL,2,3,1
+E712,Python,1,3,2
+E713,Java,1,4,3
+E714,Java,3,3,0
+E715,SQL,3,3,0
+E716,SQL,2,3,1
+E717,SQL,1,3,2
+E718,Java,1,3,2
+E719,Java,2,3,1
+E720,Excel,3,4,1
+E721,SQL,1,4,3
+E722,Excel,3,4,1
+E723,Python,3,3,0
+E724,SQL,3,3,0
+E725,Java,2,4,2
+E726,ML,1,3,2
+E727,Java,2,3,1
+E728,Data Analysis,1,3,2
+E729,Java,2,3,1
+E730,ML,1,3,2
+E731,Java,2,3,1
+E732,Data Analysis,2,3,1
+E733,ML,1,3,2
+E734,ML,1,3,2
+E735,Data Analysis,1,4,3
+E736,Java,3,4,1
+E737,Excel,3,4,1
+E738,Python,2,3,1
+E739,Excel,3,3,0
+E740,Data Analysis,1,4,3
+E741,Java,3,3,0
+E742,Python,3,3,0
+E743,Data Analysis,1,3,2
+E744,Java,1,3,2
+E745,Java,3,3,0
+E746,SQL,2,3,1
+E747,SQL,1,3,2
+E748,Python,1,3,2
+E749,Data Analysis,3,3,0
+E750,SQL,1,3,2
+E751,Data Analysis,2,3,1
+E752,ML,3,3,0
+E753,Excel,2,3,1
+E754,Java,2,4,2
+E755,Excel,3,4,1
+E756,Excel,1,3,2
+E757,Data Analysis,1,3,2
+E758,Data Analysis,2,3,1
+E759,SQL,1,3,2
+E760,Data Analysis,1,3,2
+E761,Excel,2,3,1
+E762,Java,1,3,2
+E763,Python,3,3,0
+E764,SQL,1,3,2
+E765,SQL,2,3,1
+E766,Java,2,3,1
+E767,ML,1,3,2
+E768,Excel,2,4,2
+E769,Data Analysis,2,3,1
+E770,Excel,3,3,0
+E771,ML,1,3,2
+E772,Data Analysis,1,3,2
+E773,Java,2,3,1
+E774,Java,2,3,1
+E775,Excel,2,4,2
+E776,Data Analysis,3,3,0
+E777,Java,3,4,1
+E778,Java,3,3,0
+E779,SQL,2,3,1
+E780,Python,3,4,1
+E781,Excel,1,3,2
+E782,Excel,2,4,2
+E783,Excel,2,4,2
+E784,Data Analysis,3,3,0
+E785,Excel,2,3,1
+E786,Data Analysis,3,3,0
+E787,Python,1,3,2
+E788,Excel,2,3,1
+E789,Java,2,3,1
+E790,Python,1,4,3
+E791,Excel,1,3,2
+E792,Data Analysis,3,3,0
+E793,Data Analysis,1,3,2
+E794,Excel,3,4,1
+E795,Java,2,4,2
+E796,Data Analysis,2,3,1
+E797,SQL,3,3,0
+E798,Data Analysis,1,3,2
+E799,ML,3,3,0
+E800,SQL,3,3,0
+E801,ML,1,3,2
+E802,Data Analysis,1,4,3
+E803,ML,3,3,0
+E804,Java,1,3,2
+E805,Excel,2,3,1
+E806,Python,2,3,1
+E807,Java,3,3,0
+E808,Python,3,3,0
+E809,Java,2,3,1
+E810,ML,3,4,1
+E811,ML,2,4,2
+E812,Excel,1,4,3
+E813,Java,2,3,1
+E814,Python,2,3,1
+E815,SQL,3,3,0
+E816,ML,1,4,3
+E817,Data Analysis,3,3,0
+E818,Excel,3,3,0
+E819,Data Analysis,2,4,2
+E820,SQL,1,4,3
+E821,Data Analysis,1,3,2
+E822,SQL,2,4,2
+E823,Java,3,3,0
+E824,Java,3,3,0
+E825,Excel,1,3,2
+E826,Python,3,3,0
+E827,SQL,3,4,1
+E828,Python,2,3,1
+E829,Data Analysis,1,3,2
+E830,Data Analysis,3,3,0
+E831,Data Analysis,2,3,1
+E832,Data Analysis,3,3,0
+E833,Data Analysis,1,4,3
+E834,ML,2,3,1
+E835,ML,1,4,3
+E836,SQL,2,3,1
+E837,Java,1,4,3
+E838,Excel,1,4,3
+E839,SQL,2,3,1
+E840,Java,1,3,2
+E841,Data Analysis,1,4,3
+E842,Data Analysis,3,3,0
+E843,ML,1,3,2
+E844,Python,2,3,1
+E845,Java,3,4,1
+E846,Java,1,3,2
+E847,ML,1,3,2
+E848,SQL,2,4,2
+E849,Python,2,3,1
+E850,Excel,1,3,2
+E851,Python,1,3,2
+E852,Python,2,3,1
+E853,Excel,1,3,2
+E854,Data Analysis,3,3,0
+E855,SQL,3,3,0
+E856,Python,3,4,1
+E857,SQL,3,3,0
+E858,ML,3,3,0
+E859,Java,1,3,2
+E860,Java,2,3,1
+E861,Data Analysis,3,4,1
+E862,ML,3,4,1
+E863,Java,2,3,1
+E864,SQL,3,3,0
+E865,Python,3,3,0
+E866,SQL,2,4,2
+E867,SQL,1,3,2
+E868,ML,3,3,0
+E869,SQL,1,3,2
+E870,SQL,3,3,0
+E871,SQL,1,4,3
+E872,Excel,1,4,3
+E873,Python,3,3,0
+E874,Python,2,3,1
+E875,Excel,2,3,1
+E876,Java,3,3,0
+E877,SQL,1,3,2
+E878,Data Analysis,1,3,2
+E879,Python,3,3,0
+E880,Python,1,3,2
+E881,Excel,3,4,1
+E882,Data Analysis,2,3,1
+E883,ML,1,3,2
+E884,SQL,3,3,0
+E885,SQL,3,3,0
+E886,Data Analysis,1,3,2
+E887,Excel,3,4,1
+E888,Excel,2,3,1
+E889,Java,1,3,2
+E890,Excel,3,3,0
+E891,Python,1,4,3
+E892,Java,3,3,0
+E893,Python,2,3,1
+E894,Excel,3,3,0
+E895,ML,2,3,1
+E896,Java,3,3,0
+E897,Excel,3,3,0
+E898,Java,2,3,1
+E899,Data Analysis,2,3,1
+E900,Data Analysis,3,3,0
+E901,Excel,3,3,0
+E902,Excel,1,4,3
+E903,Data Analysis,1,3,2
+E904,Data Analysis,3,3,0
+E905,Java,1,3,2
+E906,Java,2,3,1
+E907,Python,2,4,2
+E908,Python,3,4,1
+E909,Data Analysis,3,3,0
+E910,SQL,2,3,1
+E911,Python,1,3,2
+E912,ML,2,3,1
+E913,ML,1,3,2
+E914,Python,3,3,0
+E915,Data Analysis,2,3,1
+E916,Java,2,4,2
+E917,Python,3,3,0
+E918,Data Analysis,2,4,2
+E919,Python,3,3,0
+E920,Data Analysis,3,3,0
+E921,SQL,1,4,3
+E922,Python,2,3,1
+E923,Java,1,4,3
+E924,ML,3,3,0
+E925,Excel,3,3,0
+E926,ML,1,3,2
+E927,Python,1,3,2
+E928,SQL,2,4,2
+E929,Python,3,3,0
+E930,ML,3,3,0
+E931,Python,2,3,1
+E932,Excel,3,3,0
+E933,Java,3,3,0
+E934,Python,1,3,2
+E935,SQL,2,4,2
+E936,ML,1,3,2
+E937,SQL,1,4,3
+E938,Python,2,3,1
+E939,Python,2,3,1
+E940,Data Analysis,1,4,3
+E941,Data Analysis,1,3,2
+E942,Excel,2,4,2
+E943,Java,1,3,2
+E944,ML,3,4,1
+E945,Excel,1,3,2
+E946,ML,2,3,1
+E947,Excel,2,3,1
+E948,Java,3,3,0
+E949,Python,1,4,3
+E950,SQL,3,3,0
+E951,Data Analysis,3,4,1
+E952,Java,1,3,2
+E953,Python,2,3,1
+E954,SQL,1,3,2
+E955,Python,2,3,1
+E956,SQL,3,3,0
+E957,Java,1,3,2
+E958,Excel,1,3,2
+E959,Excel,3,4,1
+E960,Python,3,3,0
+E961,ML,3,3,0
+E962,SQL,1,4,3
+E963,ML,1,3,2
+E964,Excel,1,3,2
+E965,Data Analysis,3,3,0
+E966,Data Analysis,2,3,1
+E967,Data Analysis,3,4,1
+E968,Excel,1,3,2
+E969,Java,3,3,0
+E970,Python,1,3,2
+E971,Data Analysis,3,3,0
+E972,Excel,3,3,0
+E973,Data Analysis,3,4,1
+E974,ML,1,3,2
+E975,Python,3,4,1
+E976,Data Analysis,1,4,3
+E977,Excel,3,3,0
+E978,Python,1,3,2
+E979,Data Analysis,1,3,2
+E980,SQL,1,3,2
+E981,ML,3,4,1
+E982,SQL,2,3,1
+E983,SQL,3,3,0
+E984,Java,2,3,1
+E985,Excel,2,3,1
+E986,Python,2,3,1
+E987,ML,3,3,0
+E988,Excel,1,4,3
+E989,Java,1,3,2
+E990,Java,1,3,2
+E991,Java,1,3,2
+E992,ML,3,3,0
+E993,Excel,2,3,1
+E994,Excel,3,3,0
+E995,SQL,3,4,1
+E996,SQL,1,3,2
+E997,SQL,3,3,0
+E998,Excel,2,3,1
+E999,Python,2,4,2
+E1000,Java,2,3,1
+E1001,ML,2,3,1
+E1002,Excel,3,3,0
+E1003,Java,3,3,0
+E1004,Python,1,3,2
+E1005,Python,1,3,2
+E1006,SQL,3,4,1
+E1007,Excel,1,3,2
+E1008,Excel,2,3,1
+E1009,Data Analysis,2,3,1
+E1010,Python,3,4,1
+E1011,Python,2,3,1
+E1012,ML,2,4,2
+E1013,Python,1,3,2
+E1014,SQL,1,3,2
+E1015,Java,3,3,0
+E1016,Data Analysis,1,3,2
+E1017,Python,3,4,1
+E1018,Excel,1,4,3
+E1019,Java,3,4,1
+E1020,Java,2,3,1
+E1021,Data Analysis,2,3,1
+E1022,ML,2,3,1
+E1023,SQL,2,3,1
+E1024,SQL,3,3,0
+E1025,Data Analysis,2,3,1
+E1026,Excel,3,3,0
+E1027,ML,1,3,2
+E1028,Python,1,3,2
+E1029,ML,3,3,0
+E1030,Excel,2,4,2
+E1031,ML,1,3,2
+E1032,ML,2,4,2
+E1033,Java,1,4,3
+E1034,ML,1,3,2
+E1035,SQL,3,3,0
+E1036,SQL,3,3,0
+E1037,Excel,1,3,2
+E1038,ML,2,3,1
+E1039,Excel,3,3,0
+E1040,SQL,1,4,3
+E1041,SQL,1,3,2
+E1042,ML,2,3,1
+E1043,Python,3,3,0
+E1044,Java,2,3,1
+E1045,Python,1,3,2
+E1046,Java,2,3,1
+E1047,Data Analysis,1,3,2
+E1048,SQL,1,3,2
+E1049,Python,2,4,2
+E1050,ML,1,3,2
+E1051,Python,2,4,2
+E1052,Data Analysis,2,3,1
+E1053,SQL,3,4,1
+E1054,Excel,3,3,0
+E1055,ML,1,3,2
+E1056,Python,1,4,3
+E1057,Excel,3,3,0
+E1058,Python,2,3,1
+E1059,Java,2,3,1
+E1060,Java,1,4,3
+E1061,ML,1,4,3
+E1062,Data Analysis,3,3,0
+E1063,Java,3,3,0
+E1064,Excel,1,4,3
+E1065,Python,3,3,0
+E1066,SQL,3,3,0
+E1067,Excel,1,4,3
+E1068,Excel,2,4,2
+E1069,SQL,2,3,1
+E1070,SQL,1,3,2
+E1071,Data Analysis,2,3,1
+E1072,SQL,2,3,1
+E1073,Python,2,3,1
+E1074,SQL,2,3,1
+E1075,SQL,2,3,1
+E1076,SQL,2,3,1
+E1077,Data Analysis,3,3,0
+E1078,Excel,3,3,0
+E1079,Python,3,3,0
+E1080,Data Analysis,1,3,2
+E1081,Java,3,3,0
+E1082,Python,2,3,1
+E1083,Data Analysis,1,3,2
+E1084,ML,3,4,1
+E1085,ML,3,4,1
+E1086,Excel,3,3,0
+E1087,ML,2,3,1
+E1088,ML,2,4,2
+E1089,SQL,3,3,0
+E1090,SQL,2,3,1
+E1091,Python,1,3,2
+E1092,Data Analysis,1,3,2
+E1093,ML,3,3,0
+E1094,Java,1,3,2
+E1095,Excel,1,3,2
+E1096,Python,1,3,2
+E1097,SQL,3,3,0
+E1098,SQL,2,4,2
+E1099,Python,1,3,2
+E1100,Python,3,3,0
+E1101,ML,3,3,0
+E1102,ML,3,3,0
+E1103,Excel,3,3,0
+E1104,Java,2,4,2
+E1105,Python,2,3,1
+E1106,Python,1,4,3
+E1107,Python,2,3,1
+E1108,Java,1,3,2
+E1109,SQL,3,3,0
+E1110,Data Analysis,1,3,2
+E1111,Python,2,3,1
+E1112,Java,3,3,0
+E1113,ML,1,3,2
+E1114,Data Analysis,2,3,1
+E1115,ML,1,3,2
+E1116,ML,2,3,1
+E1117,ML,3,3,0
+E1118,Excel,3,3,0
+E1119,Excel,3,3,0
+E1120,Java,3,3,0
+E1121,Java,2,4,2
+E1122,Excel,1,3,2
+E1123,ML,1,3,2
+E1124,ML,1,3,2
+E1125,Excel,3,3,0
+E1126,SQL,2,3,1
+E1127,ML,1,4,3
+E1128,Data Analysis,3,3,0
+E1129,ML,2,3,1
+E1130,Data Analysis,3,4,1
+E1131,SQL,1,4,3
+E1132,Java,2,4,2
+E1133,SQL,2,3,1
+E1134,Java,2,3,1
+E1135,ML,3,3,0
+E1136,Data Analysis,2,4,2
+E1137,SQL,1,3,2
+E1138,Python,3,3,0
+E1139,Excel,1,3,2
+E1140,ML,3,3,0
+E1141,Excel,2,3,1
+E1142,Python,3,3,0
+E1143,Python,3,3,0
+E1144,Python,1,3,2
+E1145,Excel,2,3,1
+E1146,Java,3,3,0
+E1147,Java,2,4,2
+E1148,Excel,1,4,3
+E1149,Excel,3,3,0
+E1150,SQL,2,3,1
+E1151,Data Analysis,3,3,0
+E1152,Java,3,3,0
+E1153,Excel,1,3,2
+E1154,Excel,1,3,2
+E1155,Excel,1,3,2
+E1156,Excel,1,3,2
+E1157,Excel,3,4,1
+E1158,Data Analysis,3,4,1
+E1159,ML,2,3,1
+E1160,ML,1,4,3
+E1161,Java,2,3,1
+E1162,ML,3,3,0
+E1163,Python,2,4,2
+E1164,Excel,3,3,0
+E1165,Excel,2,3,1
+E1166,ML,3,4,1
+E1167,Java,3,3,0
+E1168,Java,2,4,2
+E1169,Python,1,3,2
+E1170,ML,1,3,2
+E1171,ML,3,3,0
+E1172,Excel,1,3,2
+E1173,ML,2,3,1
+E1174,Java,3,4,1
+E1175,Java,1,3,2
+E1176,Java,1,3,2
+E1177,Python,2,3,1
+E1178,Data Analysis,3,4,1
+E1179,ML,3,3,0
+E1180,ML,2,3,1
+E1181,Data Analysis,1,3,2
+E1182,Java,2,4,2
+E1183,Python,2,3,1
+E1184,ML,3,3,0
+E1185,Java,2,3,1
+E1186,Excel,3,3,0
+E1187,Java,2,4,2
+E1188,Data Analysis,1,4,3
+E1189,SQL,2,3,1
+E1190,Excel,2,3,1
+E1191,ML,2,3,1
+E1192,Data Analysis,2,3,1
+E1193,Python,1,4,3
+E1194,Java,1,3,2
+E1195,Excel,3,3,0
+E1196,Java,2,4,2
+E1197,Data Analysis,1,4,3
+E1198,Excel,1,3,2
+E1199,Python,3,3,0
+E1200,Python,2,4,2
+E1201,SQL,2,3,1
+E1202,Excel,1,4,3
+E1203,Excel,2,3,1
+E1204,SQL,3,3,0
+E1205,Java,3,3,0
+E1206,Python,1,3,2
+E1207,Java,1,3,2
+E1208,Excel,3,3,0
+E1209,ML,2,3,1
+E1210,SQL,2,3,1
+E1211,Excel,2,3,1
+E1212,Python,3,3,0
+E1213,SQL,1,3,2
+E1214,Data Analysis,3,3,0
+E1215,Python,2,3,1
+E1216,Java,1,3,2
+E1217,Python,1,3,2
+E1218,Java,2,3,1
+E1219,Data Analysis,3,4,1
+E1220,Excel,1,3,2
+E1221,SQL,1,3,2
+E1222,Java,2,3,1
+E1223,Excel,2,3,1
+E1224,Excel,3,3,0
+E1225,Python,2,3,1
+E1226,Python,2,3,1
+E1227,Excel,3,3,0
+E1228,Python,3,4,1
+E1229,Excel,2,3,1
+E1230,Java,3,4,1
+E1231,Java,3,3,0
+E1232,Data Analysis,1,4,3
+E1233,SQL,1,3,2
+E1234,Data Analysis,3,3,0
+E1235,Data Analysis,3,4,1
+E1236,Java,1,3,2
+E1237,Java,2,4,2
+E1238,Data Analysis,2,4,2
+E1239,Data Analysis,2,3,1
+E1240,ML,3,3,0
+E1241,Python,3,3,0
+E1242,Python,3,3,0
+E1243,Excel,1,3,2
+E1244,Excel,1,4,3
+E1245,Java,2,4,2
+E1246,ML,2,3,1
+E1247,ML,1,3,2
+E1248,Java,1,4,3
+E1249,Java,3,3,0
+E1250,Excel,2,3,1
+E1251,SQL,1,3,2
+E1252,Python,3,3,0
+E1253,Python,1,3,2
+E1254,Data Analysis,2,3,1
+E1255,SQL,3,3,0
+E1256,Excel,2,3,1
+E1257,ML,2,3,1
+E1258,Java,1,3,2
+E1259,Python,1,3,2
+E1260,Excel,3,3,0
+E1261,ML,2,3,1
+E1262,Excel,3,3,0
+E1263,Data Analysis,3,3,0
+E1264,Python,1,4,3
+E1265,Data Analysis,2,4,2
+E1266,Excel,1,3,2
+E1267,SQL,2,3,1
+E1268,Data Analysis,3,3,0
+E1269,Excel,1,3,2
+E1270,SQL,1,3,2
+E1271,Python,2,3,1
+E1272,ML,2,3,1
+E1273,ML,2,4,2
+E1274,Data Analysis,1,3,2
+E1275,SQL,3,4,1
+E1276,Python,1,3,2
+E1277,Data Analysis,3,3,0
+E1278,Data Analysis,3,4,1
+E1279,Excel,3,3,0
+E1280,Data Analysis,1,3,2
+E1281,Java,3,4,1
+E1282,Java,2,3,1
+E1283,ML,2,3,1
+E1284,Data Analysis,2,3,1
+E1285,SQL,2,3,1
+E1286,Python,2,3,1
+E1287,Python,1,3,2
+E1288,Excel,2,3,1
+E1289,Excel,1,3,2
+E1290,Data Analysis,2,4,2
+E1291,Data Analysis,1,3,2
+E1292,SQL,1,3,2
+E1293,Data Analysis,3,4,1
+E1294,Python,3,4,1
+E1295,Excel,3,3,0
+E1296,Python,3,3,0
+E1297,Data Analysis,1,4,3
+E1298,ML,3,3,0
+E1299,Excel,1,3,2
+E1300,Java,3,3,0
+E1301,Java,3,3,0
+E1302,ML,3,4,1
+E1303,Java,1,3,2
+E1304,ML,2,4,2
+E1305,SQL,1,3,2
+E1306,Python,1,4,3
+E1307,Data Analysis,2,4,2
+E1308,Java,3,3,0
+E1309,ML,1,3,2
+E1310,SQL,1,4,3
+E1311,Java,3,3,0
+E1312,SQL,1,3,2
+E1313,SQL,3,4,1
+E1314,SQL,1,3,2
+E1315,Python,2,3,1
+E1316,Python,3,3,0
+E1317,Data Analysis,1,3,2
+E1318,Java,3,4,1
+E1319,Data Analysis,2,3,1
+E1320,ML,2,3,1
+E1321,ML,1,3,2
+E1322,Data Analysis,2,3,1
+E1323,Excel,3,4,1
+E1324,Python,2,3,1
+E1325,Excel,2,4,2
+E1326,Python,3,4,1
+E1327,Python,3,3,0
+E1328,SQL,1,4,3
+E1329,Excel,1,3,2
+E1330,Excel,3,3,0
+E1331,Python,1,4,3
+E1332,SQL,3,3,0
+E1333,Excel,1,3,2
+E1334,Java,1,4,3
+E1335,Python,3,3,0
+E1336,ML,2,3,1
+E1337,Excel,3,3,0
+E1338,Python,2,3,1
+E1339,SQL,2,3,1
+E1340,SQL,1,3,2
+E1341,Data Analysis,1,3,2
+E1342,Data Analysis,3,3,0
+E1343,Data Analysis,2,4,2
+E1344,Python,3,4,1
+E1345,SQL,2,3,1
+E1346,Java,3,3,0
+E1347,SQL,3,3,0
+E1348,SQL,3,3,0
+E1349,Java,2,3,1
+E1350,Java,2,3,1
+E1351,Data Analysis,1,3,2
+E1352,Python,1,4,3
+E1353,Python,3,4,1
+E1354,Java,3,3,0
+E1355,Python,1,3,2
+E1356,Data Analysis,1,3,2
+E1357,Python,2,3,1
+E1358,Java,1,3,2
+E1359,Excel,1,4,3
+E1360,ML,1,3,2
+E1361,SQL,2,4,2
+E1362,Data Analysis,2,3,1
+E1363,Java,3,3,0
+E1364,Data Analysis,3,3,0
+E1365,Java,3,4,1
+E1366,Excel,1,4,3
+E1367,ML,3,3,0
+E1368,Python,3,3,0
+E1369,Java,3,3,0
+E1370,SQL,2,4,2
+E1371,Python,2,3,1
+E1372,Excel,1,3,2
+E1373,ML,3,3,0
+E1374,SQL,1,4,3
+E1375,Python,3,4,1
+E1376,Excel,1,3,2
+E1377,SQL,2,3,1
+E1378,ML,2,3,1
+E1379,Excel,2,3,1
+E1380,ML,2,3,1
+E1381,ML,1,3,2
+E1382,SQL,2,3,1
+E1383,SQL,1,3,2
+E1384,Python,2,3,1
+E1385,Python,2,4,2
+E1386,Excel,3,3,0
+E1387,Excel,3,3,0
+E1388,Python,2,3,1
+E1389,Excel,3,3,0
+E1390,Python,3,3,0
+E1391,SQL,3,3,0
+E1392,Python,1,3,2
+E1393,Java,3,3,0
+E1394,SQL,1,3,2
+E1395,Python,2,3,1
+E1396,Python,2,3,1
+E1397,ML,2,4,2
+E1398,ML,3,3,0
+E1399,Excel,3,4,1
+E1400,ML,2,4,2
+E1401,SQL,3,3,0
+E1402,SQL,3,3,0
+E1403,Python,3,4,1
+E1404,Excel,3,4,1
+E1405,Python,2,3,1
+E1406,Python,3,4,1
+E1407,Java,2,3,1
+E1408,Excel,2,4,2
+E1409,ML,3,4,1
+E1410,ML,3,3,0
+E1411,Python,1,3,2
+E1412,Data Analysis,2,3,1
+E1413,Excel,2,4,2
+E1414,Excel,2,4,2
+E1415,Java,2,3,1
+E1416,Java,3,3,0
+E1417,Excel,1,3,2
+E1418,Data Analysis,2,3,1
+E1419,ML,1,3,2
+E1420,SQL,3,3,0
+E1421,ML,3,4,1
+E1422,Excel,2,3,1
+E1423,Java,1,3,2
+E1424,Python,3,3,0
+E1425,Data Analysis,2,4,2
+E1426,ML,1,3,2
+E1427,Python,1,4,3
+E1428,ML,2,4,2
+E1429,Data Analysis,3,3,0
+E1430,SQL,3,3,0
+E1431,Python,3,3,0
+E1432,Excel,1,3,2
+E1433,SQL,1,3,2
+E1434,SQL,3,4,1
+E1435,ML,1,3,2
+E1436,Python,1,3,2
+E1437,Excel,3,3,0
+E1438,Data Analysis,3,3,0
+E1439,Excel,1,3,2
+E1440,ML,1,3,2
+E1441,ML,1,4,3
+E1442,Java,2,4,2
+E1443,Excel,2,3,1
+E1444,Data Analysis,1,3,2
+E1445,SQL,1,3,2
+E1446,Python,2,3,1
+E1447,Python,3,3,0
+E1448,Excel,3,3,0
+E1449,SQL,2,4,2
+E1450,SQL,1,3,2
+E1451,Data Analysis,1,3,2
+E1452,Data Analysis,3,3,0
+E1453,Java,1,3,2
+E1454,Excel,2,3,1
+E1455,Java,2,4,2
+E1456,ML,3,3,0
+E1457,Python,1,3,2
+E1458,ML,1,3,2
+E1459,Data Analysis,3,3,0
+E1460,Python,2,4,2
+E1461,Data Analysis,3,3,0
+E1462,ML,3,3,0
+E1463,Python,2,3,1
+E1464,Python,2,3,1
+E1465,ML,3,3,0
+E1466,ML,1,4,3
+E1467,ML,3,3,0
+E1468,Data Analysis,2,3,1
+E1469,Python,1,3,2
+E1470,Excel,1,3,2
+E1471,Excel,2,3,1
+E1472,SQL,3,3,0
+E1473,ML,2,3,1
+E1474,Data Analysis,3,4,1
+E1475,SQL,2,3,1
+E1476,Excel,2,3,1
+E1477,Python,1,3,2
+E1478,Excel,1,3,2
+E1479,Python,2,4,2
+E1480,Python,3,3,0
+E1481,ML,1,3,2
+E1482,SQL,1,3,2
+E1483,Excel,2,4,2
+E1484,SQL,1,4,3
+E1485,SQL,2,3,1
+E1486,Python,1,3,2
+E1487,Java,2,3,1
+E1488,Python,1,4,3
+E1489,Python,1,4,3
+E1490,Data Analysis,1,3,2
+E1491,Data Analysis,3,4,1
+E1492,ML,1,3,2
+E1493,SQL,2,3,1
+E1494,ML,2,3,1
+E1495,Java,3,3,0
+E1496,ML,2,4,2
+E1497,Excel,1,3,2
+E1498,Data Analysis,3,3,0
+E1499,SQL,3,3,0
+E1500,ML,1,4,3
+E1501,Data Analysis,2,3,1
+E1502,Java,3,3,0
+E1503,Data Analysis,3,3,0
+E1504,Excel,1,3,2
+E1505,SQL,3,3,0
+E1506,Data Analysis,1,4,3
+E1507,Data Analysis,3,3,0
+E1508,Excel,2,3,1
+E1509,ML,3,3,0
+E1510,ML,3,3,0
+E1511,Data Analysis,3,4,1
+E1512,ML,3,3,0
+E1513,Excel,3,3,0
+E1514,Excel,2,3,1
+E1515,Data Analysis,3,3,0
+E1516,Python,1,4,3
+E1517,ML,2,4,2
+E1518,Java,2,3,1
+E1519,Excel,3,3,0
+E1520,SQL,2,3,1
+E1521,Data Analysis,2,4,2
+E1522,Python,1,3,2
+E1523,Excel,2,3,1
+E1524,Python,3,3,0
+E1525,SQL,1,3,2
+E1526,Python,3,4,1
+E1527,ML,3,3,0
+E1528,Excel,1,3,2
+E1529,Java,2,3,1
+E1530,Excel,3,3,0
+E1531,Python,2,4,2
+E1532,Excel,2,3,1
+E1533,Data Analysis,3,4,1
+E1534,Data Analysis,3,3,0
+E1535,ML,1,3,2
+E1536,Python,1,3,2
+E1537,ML,1,3,2
+E1538,Excel,1,3,2
+E1539,ML,2,3,1
+E1540,Data Analysis,3,3,0
+E1541,ML,3,3,0
+E1542,SQL,2,3,1
+E1543,ML,1,3,2
+E1544,Data Analysis,2,3,1
+E1545,Data Analysis,1,4,3
+E1546,ML,2,4,2
+E1547,Data Analysis,1,3,2
+E1548,SQL,3,3,0
+E1549,SQL,3,3,0
+E1550,Python,3,3,0
+E1551,Java,3,3,0
+E1552,SQL,1,3,2
+E1553,Java,2,4,2
+E1554,Python,2,4,2
+E1555,Data Analysis,3,3,0
+E1556,Data Analysis,1,3,2
+E1557,Java,2,4,2
+E1558,Data Analysis,1,4,3
+E1559,Excel,3,3,0
+E1560,SQL,3,3,0
+E1561,Python,3,3,0
+E1562,Java,2,3,1
+E1563,Java,3,4,1
+E1564,Java,1,4,3
+E1565,SQL,1,3,2
+E1566,ML,3,4,1
+E1567,Data Analysis,2,3,1
+E1568,ML,3,4,1
+E1569,Data Analysis,2,3,1
+E1570,SQL,3,3,0
+E1571,SQL,3,3,0
+E1572,Excel,2,3,1
+E1573,Python,2,4,2
+E1574,Python,1,3,2
+E1575,Excel,1,3,2
+E1576,ML,3,3,0
+E1577,SQL,3,3,0
+E1578,Python,2,3,1
+E1579,Python,3,3,0
+E1580,Python,1,4,3
+E1581,SQL,3,3,0
+E1582,ML,1,3,2
+E1583,Data Analysis,1,3,2
+E1584,Python,1,3,2
+E1585,ML,1,3,2
+E1586,ML,1,3,2
+E1587,Java,3,3,0
+E1588,ML,2,4,2
+E1589,ML,2,4,2
+E1590,Data Analysis,1,3,2
+E1591,Excel,1,3,2
+E1592,Python,3,4,1
+E1593,Excel,3,3,0
+E1594,ML,3,3,0
+E1595,Data Analysis,2,4,2
+E1596,Data Analysis,2,4,2
+E1597,SQL,1,3,2
+E1598,ML,1,3,2
+E1599,SQL,2,3,1
+E1600,ML,2,3,1
+E1601,Data Analysis,1,4,3
+E1602,Python,2,4,2
+E1603,Data Analysis,1,3,2
+E1604,Excel,3,3,0
+E1605,SQL,2,3,1
+E1606,ML,1,3,2
+E1607,SQL,1,3,2
+E1608,ML,1,3,2
+E1609,ML,1,3,2
+E1610,SQL,2,3,1
+E1611,Python,1,3,2
+E1612,Data Analysis,1,3,2
+E1613,SQL,3,3,0
+E1614,Java,1,3,2
+E1615,SQL,2,3,1
+E1616,Excel,1,4,3
+E1617,SQL,2,4,2
+E1618,Java,1,3,2
+E1619,Java,2,4,2
+E1620,Excel,1,3,2
+E1621,Python,1,3,2
+E1622,Data Analysis,2,3,1
+E1623,Excel,2,3,1
+E1624,SQL,3,4,1
+E1625,SQL,3,3,0
+E1626,Data Analysis,2,4,2
+E1627,ML,2,3,1
+E1628,Java,3,4,1
+E1629,Data Analysis,1,3,2
+E1630,ML,2,4,2
+E1631,Excel,1,3,2
+E1632,Excel,3,4,1
+E1633,Java,2,3,1
+E1634,SQL,3,3,0
+E1635,Data Analysis,2,3,1
+E1636,ML,2,3,1
+E1637,Excel,1,3,2
+E1638,SQL,2,3,1
+E1639,ML,1,3,2
+E1640,Data Analysis,1,3,2
+E1641,Data Analysis,1,3,2
+E1642,Excel,2,3,1
+E1643,Data Analysis,1,3,2
+E1644,Python,3,3,0
+E1645,Data Analysis,1,3,2
+E1646,Excel,1,3,2
+E1647,Java,1,4,3
+E1648,Data Analysis,2,3,1
+E1649,ML,3,3,0
+E1650,ML,1,4,3
+E1651,SQL,1,4,3
+E1652,ML,2,4,2
+E1653,SQL,3,3,0
+E1654,Excel,3,3,0
+E1655,ML,2,4,2
+E1656,SQL,1,3,2
+E1657,Java,2,3,1
+E1658,Java,2,3,1
+E1659,Data Analysis,3,4,1
+E1660,ML,2,3,1
+E1661,Excel,1,3,2
+E1662,Python,2,4,2
+E1663,ML,2,3,1
+E1664,Python,1,4,3
+E1665,SQL,2,3,1
+E1666,Python,3,3,0
+E1667,Excel,3,3,0
+E1668,ML,3,3,0
+E1669,Data Analysis,2,3,1
+E1670,Java,3,3,0
+E1671,Data Analysis,1,4,3
+E1672,SQL,2,3,1
+E1673,Excel,3,3,0
+E1674,ML,3,3,0
+E1675,ML,2,3,1
+E1676,Python,1,3,2
+E1677,Data Analysis,1,3,2
+E1678,Excel,2,4,2
+E1679,Java,1,3,2
+E1680,SQL,2,3,1
+E1681,Data Analysis,2,3,1
+E1682,ML,3,3,0
+E1683,Java,1,4,3
+E1684,Data Analysis,3,3,0
+E1685,Python,1,3,2
+E1686,Java,1,3,2
+E1687,Python,1,3,2
+E1688,SQL,1,3,2
+E1689,Python,1,4,3
+E1690,Python,2,3,1
+E1691,Data Analysis,2,3,1
+E1692,Data Analysis,3,4,1
+E1693,Python,2,4,2
+E1694,ML,3,3,0
+E1695,Excel,3,3,0
+E1696,SQL,1,3,2
+E1697,Data Analysis,3,4,1
+E1698,Data Analysis,3,3,0
+E1699,Python,3,3,0
+E1700,Java,2,3,1
+E1701,Data Analysis,1,4,3
+E1702,ML,2,4,2
+E1703,Data Analysis,2,3,1
+E1704,Excel,2,3,1
+E1705,SQL,2,3,1
+E1706,Data Analysis,2,3,1
+E1707,ML,2,4,2
+E1708,ML,3,3,0
+E1709,SQL,2,4,2
+E1710,SQL,3,3,0
+E1711,Python,1,3,2
+E1712,Data Analysis,1,4,3
+E1713,SQL,3,3,0
+E1714,Data Analysis,2,3,1
+E1715,Excel,3,4,1
+E1716,Excel,1,4,3
+E1717,SQL,2,3,1
+E1718,Excel,2,3,1
+E1719,Data Analysis,1,3,2
+E1720,Java,1,3,2
+E1721,Excel,1,3,2
+E1722,SQL,1,4,3
+E1723,Java,2,3,1
+E1724,Excel,2,3,1
+E1725,ML,3,4,1
+E1726,ML,3,3,0
+E1727,Data Analysis,3,4,1
+E1728,ML,2,3,1
+E1729,ML,1,4,3
+E1730,Data Analysis,2,3,1
+E1731,Data Analysis,1,3,2
+E1732,Python,2,3,1
+E1733,Java,1,3,2
+E1734,ML,1,3,2
+E1735,ML,1,3,2
+E1736,Data Analysis,3,3,0
+E1737,Excel,1,4,3
+E1738,SQL,2,3,1
+E1739,Java,2,3,1
+E1740,SQL,1,4,3
+E1741,Excel,3,3,0
+E1742,Excel,3,3,0
+E1743,Excel,2,4,2
+E1744,SQL,2,3,1
+E1745,SQL,1,3,2
+E1746,Java,2,4,2
+E1747,Data Analysis,3,3,0
+E1748,ML,1,3,2
+E1749,Java,3,4,1
+E1750,ML,3,3,0
+E1751,Excel,1,3,2
+E1752,Excel,3,4,1
+E1753,Python,2,4,2
+E1754,Data Analysis,2,4,2
+E1755,Excel,1,4,3
+E1756,Java,1,3,2
+E1757,Data Analysis,3,4,1
+E1758,Python,3,3,0
+E1759,Java,2,4,2
+E1760,ML,2,3,1
+E1761,Java,3,3,0
+E1762,Python,2,3,1
+E1763,SQL,1,3,2
+E1764,Java,2,4,2
+E1765,Excel,1,3,2
+E1766,Data Analysis,2,3,1
+E1767,ML,2,4,2
+E1768,Java,3,4,1
+E1769,Python,2,4,2
+E1770,Excel,1,3,2
+E1771,Python,2,3,1
+E1772,ML,1,3,2
+E1773,Excel,3,3,0
+E1774,SQL,3,3,0
+E1775,ML,1,3,2
+E1776,Java,3,4,1
+E1777,SQL,1,3,2
+E1778,Python,3,4,1
+E1779,SQL,2,3,1
+E1780,SQL,2,3,1
+E1781,Python,3,4,1
+E1782,ML,3,4,1
+E1783,ML,2,4,2
+E1784,Python,3,4,1
+E1785,SQL,1,4,3
+E1786,Data Analysis,1,3,2
+E1787,SQL,2,4,2
+E1788,ML,1,3,2
+E1789,SQL,1,3,2
+E1790,ML,2,3,1
+E1791,ML,2,3,1
+E1792,Excel,1,4,3
+E1793,Data Analysis,2,3,1
+E1794,Python,1,3,2
+E1795,Data Analysis,2,3,1
+E1796,Java,3,3,0
+E1797,Data Analysis,1,3,2
+E1798,Data Analysis,3,3,0
+E1799,SQL,1,4,3
+E1800,SQL,1,4,3
+E1801,Excel,3,3,0
+E1802,Java,2,3,1
+E1803,SQL,1,3,2
+E1804,Java,2,3,1
+E1805,Java,2,4,2
+E1806,Excel,3,3,0
+E1807,Python,3,4,1
+E1808,ML,2,3,1
+E1809,Excel,2,3,1
+E1810,Excel,2,3,1
+E1811,Java,1,3,2
+E1812,ML,3,3,0
+E1813,Data Analysis,2,3,1
+E1814,Excel,1,3,2
+E1815,Python,2,3,1
+E1816,Data Analysis,2,3,1
+E1817,SQL,1,3,2
+E1818,SQL,3,3,0
+E1819,SQL,3,3,0
+E1820,SQL,1,3,2
+E1821,Excel,3,4,1
+E1822,Data Analysis,2,3,1
+E1823,Python,1,3,2
+E1824,Data Analysis,1,4,3
+E1825,Python,3,4,1
+E1826,Java,3,3,0
+E1827,Python,1,4,3
+E1828,Python,2,3,1
+E1829,Data Analysis,2,3,1
+E1830,SQL,3,3,0
+E1831,Data Analysis,2,4,2
+E1832,Data Analysis,1,3,2
+E1833,SQL,1,4,3
+E1834,Python,1,4,3
+E1835,Python,2,3,1
+E1836,Data Analysis,1,3,2
+E1837,SQL,2,3,1
+E1838,Java,2,3,1
+E1839,SQL,1,3,2
+E1840,Python,3,3,0
+E1841,Java,2,3,1
+E1842,Python,1,3,2
+E1843,Python,2,3,1
+E1844,Java,3,3,0
+E1845,Java,2,3,1
+E1846,Java,1,4,3
+E1847,Python,3,4,1
+E1848,Python,2,3,1
+E1849,Java,2,3,1
+E1850,SQL,2,4,2
+E1851,Python,2,3,1
+E1852,ML,2,3,1
+E1853,Data Analysis,2,4,2
+E1854,Excel,2,3,1
+E1855,Python,2,3,1
+E1856,ML,1,3,2
+E1857,Python,3,3,0
+E1858,Excel,1,4,3
+E1859,Excel,1,3,2
+E1860,SQL,2,4,2
+E1861,Python,1,3,2
+E1862,Java,3,3,0
+E1863,Data Analysis,3,3,0
+E1864,SQL,3,3,0
+E1865,Excel,1,3,2
+E1866,Python,3,3,0
+E1867,Excel,3,3,0
+E1868,Excel,1,4,3
+E1869,Java,2,3,1
+E1870,SQL,1,4,3
+E1871,Excel,1,3,2
+E1872,SQL,1,3,2
+E1873,Excel,1,3,2
+E1874,Java,3,4,1
+E1875,Java,2,4,2
+E1876,SQL,1,4,3
+E1877,Data Analysis,2,3,1
+E1878,Python,1,4,3
+E1879,Excel,2,3,1
+E1880,Data Analysis,3,3,0
+E1881,Data Analysis,1,4,3
+E1882,Data Analysis,1,4,3
+E1883,Excel,1,3,2
+E1884,Python,2,3,1
+E1885,ML,3,3,0
+E1886,Excel,1,3,2
+E1887,ML,1,3,2
+E1888,ML,2,3,1
+E1889,Excel,3,4,1
+E1890,SQL,1,3,2
+E1891,Python,2,3,1
+E1892,ML,1,3,2
+E1893,SQL,2,3,1
+E1894,ML,2,4,2
+E1895,Data Analysis,1,3,2
+E1896,SQL,3,3,0
+E1897,Python,2,4,2
+E1898,ML,1,3,2
+E1899,Data Analysis,2,4,2
+E1900,Excel,3,3,0
+E1901,SQL,2,3,1
+E1902,Data Analysis,1,3,2
+E1903,Python,1,3,2
+E1904,ML,2,4,2
+E1905,Java,2,3,1
+E1906,Java,1,3,2
+E1907,Data Analysis,1,3,2
+E1908,Data Analysis,1,3,2
+E1909,Java,3,3,0
+E1910,SQL,2,3,1
+E1911,Java,2,3,1
+E1912,SQL,1,3,2
+E1913,Python,1,3,2
+E1914,Excel,3,3,0
+E1915,SQL,3,4,1
+E1916,Java,1,3,2
+E1917,SQL,3,3,0
+E1918,Data Analysis,3,3,0
+E1919,Java,1,3,2
+E1920,Java,1,4,3
+E1921,Python,1,4,3
+E1922,Excel,3,3,0
+E1923,SQL,2,4,2
+E1924,Java,1,4,3
+E1925,Java,1,3,2
+E1926,Python,1,3,2
+E1927,SQL,2,4,2
+E1928,SQL,3,3,0
+E1929,Data Analysis,3,3,0
+E1930,Java,3,4,1
+E1931,Data Analysis,3,4,1
+E1932,SQL,1,4,3
+E1933,Java,3,4,1
+E1934,Java,2,3,1
+E1935,Excel,3,3,0
+E1936,Python,2,3,1
+E1937,Data Analysis,2,3,1
+E1938,Excel,2,4,2
+E1939,Excel,3,4,1
+E1940,Python,1,3,2
+E1941,Python,3,3,0
+E1942,Excel,3,3,0
+E1943,Java,2,4,2
+E1944,SQL,2,4,2
+E1945,SQL,1,3,2
+E1946,Python,2,3,1
+E1947,ML,2,3,1
+E1948,SQL,3,4,1
+E1949,ML,2,3,1
+E1950,SQL,1,3,2
+E1951,Data Analysis,3,4,1
+E1952,Python,2,4,2
+E1953,Python,1,3,2
+E1954,SQL,2,3,1
+E1955,Python,1,3,2
+E1956,Java,1,3,2
+E1957,Data Analysis,2,3,1
+E1958,Java,2,3,1
+E1959,Excel,2,3,1
+E1960,Java,1,3,2
+E1961,Excel,1,3,2
+E1962,Python,1,3,2
+E1963,ML,1,3,2
+E1964,SQL,2,3,1
+E1965,Data Analysis,2,3,1
+E1966,Excel,2,3,1
+E1967,Excel,2,3,1
+E1968,SQL,3,3,0
+E1969,SQL,3,4,1
+E1970,Python,3,4,1
+E1971,SQL,2,4,2
+E1972,Excel,2,3,1
+E1973,Java,1,3,2
+E1974,Python,2,3,1
+E1975,ML,3,3,0
+E1976,Python,2,3,1
+E1977,Excel,3,3,0
+E1978,Data Analysis,3,3,0
+E1979,Python,1,3,2
+E1980,Python,3,3,0
+E1981,SQL,2,3,1
+E1982,Java,1,4,3
+E1983,Java,1,4,3
+E1984,ML,3,4,1
+E1985,Data Analysis,3,3,0
+E1986,Data Analysis,3,3,0
+E1987,ML,1,3,2
+E1988,Data Analysis,1,4,3
+E1989,Excel,1,3,2
+E1990,ML,3,3,0
+E1991,Data Analysis,2,3,1
+E1992,Data Analysis,1,3,2
+E1993,SQL,1,4,3
+E1994,ML,2,3,1
+E1995,SQL,1,3,2
+E1996,Data Analysis,1,3,2
+E1997,ML,2,3,1
+E1998,SQL,1,3,2
+E1999,Python,3,4,1
+E2000,Excel,1,3,2
+E2001,ML,2,3,1
+E2002,ML,1,3,2
+E2003,Java,3,3,0
+E2004,Python,3,3,0
+E2005,Excel,2,3,1
+E2006,Java,1,3,2
+E2007,Data Analysis,1,4,3
+E2008,ML,3,3,0
+E2009,ML,2,3,1
+E2010,Data Analysis,1,3,2
+E2011,Python,2,3,1
+E2012,Data Analysis,3,3,0
+E2013,Data Analysis,3,3,0
+E2014,SQL,2,3,1
+E2015,Python,3,4,1
+E2016,SQL,3,4,1
+E2017,SQL,3,3,0
+E2018,Java,1,3,2
+E2019,Excel,2,3,1
+E2020,Data Analysis,3,4,1
+E2021,Java,1,4,3
+E2022,Java,3,4,1
+E2023,Excel,2,3,1
+E2024,Data Analysis,1,4,3
+E2025,SQL,1,3,2
+E2026,ML,3,3,0
+E2027,Java,3,3,0
+E2028,Data Analysis,1,4,3
+E2029,SQL,2,3,1
+E2030,SQL,3,3,0
+E2031,SQL,2,3,1
+E2032,Python,2,3,1
+E2033,Java,1,3,2
+E2034,SQL,3,3,0
+E2035,Excel,3,3,0
+E2036,Data Analysis,1,4,3
+E2037,Excel,2,3,1
+E2038,ML,1,4,3
+E2039,Python,3,3,0
+E2040,ML,3,3,0
+E2041,Data Analysis,1,3,2
+E2042,Java,1,3,2
+E2043,Excel,2,3,1
+E2044,Java,1,3,2
+E2045,Python,3,3,0
+E2046,SQL,1,3,2
+E2047,Excel,3,3,0
+E2048,Python,3,4,1
+E2049,ML,1,3,2
+E2050,SQL,1,3,2
+E2051,SQL,1,3,2
+E2052,Excel,1,3,2
+E2053,Data Analysis,1,3,2
+E2054,Java,1,3,2
+E2055,Python,2,3,1
+E2056,Excel,2,3,1
+E2057,Data Analysis,2,3,1
+E2058,Python,1,3,2
+E2059,Data Analysis,1,4,3
+E2060,Excel,2,4,2
+E2061,SQL,2,3,1
+E2062,ML,1,3,2
+E2063,Java,1,3,2
+E2064,ML,2,3,1
+E2065,Python,2,3,1
+E2066,ML,1,4,3
+E2067,Excel,1,4,3
+E2068,Data Analysis,2,3,1
+E2069,Data Analysis,3,3,0
+E2070,ML,3,3,0
+E2071,SQL,1,3,2
+E2072,Java,2,3,1
+E2073,ML,3,3,0
+E2074,Excel,2,3,1
+E2075,Excel,2,3,1
+E2076,Data Analysis,1,3,2
+E2077,ML,3,3,0
+E2078,Data Analysis,1,3,2
+E2079,SQL,1,3,2
+E2080,SQL,2,3,1
+E2081,Excel,1,4,3
+E2082,Excel,1,3,2
+E2083,Data Analysis,3,3,0
+E2084,ML,3,3,0
+E2085,Python,2,3,1
+E2086,Excel,2,3,1
+E2087,Data Analysis,2,4,2
+E2088,ML,1,3,2
+E2089,Java,3,3,0
+E2090,Data Analysis,2,3,1
+E2091,Data Analysis,1,3,2
+E2092,Python,2,3,1
+E2093,Data Analysis,3,4,1
+E2094,SQL,1,3,2
+E2095,ML,2,3,1
+E2096,Data Analysis,3,3,0
+E2097,Data Analysis,3,3,0
+E2098,ML,1,3,2
+E2099,ML,3,3,0
+E2100,Excel,3,4,1
+E2101,Excel,2,3,1
+E2102,Python,2,3,1
+E2103,ML,3,3,0
+E2104,Java,2,3,1
+E2105,Java,2,3,1
+E2106,SQL,1,3,2
+E2107,ML,3,3,0
+E2108,Java,1,3,2
+E2109,SQL,3,3,0
+E2110,Python,3,3,0
+E2111,ML,1,4,3
+E2112,ML,2,3,1
+E2113,Excel,1,3,2
+E2114,Python,3,3,0
+E2115,ML,3,3,0
+E2116,Python,2,4,2
+E2117,Java,2,3,1
+E2118,Data Analysis,3,4,1
+E2119,Java,3,3,0
+E2120,Java,3,3,0
+E2121,SQL,1,3,2
+E2122,Data Analysis,1,3,2
+E2123,SQL,2,4,2
+E2124,Java,3,3,0
+E2125,Excel,3,3,0
+E2126,Java,3,3,0
+E2127,Data Analysis,3,3,0
+E2128,Excel,3,3,0
+E2129,Java,3,3,0
+E2130,Java,2,4,2
+E2131,SQL,1,3,2
+E2132,Java,1,3,2
+E2133,Python,3,3,0
+E2134,Java,3,3,0
+E2135,Java,3,4,1
+E2136,Python,1,3,2
+E2137,SQL,3,3,0
+E2138,Excel,3,3,0
+E2139,Data Analysis,1,3,2
+E2140,Java,3,3,0
+E2141,SQL,1,3,2
+E2142,Java,2,3,1
+E2143,Excel,3,4,1
+E2144,Excel,1,3,2
+E2145,Java,2,3,1
+E2146,ML,2,3,1
+E2147,Excel,1,4,3
+E2148,Data Analysis,2,3,1
+E2149,SQL,1,3,2
+E2150,Excel,3,3,0
+E2151,Java,1,3,2
+E2152,SQL,3,3,0
+E2153,Data Analysis,3,3,0
+E2154,Java,1,4,3
+E2155,Java,2,3,1
+E2156,Excel,3,3,0
+E2157,Java,2,4,2
+E2158,Python,2,3,1
+E2159,ML,2,3,1
+E2160,Data Analysis,1,4,3
+E2161,SQL,2,3,1
+E2162,Data Analysis,1,3,2
+E2163,Data Analysis,3,4,1
+E2164,ML,1,3,2
+E2165,Java,1,4,3
+E2166,SQL,1,3,2
+E2167,Excel,3,3,0
+E2168,Java,1,3,2
+E2169,ML,2,3,1
+E2170,Data Analysis,3,3,0
+E2171,Python,3,3,0
+E2172,SQL,2,3,1
+E2173,Excel,1,3,2
+E2174,Data Analysis,3,3,0
+E2175,ML,2,3,1
+E2176,Python,2,3,1
+E2177,ML,1,3,2
+E2178,ML,3,4,1
+E2179,Java,2,3,1
+E2180,Data Analysis,2,3,1
+E2181,Python,3,4,1
+E2182,ML,2,3,1
+E2183,Java,3,4,1
+E2184,ML,3,4,1
+E2185,ML,3,3,0
+E2186,Data Analysis,1,3,2
+E2187,Python,2,3,1
+E2188,ML,2,3,1
+E2189,ML,3,3,0
+E2190,Java,2,4,2
+E2191,Data Analysis,1,3,2
+E2192,ML,2,3,1
+E2193,Excel,2,3,1
+E2194,SQL,3,3,0
+E2195,Excel,1,3,2
+E2196,Data Analysis,1,3,2
+E2197,Java,1,3,2
+E2198,Data Analysis,1,3,2
+E2199,Python,1,3,2
+E2200,Data Analysis,1,3,2
+E2201,Java,2,3,1
+E2202,Java,1,3,2
+E2203,Data Analysis,1,3,2
+E2204,Python,2,4,2
+E2205,Python,1,3,2
+E2206,Python,1,3,2
+E2207,Java,2,3,1
+E2208,Python,1,3,2
+E2209,Excel,3,3,0
+E2210,Java,2,4,2
+E2211,Data Analysis,2,3,1
+E2212,Python,2,3,1
+E2213,Excel,2,3,1
+E2214,Python,2,3,1
+E2215,ML,1,3,2
+E2216,SQL,3,3,0
+E2217,SQL,2,3,1
+E2218,Data Analysis,3,4,1
+E2219,Python,3,3,0
+E2220,ML,1,3,2
+E2221,Excel,2,3,1
+E2222,Java,3,3,0
+E2223,ML,2,3,1
+E2224,Python,2,3,1
+E2225,SQL,1,3,2
+E2226,Data Analysis,3,4,1
+E2227,SQL,1,3,2
+E2228,ML,3,3,0
+E2229,Java,2,3,1
+E2230,SQL,3,3,0
+E2231,ML,1,4,3
+E2232,Data Analysis,1,4,3
+E2233,Data Analysis,2,4,2
+E2234,Python,2,3,1
+E2235,Excel,2,3,1
+E2236,Python,3,3,0
+E2237,Excel,1,3,2
+E2238,ML,2,3,1
+E2239,Data Analysis,3,3,0
+E2240,SQL,3,4,1
+E2241,Python,2,3,1
+E2242,Excel,2,4,2
+E2243,ML,1,3,2
+E2244,Python,1,3,2
+E2245,Python,1,4,3
+E2246,Python,3,3,0
+E2247,ML,3,3,0
+E2248,Excel,3,3,0
+E2249,ML,2,4,2
+E2250,Excel,3,3,0
+E2251,Excel,3,3,0
+E2252,ML,3,3,0
+E2253,Python,2,3,1
+E2254,ML,1,4,3
+E2255,Java,2,3,1
+E2256,ML,1,3,2
+E2257,Python,1,4,3
+E2258,SQL,1,4,3
+E2259,Python,1,3,2
+E2260,ML,3,3,0
+E2261,SQL,1,3,2
+E2262,Python,1,3,2
+E2263,SQL,3,3,0
+E2264,ML,1,3,2
+E2265,Python,3,3,0
+E2266,Java,2,3,1
+E2267,Java,1,4,3
+E2268,Excel,2,3,1
+E2269,Excel,1,3,2
+E2270,Data Analysis,2,3,1
+E2271,ML,3,3,0
+E2272,SQL,1,3,2
+E2273,Excel,1,3,2
+E2274,Python,1,3,2
+E2275,Python,1,3,2
+E2276,Java,2,4,2
+E2277,SQL,1,4,3
+E2278,Python,1,3,2
+E2279,Python,3,3,0
+E2280,Java,2,3,1
+E2281,SQL,3,3,0
+E2282,Data Analysis,1,3,2
+E2283,Python,2,4,2
+E2284,Java,3,4,1
+E2285,Excel,2,3,1
+E2286,Java,1,4,3
+E2287,Java,1,4,3
+E2288,Excel,1,4,3
+E2289,Python,2,3,1
+E2290,SQL,2,4,2
+E2291,Data Analysis,3,3,0
+E2292,SQL,1,3,2
+E2293,Excel,2,4,2
+E2294,Java,1,3,2
+E2295,SQL,3,3,0
+E2296,Data Analysis,1,4,3
+E2297,Excel,1,3,2
+E2298,Excel,2,3,1
+E2299,Excel,2,4,2
+E2300,Excel,1,3,2
+E2301,Java,3,4,1
+E2302,Java,2,4,2
+E2303,ML,2,3,1
+E2304,Excel,2,3,1
+E2305,Python,3,3,0
+E2306,Excel,3,4,1
+E2307,Java,3,4,1
+E2308,SQL,1,4,3
+E2309,Python,3,3,0
+E2310,SQL,3,3,0
+E2311,ML,3,3,0
+E2312,SQL,3,3,0
+E2313,SQL,2,3,1
+E2314,Java,2,3,1
+E2315,Excel,1,4,3
+E2316,SQL,1,3,2
+E2317,Data Analysis,3,4,1
+E2318,Java,3,3,0
+E2319,Java,2,3,1
+E2320,Python,3,4,1
+E2321,Python,2,3,1
+E2322,Python,1,3,2
+E2323,SQL,3,3,0
+E2324,ML,3,3,0
+E2325,Java,2,4,2
+E2326,Excel,1,3,2
+E2327,Python,1,3,2
+E2328,ML,1,3,2
+E2329,ML,3,3,0
+E2330,Excel,3,3,0
+E2331,Excel,2,3,1
+E2332,Python,2,3,1
+E2333,Python,3,3,0
+E2334,ML,2,3,1
+E2335,Java,1,3,2
+E2336,ML,2,3,1
+E2337,SQL,1,4,3
+E2338,Excel,2,3,1
+E2339,Excel,1,4,3
+E2340,SQL,1,3,2
+E2341,Excel,1,3,2
+E2342,ML,3,3,0
+E2343,SQL,1,4,3
+E2344,Java,1,4,3
+E2345,Java,1,3,2
+E2346,Excel,1,3,2
+E2347,SQL,2,3,1
+E2348,SQL,2,4,2
+E2349,Java,1,3,2
+E2350,SQL,3,3,0
+E2351,Data Analysis,1,3,2
+E2352,ML,2,3,1
+E2353,Java,2,3,1
+E2354,Python,3,3,0
+E2355,Excel,1,4,3
+E2356,Python,1,4,3
+E2357,Data Analysis,2,3,1
+E2358,Excel,1,3,2
+E2359,ML,1,3,2
+E2360,Python,3,3,0
+E2361,Data Analysis,1,3,2
+E2362,Java,2,3,1
+E2363,ML,2,3,1
+E2364,Java,1,3,2
+E2365,SQL,3,4,1
+E2366,Java,1,4,3
+E2367,Data Analysis,1,3,2
+E2368,Excel,1,3,2
+E2369,Python,3,3,0
+E2370,Python,1,3,2
+E2371,ML,3,4,1
+E2372,Python,2,4,2
+E2373,ML,3,4,1
+E2374,Excel,3,3,0
+E2375,Data Analysis,1,3,2
+E2376,SQL,1,4,3
+E2377,ML,1,4,3
+E2378,SQL,2,4,2
+E2379,Excel,3,4,1
+E2380,Excel,1,3,2
+E2381,Python,1,3,2
+E2382,Excel,2,3,1
+E2383,Python,3,3,0
+E2384,Excel,3,3,0
+E2385,SQL,2,3,1
+E2386,SQL,2,3,1
+E2387,Java,3,4,1
+E2388,Data Analysis,3,3,0
+E2389,ML,2,3,1
+E2390,Java,1,3,2
+E2391,ML,3,3,0
+E2392,Java,1,3,2
+E2393,Python,2,3,1
+E2394,SQL,1,3,2
+E2395,SQL,2,3,1
+E2396,Java,1,3,2
+E2397,Excel,2,4,2
+E2398,Java,3,3,0
+E2399,ML,1,4,3
+E2400,SQL,1,3,2
+E2401,SQL,3,3,0
+E2402,SQL,3,3,0
+E2403,Java,3,3,0
+E2404,Excel,3,3,0
+E2405,Python,1,3,2
+E2406,Python,1,4,3
+E2407,ML,1,3,2
+E2408,Python,1,3,2
+E2409,Data Analysis,3,3,0
+E2410,Excel,1,4,3
+E2411,Data Analysis,1,4,3
+E2412,Excel,1,3,2
+E2413,SQL,2,3,1
+E2414,Excel,2,3,1
+E2415,ML,2,3,1
+E2416,Python,2,3,1
+E2417,Java,1,3,2
+E2418,Data Analysis,2,3,1
+E2419,Python,1,3,2
+E2420,Python,1,4,3
+E2421,ML,1,3,2
+E2422,Excel,1,3,2
+E2423,ML,2,3,1
+E2424,Java,1,3,2
+E2425,Java,1,3,2
+E2426,Java,1,4,3
+E2427,SQL,3,3,0
+E2428,Python,3,3,0
+E2429,Python,1,3,2
+E2430,ML,2,3,1
+E2431,SQL,3,3,0
+E2432,Data Analysis,2,3,1
+E2433,Data Analysis,1,4,3
+E2434,Excel,3,3,0
+E2435,Python,2,3,1
+E2436,Python,3,3,0
+E2437,SQL,3,3,0
+E2438,Java,2,3,1
+E2439,Java,2,4,2
+E2440,Python,3,3,0
+E2441,Python,3,3,0
+E2442,SQL,1,3,2
+E2443,Java,2,3,1
+E2444,SQL,3,4,1
+E2445,Java,2,3,1
+E2446,Data Analysis,2,3,1
+E2447,Java,2,3,1
+E2448,Python,3,4,1
+E2449,Java,2,3,1
+E2450,Python,2,3,1
+E2451,SQL,1,3,2
+E2452,SQL,2,3,1
+E2453,SQL,1,3,2
+E2454,ML,1,3,2
+E2455,Excel,3,3,0
+E2456,Data Analysis,1,4,3
+E2457,Excel,1,3,2
+E2458,SQL,2,3,1
+E2459,SQL,1,3,2
+E2460,ML,2,4,2
+E2461,Python,1,4,3
+E2462,Data Analysis,1,3,2
+E2463,Java,2,3,1
+E2464,Python,3,3,0
+E2465,ML,3,3,0
+E2466,SQL,2,4,2
+E2467,SQL,1,3,2
+E2468,Java,2,3,1
+E2469,Java,1,3,2
+E2470,SQL,2,3,1
+E2471,SQL,3,4,1
+E2472,Excel,3,4,1
+E2473,Python,1,4,3
+E2474,Excel,1,3,2
+E2475,Python,1,4,3
+E2476,ML,1,4,3
+E2477,SQL,3,3,0
+E2478,ML,1,3,2
+E2479,ML,2,3,1
+E2480,SQL,2,3,1
+E2481,Python,1,3,2
+E2482,Java,2,3,1
+E2483,Data Analysis,2,3,1
+E2484,Java,2,3,1
+E2485,SQL,1,3,2
+E2486,ML,3,4,1
+E2487,ML,3,3,0
+E2488,Python,1,3,2
+E2489,SQL,1,3,2
+E2490,Excel,3,3,0
+E2491,Excel,2,4,2
+E2492,Excel,3,3,0
+E2493,Data Analysis,3,3,0
+E2494,Java,1,3,2
+E2495,Excel,3,3,0
+E2496,SQL,3,3,0
+E2497,Data Analysis,2,3,1
+E2498,ML,3,3,0
+E2499,Java,2,3,1
+E2500,ML,3,3,0
+E2501,Python,3,3,0
+E2502,Python,2,4,2
+E2503,ML,3,4,1
+E2504,SQL,2,3,1
+E2505,Data Analysis,1,3,2
+E2506,Python,1,3,2
+E2507,Java,3,4,1
+E2508,SQL,2,4,2
+E2509,Python,1,3,2
+E2510,Java,2,3,1
+E2511,Python,2,3,1
+E2512,Data Analysis,3,3,0
+E2513,Data Analysis,1,3,2
+E2514,Python,2,3,1
+E2515,Python,2,3,1
+E2516,Excel,3,3,0
+E2517,Python,3,3,0
+E2518,Data Analysis,3,3,0
+E2519,Java,3,3,0
+E2520,SQL,1,3,2
+E2521,Python,2,3,1
+E2522,ML,1,3,2
+E2523,SQL,3,3,0
+E2524,Java,1,4,3
+E2525,SQL,3,3,0
+E2526,Java,2,3,1
+E2527,Excel,2,4,2
+E2528,Python,3,4,1
+E2529,SQL,3,3,0
+E2530,Java,2,3,1
+E2531,SQL,2,3,1
+E2532,ML,1,3,2
+E2533,SQL,2,4,2
+E2534,ML,1,3,2
+E2535,Python,2,3,1
+E2536,Java,2,3,1
+E2537,ML,3,3,0
+E2538,Python,2,3,1
+E2539,Python,1,3,2
+E2540,SQL,2,3,1
+E2541,Data Analysis,2,3,1
+E2542,Java,2,3,1
+E2543,Java,2,3,1
+E2544,Java,1,4,3
+E2545,Python,3,4,1
+E2546,Java,1,3,2
+E2547,Python,1,3,2
+E2548,Java,1,3,2
+E2549,Python,2,3,1
+E2550,Java,3,3,0
+E2551,Java,1,3,2
+E2552,Data Analysis,1,3,2
+E2553,Excel,2,4,2
+E2554,Java,2,3,1
+E2555,Excel,3,3,0
+E2556,SQL,1,3,2
+E2557,SQL,3,4,1
+E2558,ML,1,3,2
+E2559,Java,1,3,2
+E2560,Java,1,3,2
+E2561,SQL,1,3,2
+E2562,Data Analysis,2,3,1
+E2563,Java,3,3,0
+E2564,Python,2,3,1
+E2565,Java,3,3,0
+E2566,SQL,1,3,2
+E2567,SQL,2,3,1
+E2568,Data Analysis,2,3,1
+E2569,SQL,3,3,0
+E2570,Python,2,3,1
+E2571,Python,2,3,1
+E2572,ML,2,4,2
+E2573,ML,1,3,2
+E2574,SQL,1,3,2
+E2575,Python,3,4,1
+E2576,Python,3,3,0
+E2577,SQL,1,4,3
+E2578,Excel,1,3,2
+E2579,Data Analysis,1,4,3
+E2580,ML,1,3,2
+E2581,Excel,3,3,0
+E2582,Python,1,3,2
+E2583,ML,1,3,2
+E2584,ML,1,3,2
+E2585,SQL,1,3,2
+E2586,Java,2,4,2
+E2587,Python,3,3,0
+E2588,Data Analysis,1,3,2
+E2589,Python,2,3,1
+E2590,Excel,3,3,0
+E2591,Java,1,3,2
+E2592,Excel,1,3,2
+E2593,Python,1,3,2
+E2594,SQL,3,3,0
+E2595,Python,3,3,0
+E2596,Excel,2,3,1
+E2597,ML,2,3,1
+E2598,ML,2,3,1
+E2599,Excel,3,3,0
+E2600,Python,2,3,1
+E2601,ML,1,3,2
+E2602,Python,1,4,3
+E2603,Excel,1,3,2
+E2604,Java,2,4,2
+E2605,Excel,2,3,1
+E2606,Data Analysis,1,3,2
+E2607,Python,3,4,1
+E2608,SQL,2,4,2
+E2609,SQL,3,4,1
+E2610,ML,1,3,2
+E2611,ML,1,3,2
+E2612,ML,2,3,1
+E2613,Data Analysis,2,3,1
+E2614,ML,3,3,0
+E2615,Python,1,3,2
+E2616,Python,2,4,2
+E2617,Java,1,3,2
+E2618,Excel,1,4,3
+E2619,Excel,2,3,1
+E2620,Excel,3,3,0
+E2621,SQL,2,3,1
+E2622,Java,3,4,1
+E2623,Python,1,4,3
+E2624,Data Analysis,1,4,3
+E2625,Java,3,3,0
+E2626,Data Analysis,2,4,2
+E2627,SQL,2,3,1
+E2628,Excel,2,4,2
+E2629,Data Analysis,3,3,0
+E2630,ML,3,3,0
+E2631,Python,2,3,1
+E2632,ML,1,3,2
+E2633,SQL,1,3,2
+E2634,Python,2,3,1
+E2635,Java,3,3,0
+E2636,ML,2,3,1
+E2637,SQL,2,3,1
+E2638,Java,3,3,0
+E2639,Python,3,3,0
+E2640,Python,2,4,2
+E2641,Java,2,3,1
+E2642,Excel,3,4,1
+E2643,ML,3,3,0
+E2644,Python,1,3,2
+E2645,Python,1,3,2
+E2646,ML,2,3,1
+E2647,SQL,1,3,2
+E2648,Data Analysis,3,4,1
+E2649,Data Analysis,2,3,1
+E2650,Excel,2,3,1
+E2651,ML,1,3,2
+E2652,ML,3,3,0
+E2653,ML,3,3,0
+E2654,ML,1,4,3
+E2655,ML,1,3,2
+E2656,Python,3,3,0
+E2657,Data Analysis,1,3,2
+E2658,Data Analysis,2,4,2
+E2659,Data Analysis,3,3,0
+E2660,ML,3,3,0
+E2661,Python,1,3,2
+E2662,Java,2,3,1
+E2663,ML,3,4,1
+E2664,Excel,3,3,0
+E2665,ML,3,3,0
+E2666,ML,3,3,0
+E2667,Excel,1,3,2
+E2668,Java,2,4,2
+E2669,ML,3,4,1
+E2670,Python,2,3,1
+E2671,Excel,3,4,1
+E2672,Excel,3,3,0
+E2673,ML,3,3,0
+E2674,Excel,1,3,2
+E2675,ML,3,4,1
+E2676,Python,3,4,1
+E2677,SQL,3,3,0
+E2678,Java,2,3,1
+E2679,Java,2,3,1
+E2680,Python,3,3,0
+E2681,Excel,1,3,2
+E2682,Python,2,3,1
+E2683,Python,1,3,2
+E2684,SQL,3,4,1
+E2685,Excel,2,3,1
+E2686,Excel,1,3,2
+E2687,Python,2,4,2
+E2688,Data Analysis,2,3,1
+E2689,SQL,2,3,1
+E2690,ML,2,3,1
+E2691,Data Analysis,1,3,2
+E2692,Java,3,4,1
+E2693,SQL,2,3,1
+E2694,ML,3,3,0
+E2695,Java,3,3,0
+E2696,Data Analysis,1,3,2
+E2697,Data Analysis,1,3,2
+E2698,Excel,2,3,1
+E2699,SQL,3,4,1
+E2700,SQL,1,4,3
+E2701,Java,3,4,1
+E2702,Excel,1,3,2
+E2703,Data Analysis,2,3,1
+E2704,Data Analysis,2,3,1
+E2705,Data Analysis,1,3,2
+E2706,Excel,2,3,1
+E2707,Data Analysis,2,4,2
+E2708,ML,1,3,2
+E2709,Java,1,4,3
+E2710,ML,3,3,0
+E2711,Data Analysis,2,3,1
+E2712,SQL,1,4,3
+E2713,Excel,1,4,3
+E2714,Excel,2,3,1
+E2715,Excel,3,3,0
+E2716,Data Analysis,2,3,1
+E2717,Python,1,3,2
+E2718,Java,2,3,1
+E2719,ML,1,3,2
+E2720,Data Analysis,2,3,1
+E2721,ML,3,3,0
+E2722,Excel,2,4,2
+E2723,Excel,1,3,2
+E2724,Data Analysis,1,3,2
+E2725,Python,3,3,0
+E2726,SQL,1,4,3
+E2727,Excel,3,3,0
+E2728,SQL,1,3,2
+E2729,Data Analysis,2,4,2
+E2730,ML,3,3,0
+E2731,Excel,2,4,2
+E2732,Data Analysis,1,3,2
+E2733,Excel,3,3,0
+E2734,Python,1,4,3
+E2735,SQL,3,3,0
+E2736,ML,2,4,2
+E2737,Data Analysis,1,3,2
+E2738,Excel,1,3,2
+E2739,Java,2,3,1
+E2740,Java,1,3,2
+E2741,Excel,1,3,2
+E2742,Excel,1,3,2
+E2743,ML,3,3,0
+E2744,Java,1,3,2
+E2745,Excel,3,3,0
+E2746,Data Analysis,2,4,2
+E2747,Java,1,3,2
+E2748,ML,3,4,1
+E2749,Java,3,3,0
+E2750,Java,3,3,0
+E2751,SQL,1,3,2
+E2752,ML,1,3,2
+E2753,Excel,1,3,2
+E2754,Excel,2,4,2
+E2755,ML,2,4,2
+E2756,Data Analysis,1,4,3
+E2757,SQL,2,3,1
+E2758,Python,2,3,1
+E2759,ML,1,3,2
+E2760,Excel,2,3,1
+E2761,SQL,3,3,0
+E2762,Python,1,4,3
+E2763,Python,2,3,1
+E2764,ML,1,3,2
+E2765,Python,3,3,0
+E2766,ML,2,3,1
+E2767,Data Analysis,3,3,0
+E2768,Python,1,3,2
+E2769,Python,3,3,0
+E2770,ML,2,4,2
+E2771,Python,2,3,1
+E2772,Java,1,3,2
+E2773,Data Analysis,1,3,2
+E2774,ML,2,3,1
+E2775,Java,2,4,2
+E2776,SQL,2,3,1
+E2777,ML,2,3,1
+E2778,ML,3,3,0
+E2779,ML,2,3,1
+E2780,SQL,3,3,0
+E2781,Data Analysis,2,3,1
+E2782,Data Analysis,3,4,1
+E2783,Python,1,4,3
+E2784,SQL,3,4,1
+E2785,Excel,1,3,2
+E2786,SQL,2,4,2
+E2787,Python,1,4,3
+E2788,Excel,2,4,2
+E2789,SQL,1,3,2
+E2790,ML,2,3,1
+E2791,Java,3,3,0
+E2792,Excel,2,4,2
+E2793,Python,2,3,1
+E2794,ML,3,3,0
+E2795,ML,3,4,1
+E2796,SQL,1,3,2
+E2797,SQL,2,3,1
+E2798,Data Analysis,2,3,1
+E2799,Data Analysis,3,4,1
+E2800,Excel,3,3,0
+E2801,Java,2,3,1
+E2802,Java,1,3,2
+E2803,ML,1,3,2
+E2804,Data Analysis,1,4,3
+E2805,Data Analysis,3,4,1
+E2806,Data Analysis,2,4,2
+E2807,SQL,1,3,2
+E2808,SQL,3,3,0
+E2809,Java,2,4,2
+E2810,Data Analysis,3,4,1
+E2811,ML,2,4,2
+E2812,Data Analysis,1,3,2
+E2813,ML,3,3,0
+E2814,Python,3,3,0
+E2815,ML,3,4,1
+E2816,Data Analysis,2,4,2
+E2817,Data Analysis,2,3,1
+E2818,ML,1,3,2
+E2819,ML,2,3,1
+E2820,ML,1,3,2
+E2821,Excel,1,3,2
+E2822,Data Analysis,2,3,1
+E2823,ML,2,3,1
+E2824,ML,1,3,2
+E2825,SQL,3,4,1
+E2826,Python,1,3,2
+E2827,SQL,1,3,2
+E2828,Python,3,4,1
+E2829,Python,1,4,3
+E2830,Java,1,3,2
+E2831,Data Analysis,3,3,0
+E2832,Data Analysis,1,3,2
+E2833,SQL,2,4,2
+E2834,Java,2,3,1
+E2835,SQL,1,3,2
+E2836,Excel,1,3,2
+E2837,Data Analysis,2,3,1
+E2838,SQL,2,3,1
+E2839,Data Analysis,2,3,1
+E2840,Data Analysis,3,3,0
+E2841,Java,1,3,2
+E2842,SQL,1,3,2
+E2843,Excel,3,3,0
+E2844,Data Analysis,3,3,0
+E2845,ML,3,4,1
+E2846,ML,3,3,0
+E2847,Python,1,3,2
+E2848,ML,3,3,0
+E2849,Java,3,3,0
+E2850,Excel,3,3,0
+E2851,ML,1,3,2
+E2852,SQL,1,3,2
+E2853,Java,1,4,3
+E2854,Data Analysis,2,3,1
+E2855,Excel,1,3,2
+E2856,ML,1,3,2
+E2857,Python,2,4,2
+E2858,Excel,3,3,0
+E2859,Excel,3,3,0
+E2860,Data Analysis,3,3,0
+E2861,Excel,1,3,2
+E2862,ML,2,3,1
+E2863,Python,1,3,2
+E2864,Python,3,3,0
+E2865,Python,2,3,1
+E2866,Excel,2,3,1
+E2867,Data Analysis,3,3,0
+E2868,Java,1,3,2
+E2869,ML,2,4,2
+E2870,Python,2,3,1
+E2871,ML,3,3,0
+E2872,Excel,1,3,2
+E2873,SQL,2,3,1
+E2874,SQL,1,4,3
+E2875,Python,3,3,0
+E2876,Python,1,3,2
+E2877,ML,2,4,2
+E2878,SQL,3,3,0
+E2879,Python,3,3,0
+E2880,Java,1,4,3
+E2881,Data Analysis,3,3,0
+E2882,Excel,3,4,1
+E2883,Excel,2,4,2
+E2884,ML,2,3,1
+E2885,Data Analysis,3,3,0
+E2886,Excel,2,3,1
+E2887,Python,2,3,1
+E2888,SQL,3,3,0
+E2889,Data Analysis,1,3,2
+E2890,Data Analysis,1,4,3
+E2891,Java,2,3,1
+E2892,Data Analysis,1,3,2
+E2893,SQL,2,4,2
+E2894,Data Analysis,3,4,1
+E2895,Excel,1,3,2
+E2896,Python,2,3,1
+E2897,SQL,3,3,0
+E2898,Data Analysis,2,3,1
+E2899,Java,2,3,1
+E2900,Python,3,3,0
+E2901,ML,2,3,1
+E2902,Excel,1,3,2
+E2903,Data Analysis,3,3,0
+E2904,Python,1,3,2
+E2905,Java,1,3,2
+E2906,SQL,3,3,0
+E2907,SQL,1,4,3
+E2908,ML,1,4,3
+E2909,Java,3,3,0
+E2910,SQL,3,4,1
+E2911,Python,1,3,2
+E2912,Excel,2,3,1
+E2913,SQL,1,3,2
+E2914,ML,2,4,2
+E2915,Data Analysis,3,3,0
+E2916,ML,2,3,1
+E2917,Data Analysis,3,3,0
+E2918,Data Analysis,3,3,0
+E2919,Python,3,3,0
+E2920,Java,3,3,0
+E2921,Python,3,3,0
+E2922,Java,3,3,0
+E2923,SQL,1,3,2
+E2924,Python,1,3,2
+E2925,Data Analysis,3,3,0
+E2926,SQL,2,3,1
+E2927,Java,3,3,0
+E2928,SQL,3,3,0
+E2929,SQL,3,4,1
+E2930,Data Analysis,3,4,1
+E2931,ML,2,3,1
+E2932,Excel,3,3,0
+E2933,Excel,2,3,1
+E2934,Java,1,4,3
+E2935,Excel,1,3,2
+E2936,Java,1,3,2
+E2937,Excel,2,3,1
+E2938,Data Analysis,1,3,2
+E2939,SQL,1,3,2
+E2940,Python,1,3,2
+E2941,SQL,1,3,2
+E2942,SQL,2,3,1
+E2943,Data Analysis,1,3,2
+E2944,Java,1,4,3
+E2945,Python,3,4,1
+E2946,Java,1,3,2
+E2947,Java,2,4,2
+E2948,Data Analysis,1,3,2
+E2949,SQL,2,4,2
+E2950,Data Analysis,1,4,3
+E2951,Excel,2,3,1
+E2952,Excel,3,3,0
+E2953,Python,2,4,2
+E2954,ML,3,4,1
+E2955,ML,3,4,1
+E2956,SQL,1,4,3
+E2957,SQL,3,3,0
+E2958,Python,1,3,2
+E2959,Data Analysis,3,3,0
+E2960,Data Analysis,3,3,0
+E2961,ML,1,3,2
+E2962,Python,3,4,1
+E2963,Java,3,3,0
+E2964,Java,3,3,0
+E2965,Java,3,3,0
+E2966,Excel,2,3,1
+E2967,Python,1,3,2
+E2968,Data Analysis,3,4,1
+E2969,Python,3,4,1
+E2970,Java,1,3,2
+E2971,Python,1,3,2
+E2972,ML,1,3,2
+E2973,SQL,2,3,1
+E2974,SQL,2,3,1
+E2975,Python,3,3,0
+E2976,Excel,3,3,0
+E2977,ML,2,3,1
+E2978,ML,2,3,1
+E2979,Data Analysis,2,4,2
+E2980,Excel,1,4,3
+E2981,Python,3,3,0
+E2982,Python,3,4,1
+E2983,SQL,2,4,2
+E2984,ML,3,3,0
+E2985,SQL,1,3,2
+E2986,Data Analysis,1,4,3
+E2987,Data Analysis,1,4,3
+E2988,ML,3,4,1
+E2989,Data Analysis,3,3,0
+E2990,ML,2,4,2
+E2991,Java,1,3,2
+E2992,Data Analysis,1,3,2
+E2993,Python,1,3,2
+E2994,Excel,1,3,2
+E2995,Data Analysis,1,4,3
+E2996,Excel,3,3,0
+E2997,ML,3,3,0
+E2998,Excel,2,3,1
+E2999,SQL,2,4,2
+E3000,ML,1,3,2
+E3001,Java,3,3,0
+E3002,Excel,1,3,2
+E3003,Python,1,3,2
+E3004,ML,1,3,2
+E3005,Data Analysis,1,3,2
+E3006,Excel,1,3,2
+E3007,ML,2,4,2
+E3008,Python,3,3,0
+E3009,Data Analysis,1,3,2
+E3010,Excel,1,4,3
+E3011,Data Analysis,3,4,1
+E3012,Java,2,3,1
+E3013,Java,2,3,1
+E3014,Excel,2,3,1
+E3015,Python,2,3,1
+E3016,Excel,2,3,1
+E3017,Java,1,3,2
+E3018,Excel,3,3,0
+E3019,ML,1,4,3
+E3020,SQL,2,3,1
+E3021,Data Analysis,3,3,0
+E3022,Data Analysis,1,4,3
+E3023,Python,3,4,1
+E3024,ML,3,4,1
+E3025,Python,2,3,1
+E3026,Excel,2,4,2
+E3027,Data Analysis,1,3,2
+E3028,Data Analysis,1,3,2
+E3029,Python,3,4,1
+E3030,SQL,2,3,1
+E3031,Java,1,3,2
+E3032,ML,1,3,2
+E3033,SQL,2,3,1
+E3034,SQL,3,3,0
+E3035,Python,3,3,0
+E3036,Excel,2,3,1
+E3037,Java,1,3,2
+E3038,Python,3,3,0
+E3039,Python,3,3,0
+E3040,ML,3,3,0
+E3041,Excel,2,3,1
+E3042,Python,2,3,1
+E3043,SQL,3,3,0
+E3044,SQL,3,3,0
+E3045,Java,2,4,2
+E3046,Data Analysis,1,3,2
+E3047,Java,1,3,2
+E3048,Java,1,3,2
+E3049,Data Analysis,3,3,0
+E3050,Data Analysis,2,3,1
+E3051,Python,3,3,0
+E3052,ML,3,3,0
+E3053,Java,2,3,1
+E3054,Python,3,3,0
+E3055,ML,3,4,1
+E3056,SQL,1,3,2
+E3057,Excel,1,3,2
+E3058,ML,2,4,2
+E3059,Python,2,3,1
+E3060,Python,2,4,2
+E3061,ML,3,3,0
+E3062,Java,1,3,2
+E3063,Python,2,4,2
+E3064,Data Analysis,3,3,0
+E3065,Data Analysis,3,3,0
+E3066,Java,3,3,0
+E3067,Python,3,4,1
+E3068,Java,3,3,0
+E3069,Excel,3,3,0
+E3070,Java,2,3,1
+E3071,Python,2,3,1
+E3072,Excel,1,3,2
+E3073,Data Analysis,3,4,1
+E3074,Data Analysis,2,3,1
+E3075,Java,1,3,2
+E3076,Excel,3,4,1
+E3077,ML,2,4,2
+E3078,ML,1,4,3
+E3079,SQL,1,4,3
+E3080,SQL,1,4,3
+E3081,Data Analysis,1,3,2
+E3082,Excel,1,3,2
+E3083,ML,2,3,1
+E3084,Data Analysis,1,3,2
+E3085,Python,2,4,2
+E3086,SQL,2,4,2
+E3087,Data Analysis,2,3,1
+E3088,Data Analysis,3,3,0
+E3089,ML,1,3,2
+E3090,Python,2,3,1
+E3091,Python,2,3,1
+E3092,Excel,1,4,3
+E3093,Data Analysis,1,3,2
+E3094,Data Analysis,3,3,0
+E3095,Java,3,3,0
+E3096,Java,1,4,3
+E3097,Data Analysis,3,4,1
+E3098,Python,1,3,2
+E3099,Python,3,4,1
+E3100,Excel,3,3,0
+E3101,Data Analysis,1,3,2
+E3102,Data Analysis,3,3,0
+E3103,SQL,1,4,3
+E3104,Java,3,3,0
+E3105,ML,2,3,1
+E3106,Data Analysis,2,3,1
+E3107,Java,3,3,0
+E3108,Data Analysis,1,3,2
+E3109,Java,3,3,0
+E3110,ML,2,3,1
+E3111,Excel,2,4,2
+E3112,SQL,1,3,2
+E3113,ML,1,3,2
+E3114,Python,1,3,2
+E3115,ML,1,4,3
+E3116,ML,1,3,2
+E3117,Excel,3,3,0
+E3118,Python,1,3,2
+E3119,Excel,3,3,0
+E3120,SQL,3,4,1
+E3121,Excel,2,4,2
+E3122,Excel,3,3,0
+E3123,Python,2,3,1
+E3124,Excel,1,4,3
+E3125,Data Analysis,1,4,3
+E3126,SQL,2,3,1
+E3127,Java,2,3,1
+E3128,ML,1,4,3
+E3129,Java,3,3,0
+E3130,ML,2,3,1
+E3131,Python,3,3,0
+E3132,Data Analysis,1,3,2
+E3133,Java,1,3,2
+E3134,SQL,2,3,1
+E3135,ML,3,3,0
+E3136,Excel,3,4,1
+E3137,SQL,1,4,3
+E3138,SQL,3,3,0
+E3139,Java,1,4,3
+E3140,ML,1,3,2
+E3141,Java,2,3,1
+E3142,Python,2,3,1
+E3143,ML,2,3,1
+E3144,Excel,1,3,2
+E3145,Excel,3,3,0
+E3146,Excel,1,4,3
+E3147,Python,1,3,2
+E3148,Excel,2,3,1
+E3149,Data Analysis,1,3,2
+E3150,Data Analysis,1,3,2
+E3151,Python,2,3,1
+E3152,Python,2,3,1
+E3153,Python,1,3,2
+E3154,Python,1,3,2
+E3155,Excel,2,4,2
+E3156,ML,3,3,0
+E3157,SQL,2,3,1
+E3158,Python,3,3,0
+E3159,Python,3,4,1
+E3160,Java,3,3,0
+E3161,SQL,1,3,2
+E3162,SQL,3,4,1
+E3163,Java,3,3,0
+E3164,Python,2,4,2
+E3165,Python,2,3,1
+E3166,Java,1,3,2
+E3167,Java,2,3,1
+E3168,SQL,3,3,0
+E3169,Python,3,3,0
+E3170,Java,1,3,2
+E3171,SQL,2,3,1
+E3172,Java,1,4,3
+E3173,Data Analysis,1,3,2
+E3174,SQL,3,3,0
+E3175,Java,2,3,1
+E3176,Excel,1,3,2
+E3177,Excel,3,3,0
+E3178,Data Analysis,2,4,2
+E3179,Data Analysis,3,4,1
+E3180,SQL,2,3,1
+E3181,Excel,3,3,0
+E3182,Excel,3,4,1
+E3183,Data Analysis,2,3,1
+E3184,Excel,2,3,1
+E3185,ML,2,3,1
+E3186,Data Analysis,1,3,2
+E3187,Data Analysis,2,4,2
+E3188,Java,1,3,2
+E3189,ML,2,3,1
+E3190,Excel,3,4,1
+E3191,ML,1,3,2
+E3192,Excel,2,3,1
+E3193,Excel,1,3,2
+E3194,SQL,1,3,2
+E3195,SQL,3,3,0
+E3196,Java,3,3,0
+E3197,Excel,3,4,1
+E3198,Java,3,4,1
+E3199,Data Analysis,2,3,1
+E3200,Java,1,3,2
+E3201,ML,1,3,2
+E3202,Excel,1,3,2
+E3203,Excel,3,3,0
+E3204,ML,1,3,2
+E3205,ML,2,3,1
+E3206,Python,1,3,2
+E3207,Python,3,3,0
+E3208,Java,2,3,1
+E3209,Python,1,3,2
+E3210,Python,3,3,0
+E3211,Excel,2,4,2
+E3212,ML,1,3,2
+E3213,Python,1,3,2
+E3214,Excel,2,3,1
+E3215,Java,2,3,1
+E3216,Python,2,3,1
+E3217,Excel,1,3,2
+E3218,Excel,1,4,3
+E3219,Excel,3,3,0
+E3220,SQL,1,3,2
+E3221,Data Analysis,1,3,2
+E3222,Excel,3,3,0
+E3223,Python,1,4,3
+E3224,ML,3,4,1
+E3225,ML,3,4,1
+E3226,Java,2,3,1
+E3227,Python,1,4,3
+E3228,SQL,1,3,2
+E3229,Data Analysis,2,3,1
+E3230,Data Analysis,1,3,2
+E3231,Excel,3,3,0
+E3232,ML,1,3,2
+E3233,Python,1,3,2
+E3234,Java,2,3,1
+E3235,SQL,3,4,1
+E3236,Python,3,3,0
+E3237,Excel,3,3,0
+E3238,SQL,1,3,2
+E3239,Python,1,3,2
+E3240,SQL,1,3,2
+E3241,Data Analysis,3,3,0
+E3242,SQL,1,3,2
+E3243,ML,3,3,0
+E3244,ML,1,3,2
+E3245,Java,1,4,3
+E3246,SQL,1,4,3
+E3247,Java,3,3,0
+E3248,SQL,2,3,1
+E3249,SQL,2,3,1
+E3250,Excel,3,3,0
+E3251,Data Analysis,1,4,3
+E3252,Data Analysis,3,3,0
+E3253,ML,2,3,1
+E3254,Python,3,3,0
+E3255,Python,2,3,1
+E3256,Data Analysis,1,3,2
+E3257,Python,1,3,2
+E3258,ML,2,4,2
+E3259,ML,2,3,1
+E3260,Data Analysis,1,3,2
+E3261,ML,3,3,0
+E3262,SQL,2,3,1
+E3263,Java,1,4,3
+E3264,Python,1,3,2
+E3265,Java,3,3,0
+E3266,Excel,1,3,2
+E3267,ML,3,4,1
+E3268,Java,3,3,0
+E3269,Data Analysis,1,3,2
+E3270,SQL,3,3,0
+E3271,Java,1,3,2
+E3272,Data Analysis,1,4,3
+E3273,Java,3,4,1
+E3274,Python,3,3,0
+E3275,ML,2,3,1
+E3276,Excel,1,4,3
+E3277,Python,3,3,0
+E3278,SQL,2,3,1
+E3279,Data Analysis,1,4,3
+E3280,Data Analysis,1,4,3
+E3281,Java,3,3,0
+E3282,Java,2,3,1
+E3283,Data Analysis,2,4,2
+E3284,Excel,1,4,3
+E3285,Excel,3,4,1
+E3286,ML,1,4,3
+E3287,Excel,3,4,1
+E3288,Excel,3,3,0
+E3289,Python,2,3,1
+E3290,ML,2,3,1
+E3291,Excel,2,3,1
+E3292,SQL,1,4,3
+E3293,Python,2,3,1
+E3294,Excel,1,3,2
+E3295,Excel,3,3,0
+E3296,Excel,1,4,3
+E3297,ML,3,3,0
+E3298,Java,2,3,1
+E3299,SQL,1,3,2
+E3300,Data Analysis,1,3,2
+E3301,Java,1,3,2
+E3302,SQL,1,3,2
+E3303,ML,1,3,2
+E3304,SQL,3,4,1
+E3305,Excel,2,4,2
+E3306,Java,1,3,2
+E3307,SQL,2,3,1
+E3308,SQL,2,3,1
+E3309,SQL,2,3,1
+E3310,ML,2,3,1
+E3311,Java,1,3,2
+E3312,Java,3,3,0
+E3313,ML,1,3,2
+E3314,Excel,1,4,3
+E3315,SQL,3,3,0
+E3316,ML,2,4,2
+E3317,Data Analysis,2,3,1
+E3318,Java,1,3,2
+E3319,Data Analysis,3,3,0
+E3320,Data Analysis,2,3,1
+E3321,Excel,2,4,2
+E3322,Java,2,3,1
+E3323,Data Analysis,1,3,2
+E3324,Java,3,3,0
+E3325,SQL,1,3,2
+E3326,ML,2,3,1
+E3327,Python,2,3,1
+E3328,Java,1,3,2
+E3329,SQL,1,3,2
+E3330,Data Analysis,2,3,1
+E3331,ML,2,3,1
+E3332,Python,3,3,0
+E3333,Excel,3,3,0
+E3334,Excel,3,3,0
+E3335,Java,1,3,2
+E3336,Java,3,4,1
+E3337,SQL,2,4,2
+E3338,Python,3,3,0
+E3339,Java,1,3,2
+E3340,Data Analysis,1,4,3
+E3341,Java,2,3,1
+E3342,Excel,3,3,0
+E3343,Python,1,3,2
+E3344,SQL,3,4,1
+E3345,Python,3,3,0
+E3346,Java,1,4,3
+E3347,Java,2,4,2
+E3348,Java,2,3,1
+E3349,Python,2,4,2
+E3350,Java,1,3,2
+E3351,ML,2,3,1
+E3352,ML,1,3,2
+E3353,Java,1,3,2
+E3354,Excel,2,3,1
+E3355,Python,2,3,1
+E3356,SQL,2,4,2
+E3357,Python,2,3,1
+E3358,Python,2,3,1
+E3359,Java,1,3,2
+E3360,Data Analysis,1,3,2
+E3361,ML,3,3,0
+E3362,Data Analysis,3,3,0
+E3363,SQL,1,3,2
+E3364,Python,3,3,0
+E3365,SQL,1,3,2
+E3366,SQL,1,3,2
+E3367,Excel,1,3,2
+E3368,ML,2,3,1
+E3369,Excel,3,4,1
+E3370,Data Analysis,3,3,0
+E3371,ML,3,3,0
+E3372,Java,1,4,3
+E3373,Java,3,3,0
+E3374,Java,3,3,0
+E3375,SQL,2,3,1
+E3376,SQL,2,3,1
+E3377,ML,3,4,1
+E3378,Python,3,3,0
+E3379,ML,1,3,2
+E3380,Excel,1,4,3
+E3381,Excel,3,4,1
+E3382,Excel,2,4,2
+E3383,Excel,2,3,1
+E3384,SQL,3,3,0
+E3385,Excel,3,3,0
+E3386,Data Analysis,3,3,0
+E3387,SQL,3,3,0
+E3388,Python,2,3,1
+E3389,SQL,1,3,2
+E3390,SQL,2,3,1
+E3391,SQL,1,3,2
+E3392,ML,2,3,1
+E3393,Data Analysis,3,3,0
+E3394,Excel,1,3,2
+E3395,Python,2,3,1
+E3396,Java,1,4,3
+E3397,ML,2,3,1
+E3398,Data Analysis,1,3,2
+E3399,Python,3,4,1
+E3400,Excel,2,4,2
+E3401,ML,1,3,2
+E3402,Java,3,4,1
+E3403,ML,2,3,1
+E3404,Excel,3,4,1
+E3405,ML,2,4,2
+E3406,Java,2,3,1
+E3407,SQL,2,3,1
+E3408,Data Analysis,1,4,3
+E3409,Data Analysis,1,3,2
+E3410,ML,2,4,2
+E3411,ML,2,4,2
+E3412,ML,3,3,0
+E3413,Java,2,3,1
+E3414,Excel,1,4,3
+E3415,Java,1,3,2
+E3416,Python,3,4,1
+E3417,Python,2,4,2
+E3418,Data Analysis,3,3,0
+E3419,Excel,3,3,0
+E3420,Data Analysis,3,3,0
+E3421,Excel,1,3,2
+E3422,SQL,3,3,0
+E3423,Excel,1,3,2
+E3424,Excel,1,4,3
+E3425,Excel,3,4,1
+E3426,SQL,3,3,0
+E3427,Python,1,3,2
+E3428,SQL,3,3,0
+E3429,SQL,2,3,1
+E3430,Python,2,3,1
+E3431,Python,2,3,1
+E3432,Python,1,3,2
+E3433,Python,3,3,0
+E3434,Python,2,3,1
+E3435,SQL,3,3,0
+E3436,ML,3,3,0
+E3437,Data Analysis,3,3,0
+E3438,Java,2,3,1
+E3439,Data Analysis,1,3,2
+E3440,Data Analysis,1,4,3
+E3441,SQL,3,3,0
+E3442,Java,1,3,2
+E3443,ML,3,3,0
+E3444,SQL,1,3,2
+E3445,Java,3,4,1
+E3446,Data Analysis,3,3,0
+E3447,Data Analysis,1,3,2
+E3448,Data Analysis,1,3,2
+E3449,SQL,1,3,2
+E3450,Excel,2,3,1
+E3451,Java,1,3,2
+E3452,Python,3,4,1
+E3453,Excel,2,4,2
+E3454,SQL,3,3,0
+E3455,Data Analysis,2,3,1
+E3456,ML,1,3,2
+E3457,Excel,2,4,2
+E3458,Python,3,3,0
+E3459,Python,3,3,0
+E3460,Python,3,3,0
+E3461,Java,2,3,1
+E3462,Java,1,4,3
+E3463,Java,2,3,1
+E3464,Java,2,4,2
+E3465,Java,2,3,1
+E3466,Excel,2,3,1
+E3467,SQL,2,3,1
+E3468,Java,1,3,2
+E3469,ML,3,3,0
+E3470,Python,1,4,3
+E3471,Data Analysis,2,3,1
+E3472,Data Analysis,2,3,1
+E3473,Data Analysis,3,4,1
+E3474,SQL,1,3,2
+E3475,Excel,1,4,3
+E3476,Python,2,3,1
+E3477,Java,1,3,2
+E3478,Data Analysis,3,3,0
+E3479,ML,3,4,1
+E3480,Java,2,3,1
+E3481,ML,3,3,0
+E3482,Data Analysis,3,3,0
+E3483,SQL,2,4,2
+E3484,ML,2,4,2
+E3485,Java,1,4,3
+E3486,Python,3,3,0
+E3487,Excel,1,4,3
+E3488,Python,3,3,0
+E3489,Data Analysis,1,3,2
+E3490,Java,2,3,1
+E3491,Excel,2,3,1
+E3492,Python,2,3,1
+E3493,Python,3,3,0
+E3494,SQL,2,3,1
+E3495,Java,2,4,2
+E3496,SQL,2,3,1
+E3497,Java,1,3,2
+E3498,Java,2,3,1
+E3499,Java,2,3,1
+E3500,ML,1,3,2
+E3501,Python,1,4,3
+E3502,Excel,1,3,2
+E3503,Java,2,3,1
+E3504,Data Analysis,1,3,2
+E3505,Excel,3,3,0
+E3506,ML,3,3,0
+E3507,Python,3,3,0
+E3508,Java,3,3,0
+E3509,Python,2,3,1
+E3510,Data Analysis,2,3,1
+E3511,ML,3,3,0
+E3512,Python,3,3,0
+E3513,Data Analysis,3,3,0
+E3514,ML,2,3,1
+E3515,ML,3,4,1
+E3516,SQL,3,3,0
+E3517,Excel,1,3,2
+E3518,Java,2,3,1
+E3519,Excel,3,3,0
+E3520,SQL,2,4,2
+E3521,ML,2,4,2
+E3522,Python,3,4,1
+E3523,SQL,3,3,0
+E3524,Data Analysis,3,4,1
+E3525,SQL,3,3,0
+E3526,SQL,3,4,1
+E3527,SQL,1,3,2
+E3528,ML,2,3,1
+E3529,Excel,2,3,1
+E3530,ML,3,3,0
+E3531,Data Analysis,3,3,0
+E3532,Java,1,3,2
+E3533,Java,3,4,1
+E3534,Python,3,3,0
+E3535,ML,1,3,2
+E3536,SQL,3,3,0
+E3537,Data Analysis,3,4,1
+E3538,Java,2,4,2
+E3539,Python,1,3,2
+E3540,Data Analysis,1,3,2
+E3541,Data Analysis,3,3,0
+E3542,Excel,1,3,2
+E3543,SQL,3,3,0
+E3544,ML,3,3,0
+E3545,Java,1,3,2
+E3546,Java,1,3,2
+E3547,Python,1,4,3
+E3548,Java,3,3,0
+E3549,Python,1,3,2
+E3550,Java,1,4,3
+E3551,Excel,1,4,3
+E3552,Data Analysis,2,4,2
+E3553,Data Analysis,2,3,1
+E3554,SQL,1,3,2
+E3555,ML,1,3,2
+E3556,SQL,2,3,1
+E3557,SQL,3,3,0
+E3558,Data Analysis,1,4,3
+E3559,Java,1,3,2
+E3560,ML,2,3,1
+E3561,ML,3,3,0
+E3562,Excel,2,3,1
+E3563,Python,1,4,3
+E3564,ML,3,3,0
+E3565,Data Analysis,3,3,0
+E3566,SQL,3,3,0
+E3567,Data Analysis,2,3,1
+E3568,Excel,2,3,1
+E3569,Java,3,3,0
+E3570,SQL,3,3,0
+E3571,Excel,1,3,2
+E3572,SQL,3,3,0
+E3573,Java,1,3,2
+E3574,ML,3,3,0
+E3575,Data Analysis,1,4,3
+E3576,SQL,2,3,1
+E3577,ML,1,3,2
+E3578,Data Analysis,3,4,1
+E3579,Data Analysis,3,4,1
+E3580,Java,1,3,2
+E3581,Excel,3,3,0
+E3582,ML,2,3,1
+E3583,Java,2,4,2
+E3584,SQL,1,3,2
+E3585,Java,1,4,3
+E3586,SQL,2,3,1
+E3587,ML,3,3,0
+E3588,ML,3,3,0
+E3589,SQL,2,3,1
+E3590,Python,1,3,2
+E3591,SQL,3,3,0
+E3592,ML,1,3,2
+E3593,Excel,1,4,3
+E3594,SQL,1,3,2
+E3595,ML,3,3,0
+E3596,Java,3,3,0
+E3597,Python,3,4,1
+E3598,Excel,3,3,0
+E3599,SQL,1,3,2
+E3600,SQL,1,3,2
+E3601,Java,2,3,1
+E3602,Data Analysis,1,3,2
+E3603,Java,3,3,0
+E3604,ML,3,3,0
+E3605,Data Analysis,2,3,1
+E3606,SQL,3,3,0
+E3607,Java,2,3,1
+E3608,Java,3,3,0
+E3609,ML,2,3,1
+E3610,ML,2,3,1
+E3611,Data Analysis,1,3,2
+E3612,Excel,3,3,0
+E3613,Data Analysis,2,4,2
+E3614,Java,1,3,2
+E3615,Python,1,3,2
+E3616,Java,1,3,2
+E3617,SQL,1,4,3
+E3618,Excel,2,3,1
+E3619,Data Analysis,2,3,1
+E3620,ML,2,4,2
+E3621,ML,1,3,2
+E3622,Excel,2,3,1
+E3623,Python,1,3,2
+E3624,ML,3,3,0
+E3625,ML,3,3,0
+E3626,Python,3,3,0
+E3627,Excel,3,3,0
+E3628,Python,2,3,1
+E3629,Data Analysis,1,4,3
+E3630,SQL,1,4,3
+E3631,Java,1,3,2
+E3632,Java,1,4,3
+E3633,Excel,2,3,1
+E3634,Python,1,3,2
+E3635,Java,1,3,2
+E3636,Python,1,3,2
+E3637,Excel,1,3,2
+E3638,ML,3,3,0
+E3639,Data Analysis,3,3,0
+E3640,Data Analysis,1,3,2
+E3641,Python,3,4,1
+E3642,Python,2,4,2
+E3643,Java,1,3,2
+E3644,ML,2,3,1
+E3645,SQL,2,3,1
+E3646,ML,2,3,1
+E3647,Data Analysis,2,4,2
+E3648,Java,1,3,2
+E3649,Java,3,3,0
+E3650,SQL,3,3,0
+E3651,ML,3,3,0
+E3652,Data Analysis,1,3,2
+E3653,Java,1,3,2
+E3654,ML,1,4,3
+E3655,SQL,2,3,1
+E3656,Python,2,3,1
+E3657,SQL,3,3,0
+E3658,Excel,1,3,2
+E3659,Data Analysis,2,3,1
+E3660,ML,2,3,1
+E3661,Data Analysis,3,3,0
+E3662,Excel,2,4,2
+E3663,Java,1,4,3
+E3664,Excel,1,4,3
+E3665,Excel,1,4,3
+E3666,Excel,1,3,2
+E3667,ML,1,4,3
+E3668,Java,2,3,1
+E3669,Data Analysis,3,3,0
+E3670,ML,3,4,1
+E3671,Excel,3,3,0
+E3672,Data Analysis,1,4,3
+E3673,Data Analysis,1,3,2
+E3674,Excel,3,4,1
+E3675,Excel,3,3,0
+E3676,SQL,2,3,1
+E3677,ML,3,3,0
+E3678,Excel,1,3,2
+E3679,Java,3,3,0
+E3680,Python,2,3,1
+E3681,SQL,1,3,2
+E3682,Data Analysis,2,3,1
+E3683,Python,1,4,3
+E3684,Data Analysis,1,4,3
+E3685,Excel,1,4,3
+E3686,ML,2,3,1
+E3687,ML,1,4,3
+E3688,Java,3,3,0
+E3689,SQL,3,3,0
+E3690,ML,2,3,1
+E3691,ML,3,3,0
+E3692,Data Analysis,3,3,0
+E3693,SQL,3,3,0
+E3694,Python,3,4,1
+E3695,Excel,3,3,0
+E3696,ML,1,3,2
+E3697,SQL,3,3,0
+E3698,ML,2,3,1
+E3699,SQL,2,3,1
+E3700,Data Analysis,1,3,2
+E3701,ML,1,3,2
+E3702,ML,3,3,0
+E3703,ML,3,3,0
+E3704,Java,1,3,2
+E3705,Java,2,3,1
+E3706,Java,2,4,2
+E3707,Java,2,3,1
+E3708,Python,3,3,0
+E3709,Python,3,3,0
+E3710,ML,1,3,2
+E3711,Data Analysis,3,3,0
+E3712,Excel,2,3,1
+E3713,Python,1,3,2
+E3714,SQL,1,4,3
+E3715,SQL,2,4,2
+E3716,Java,3,3,0
+E3717,Java,3,3,0
+E3718,Data Analysis,3,3,0
+E3719,ML,3,4,1
+E3720,Excel,1,3,2
+E3721,SQL,1,3,2
+E3722,Java,1,4,3
+E3723,Excel,2,4,2
+E3724,Java,2,3,1
+E3725,ML,1,3,2
+E3726,Java,2,3,1
+E3727,SQL,3,4,1
+E3728,Python,2,3,1
+E3729,Java,2,3,1
+E3730,Excel,1,4,3
+E3731,Excel,2,3,1
+E3732,Data Analysis,1,3,2
+E3733,SQL,2,3,1
+E3734,ML,2,4,2
+E3735,Data Analysis,3,3,0
+E3736,Excel,1,4,3
+E3737,Python,3,3,0
+E3738,ML,3,3,0
+E3739,Excel,2,3,1
+E3740,Excel,1,3,2
+E3741,Data Analysis,1,3,2
+E3742,Data Analysis,1,3,2
+E3743,Java,3,4,1
+E3744,Excel,2,3,1
+E3745,Excel,2,3,1
+E3746,Python,2,3,1
+E3747,Data Analysis,3,3,0
+E3748,Python,1,3,2
+E3749,Data Analysis,2,3,1
+E3750,Java,3,4,1
+E3751,SQL,3,3,0
+E3752,Python,3,3,0
+E3753,Excel,1,3,2
+E3754,ML,3,3,0
+E3755,Java,2,3,1
+E3756,SQL,1,3,2
+E3757,Python,2,4,2
+E3758,Excel,2,3,1
+E3759,Excel,3,3,0
+E3760,Data Analysis,3,4,1
+E3761,ML,3,3,0
+E3762,Excel,2,3,1
+E3763,SQL,3,3,0
+E3764,Data Analysis,3,3,0
+E3765,Python,2,3,1
+E3766,Excel,1,4,3
+E3767,Data Analysis,3,3,0
+E3768,Java,2,4,2
+E3769,Python,2,3,1
+E3770,Java,2,4,2
+E3771,ML,3,3,0
+E3772,SQL,3,3,0
+E3773,Data Analysis,3,3,0
+E3774,Excel,3,3,0
+E3775,Python,3,3,0
+E3776,ML,1,3,2
+E3777,Python,3,3,0
+E3778,Excel,2,3,1
+E3779,Excel,3,3,0
+E3780,Python,2,3,1
+E3781,Excel,2,3,1
+E3782,SQL,1,3,2
+E3783,Data Analysis,3,3,0
+E3784,Data Analysis,2,4,2
+E3785,Java,1,3,2
+E3786,Python,2,3,1
+E3787,Python,1,3,2
+E3788,ML,1,3,2
+E3789,Java,2,3,1
+E3790,Data Analysis,2,3,1
+E3791,Java,1,3,2
+E3792,ML,1,4,3
+E3793,Java,3,3,0
+E3794,Java,1,3,2
+E3795,SQL,3,3,0
+E3796,Data Analysis,3,3,0
+E3797,SQL,3,3,0
+E3798,Data Analysis,1,3,2
+E3799,Java,2,4,2
+E3800,Data Analysis,3,4,1
+E3801,Python,3,3,0
+E3802,SQL,1,4,3
+E3803,ML,1,4,3
+E3804,Python,3,3,0
+E3805,Python,2,4,2
+E3806,Excel,1,3,2
+E3807,Python,2,3,1
+E3808,Python,1,4,3
+E3809,Excel,2,3,1
+E3810,Java,3,3,0
+E3811,Java,1,3,2
+E3812,ML,2,3,1
+E3813,Data Analysis,1,3,2
+E3814,SQL,2,3,1
+E3815,Excel,1,3,2
+E3816,Java,2,3,1
+E3817,Excel,1,3,2
+E3818,Data Analysis,2,4,2
+E3819,SQL,2,4,2
+E3820,Python,3,3,0
+E3821,Excel,3,3,0
+E3822,Java,3,3,0
+E3823,SQL,1,3,2
+E3824,Data Analysis,2,3,1
+E3825,Python,3,3,0
+E3826,Excel,1,3,2
+E3827,Excel,3,3,0
+E3828,SQL,2,3,1
+E3829,SQL,3,3,0
+E3830,ML,2,3,1
+E3831,Python,2,3,1
+E3832,Excel,3,4,1
+E3833,ML,1,3,2
+E3834,Data Analysis,2,3,1
+E3835,ML,3,3,0
+E3836,ML,2,3,1
+E3837,Java,1,4,3
+E3838,ML,1,4,3
+E3839,Python,2,4,2
+E3840,Python,3,3,0
+E3841,ML,2,4,2
+E3842,SQL,3,3,0
+E3843,ML,3,3,0
+E3844,Data Analysis,2,3,1
+E3845,Java,2,4,2
+E3846,ML,1,3,2
+E3847,ML,2,4,2
+E3848,SQL,1,3,2
+E3849,SQL,2,4,2
+E3850,Python,3,3,0
+E3851,Python,2,3,1
+E3852,ML,1,3,2
+E3853,Python,1,4,3
+E3854,Data Analysis,1,4,3
+E3855,Python,1,4,3
+E3856,ML,2,3,1
+E3857,Excel,1,4,3
+E3858,Data Analysis,2,4,2
+E3859,Python,1,4,3
+E3860,Python,1,3,2
+E3861,SQL,1,4,3
+E3862,ML,1,3,2
+E3863,ML,2,3,1
+E3864,SQL,2,3,1
+E3865,Python,3,3,0
+E3866,Excel,3,3,0
+E3867,Python,2,4,2
+E3868,Data Analysis,1,4,3
+E3869,Data Analysis,3,3,0
+E3870,ML,1,3,2
+E3871,Excel,1,4,3
+E3872,SQL,2,3,1
+E3873,Excel,3,4,1
+E3874,ML,2,4,2
+E3875,ML,2,3,1
+E3876,Excel,3,4,1
+E3877,Excel,3,4,1
+E3878,Python,1,3,2
+E3879,Data Analysis,3,4,1
+E3880,Data Analysis,2,4,2
+E3881,Java,2,3,1
+E3882,SQL,1,4,3
+E3883,Java,2,4,2
+E3884,Python,1,4,3
+E3885,Excel,1,3,2
+E3886,ML,2,3,1
+E3887,SQL,3,3,0
+E3888,Data Analysis,3,3,0
+E3889,ML,3,4,1
+E3890,ML,2,3,1
+E3891,Data Analysis,3,3,0
+E3892,Data Analysis,2,3,1
+E3893,SQL,3,3,0
+E3894,Data Analysis,1,4,3
+E3895,Python,2,3,1
+E3896,ML,2,3,1
+E3897,SQL,1,3,2
+E3898,Python,1,3,2
+E3899,SQL,2,3,1
+E3900,Java,1,3,2
+E3901,Excel,2,3,1
+E3902,Java,1,3,2
+E3903,Java,1,3,2
+E3904,Python,2,3,1
+E3905,Java,1,3,2
+E3906,Java,3,4,1
+E3907,Python,2,3,1
+E3908,SQL,2,3,1
+E3909,ML,3,3,0
+E3910,Data Analysis,2,3,1
+E3911,Java,2,3,1
+E3912,ML,1,4,3
+E3913,Java,2,3,1
+E3914,ML,3,3,0
+E3915,Data Analysis,1,3,2
+E3916,Python,2,4,2
+E3917,SQL,3,3,0
+E3918,ML,2,3,1
+E3919,Excel,3,4,1
+E3920,SQL,2,3,1
+E3921,Excel,2,4,2
+E3922,Java,3,3,0
+E3923,Python,2,3,1
+E3924,Java,3,3,0
+E3925,Java,3,4,1
+E3926,SQL,2,4,2
+E3927,Excel,1,3,2
+E3928,SQL,3,3,0
+E3929,Python,3,4,1
+E3930,Python,2,3,1
+E3931,Excel,2,3,1
+E3932,Java,3,3,0
+E3933,SQL,1,3,2
+E3934,Excel,2,3,1
+E3935,ML,3,3,0
+E3936,Java,1,3,2
+E3937,SQL,3,3,0
+E3938,Java,3,4,1
+E3939,Data Analysis,3,3,0
+E3940,Java,3,3,0
+E3941,Python,2,3,1
+E3942,Data Analysis,2,3,1
+E3943,Data Analysis,1,4,3
+E3944,Data Analysis,1,3,2
+E3945,Python,3,3,0
+E3946,Java,3,3,0
+E3947,Data Analysis,1,3,2
+E3948,Excel,3,3,0
+E3949,ML,1,3,2
+E3950,SQL,1,4,3
+E3951,Excel,2,4,2
+E3952,Data Analysis,1,3,2
+E3953,Excel,3,3,0
+E3954,Data Analysis,1,3,2
+E3955,SQL,3,3,0
+E3956,SQL,3,3,0
+E3957,Excel,3,3,0
+E3958,Python,2,3,1
+E3959,ML,2,3,1
+E3960,Java,3,3,0
+E3961,Data Analysis,1,3,2
+E3962,Data Analysis,2,3,1
+E3963,Java,2,3,1
+E3964,Excel,1,4,3
+E3965,Python,2,3,1
+E3966,Data Analysis,3,3,0
+E3967,SQL,2,4,2
+E3968,ML,3,3,0
+E3969,SQL,3,3,0
+E3970,Java,1,3,2
+E3971,Java,3,3,0
+E3972,Data Analysis,1,3,2
+E3973,Excel,1,3,2
+E3974,Java,2,3,1
+E3975,Data Analysis,3,3,0
+E3976,SQL,3,3,0
+E3977,ML,1,3,2
+E3978,Java,1,3,2
+E3979,Python,1,4,3
+E3980,Java,2,3,1
+E3981,Data Analysis,2,3,1
+E3982,Excel,2,3,1
+E3983,ML,3,3,0
+E3984,Java,1,3,2
+E3985,ML,1,3,2
+E3986,SQL,2,3,1
+E3987,Data Analysis,1,3,2
+E3988,SQL,3,3,0
+E3989,ML,2,3,1
+E3990,Java,3,3,0
+E3991,Java,2,3,1
+E3992,SQL,1,3,2
+E3993,Java,2,4,2
+E3994,SQL,3,3,0
+E3995,Data Analysis,2,3,1
+E3996,Java,2,3,1
+E3997,ML,3,3,0
+E3998,Data Analysis,3,3,0
+E3999,Python,1,3,2
+E4000,Java,3,3,0
+E4001,SQL,3,4,1
+E4002,Python,2,3,1
+E4003,SQL,3,4,1
+E4004,Data Analysis,3,3,0
+E4005,Excel,3,3,0
+E4006,Data Analysis,2,3,1
+E4007,SQL,3,3,0
+E4008,SQL,3,3,0
+E4009,ML,1,3,2
+E4010,Excel,3,3,0
+E4011,Java,2,3,1
+E4012,Java,1,3,2
+E4013,Java,2,4,2
+E4014,ML,3,3,0
+E4015,Excel,2,4,2
+E4016,SQL,3,3,0
+E4017,Python,1,3,2
+E4018,Java,1,3,2
+E4019,Data Analysis,2,3,1
+E4020,Data Analysis,1,4,3
+E4021,Excel,3,3,0
+E4022,Data Analysis,2,3,1
+E4023,ML,3,3,0
+E4024,Java,3,3,0
+E4025,Python,2,4,2
+E4026,ML,1,3,2
+E4027,Java,1,3,2
+E4028,ML,1,4,3
+E4029,Python,3,3,0
+E4030,Excel,1,4,3
+E4031,SQL,2,3,1
+E4032,SQL,2,3,1
+E4033,Data Analysis,3,3,0
+E4034,Excel,3,3,0
+E4035,Excel,1,3,2
+E4036,Data Analysis,3,3,0
+E4037,SQL,3,3,0
+E4038,Data Analysis,3,3,0
+E4039,Data Analysis,2,4,2
+E4040,SQL,2,3,1
+E4041,Python,1,3,2
+E4042,Data Analysis,2,3,1
+E4043,Python,3,3,0
+E4044,Python,1,3,2
+E4045,Java,1,3,2
+E4046,Java,1,3,2
+E4047,Data Analysis,2,3,1
+E4048,Data Analysis,2,4,2
+E4049,Data Analysis,2,3,1
+E4050,Data Analysis,1,3,2
+E4051,SQL,1,3,2
+E4052,Data Analysis,2,3,1
+E4053,Python,1,4,3
+E4054,Excel,2,3,1
+E4055,Excel,3,3,0
+E4056,Python,1,3,2
+E4057,Java,2,3,1
+E4058,Java,1,4,3
+E4059,ML,1,3,2
+E4060,SQL,1,3,2
+E4061,ML,3,4,1
+E4062,Python,1,3,2
+E4063,SQL,2,3,1
+E4064,Excel,2,3,1
+E4065,Python,2,3,1
+E4066,Java,1,3,2
+E4067,ML,1,3,2
+E4068,Java,1,3,2
+E4069,Java,3,3,0
+E4070,ML,3,3,0
+E4071,Java,1,4,3
+E4072,Data Analysis,1,3,2
+E4073,SQL,1,3,2
+E4074,SQL,1,3,2
+E4075,SQL,1,3,2
+E4076,SQL,2,3,1
+E4077,Python,2,3,1
+E4078,ML,3,3,0
+E4079,ML,1,4,3
+E4080,SQL,2,4,2
+E4081,Java,1,3,2
+E4082,ML,2,3,1
+E4083,Excel,2,3,1
+E4084,Excel,3,3,0
+E4085,Excel,1,3,2
+E4086,Data Analysis,1,3,2
+E4087,Python,2,3,1
+E4088,Java,3,3,0
+E4089,Python,1,3,2
+E4090,Excel,2,3,1
+E4091,ML,2,3,1
+E4092,Excel,3,3,0
+E4093,Python,3,4,1
+E4094,Excel,1,3,2
+E4095,SQL,3,3,0
+E4096,SQL,2,3,1
+E4097,Python,3,4,1
+E4098,Data Analysis,2,3,1
+E4099,Excel,1,3,2
+E4100,SQL,2,3,1
+E4101,Data Analysis,2,4,2
+E4102,Excel,3,4,1
+E4103,SQL,1,3,2
+E4104,ML,1,3,2
+E4105,Data Analysis,2,3,1
+E4106,ML,3,3,0
+E4107,Python,3,3,0
+E4108,Java,2,4,2
+E4109,SQL,3,3,0
+E4110,SQL,1,3,2
+E4111,Python,1,3,2
+E4112,Data Analysis,1,4,3
+E4113,SQL,1,3,2
+E4114,ML,1,3,2
+E4115,Python,2,3,1
+E4116,Java,2,4,2
+E4117,Data Analysis,1,3,2
+E4118,Python,2,3,1
+E4119,Java,3,3,0
+E4120,Data Analysis,3,3,0
+E4121,ML,1,3,2
+E4122,Data Analysis,2,3,1
+E4123,Python,1,3,2
+E4124,Excel,3,4,1
+E4125,Data Analysis,1,3,2
+E4126,Excel,3,3,0
+E4127,ML,1,3,2
+E4128,SQL,3,3,0
+E4129,Data Analysis,3,3,0
+E4130,Python,1,3,2
+E4131,Excel,3,3,0
+E4132,SQL,3,3,0
+E4133,ML,2,3,1
+E4134,Excel,2,4,2
+E4135,SQL,3,4,1
+E4136,Python,3,4,1
+E4137,SQL,1,3,2
+E4138,Excel,1,3,2
+E4139,Python,1,3,2
+E4140,Excel,2,4,2
+E4141,Python,1,3,2
+E4142,Java,1,3,2
+E4143,Excel,1,3,2
+E4144,Java,1,3,2
+E4145,Data Analysis,1,3,2
+E4146,ML,3,3,0
+E4147,Data Analysis,2,3,1
+E4148,Python,2,3,1
+E4149,Excel,2,4,2
+E4150,ML,2,3,1
+E4151,ML,1,3,2
+E4152,SQL,2,4,2
+E4153,Java,3,4,1
+E4154,Excel,2,3,1
+E4155,Python,3,3,0
+E4156,Data Analysis,1,3,2
+E4157,Data Analysis,3,3,0
+E4158,Python,1,4,3
+E4159,Python,3,3,0
+E4160,Data Analysis,2,3,1
+E4161,SQL,3,3,0
+E4162,Data Analysis,2,3,1
+E4163,ML,1,3,2
+E4164,SQL,3,3,0
+E4165,SQL,1,3,2
+E4166,ML,2,3,1
+E4167,ML,1,3,2
+E4168,Data Analysis,1,3,2
+E4169,SQL,2,4,2
+E4170,Excel,2,3,1
+E4171,Excel,3,4,1
+E4172,Data Analysis,1,3,2
+E4173,Java,3,4,1
+E4174,Java,2,3,1
+E4175,SQL,2,3,1
+E4176,Java,2,3,1
+E4177,ML,3,3,0
+E4178,Java,1,3,2
+E4179,Java,1,3,2
+E4180,Data Analysis,2,3,1
+E4181,Data Analysis,1,3,2
+E4182,Data Analysis,3,3,0
+E4183,Python,1,3,2
+E4184,ML,2,3,1
+E4185,Python,3,3,0
+E4186,Python,2,3,1
+E4187,Java,3,3,0
+E4188,SQL,1,4,3
+E4189,ML,3,3,0
+E4190,ML,2,3,1
+E4191,Python,3,3,0
+E4192,ML,1,3,2
+E4193,SQL,1,3,2
+E4194,Java,2,3,1
+E4195,SQL,2,3,1
+E4196,Python,3,3,0
+E4197,Data Analysis,2,3,1
+E4198,ML,2,3,1
+E4199,SQL,3,3,0
+E4200,Data Analysis,3,3,0
+E4201,SQL,3,3,0
+E4202,Excel,2,3,1
+E4203,Data Analysis,1,4,3
+E4204,Data Analysis,2,4,2
+E4205,Excel,2,3,1
+E4206,Data Analysis,3,3,0
+E4207,SQL,3,3,0
+E4208,ML,1,3,2
+E4209,SQL,3,4,1
+E4210,SQL,3,3,0
+E4211,Excel,3,3,0
+E4212,Python,3,3,0
+E4213,Java,1,3,2
+E4214,Java,3,4,1
+E4215,Python,1,3,2
+E4216,Java,3,3,0
+E4217,Data Analysis,2,4,2
+E4218,Python,3,3,0
+E4219,ML,3,3,0
+E4220,Data Analysis,3,3,0
+E4221,Data Analysis,3,4,1
+E4222,Excel,3,3,0
+E4223,ML,2,3,1
+E4224,Data Analysis,1,3,2
+E4225,ML,3,3,0
+E4226,Java,3,3,0
+E4227,Java,3,3,0
+E4228,Java,2,3,1
+E4229,Data Analysis,1,4,3
+E4230,Data Analysis,1,4,3
+E4231,Python,2,3,1
+E4232,Python,3,3,0
+E4233,ML,1,3,2
+E4234,ML,2,3,1
+E4235,SQL,2,3,1
+E4236,Data Analysis,3,3,0
+E4237,Data Analysis,1,3,2
+E4238,Python,3,3,0
+E4239,Java,2,3,1
+E4240,Excel,1,3,2
+E4241,Python,2,3,1
+E4242,Data Analysis,3,3,0
+E4243,ML,1,4,3
+E4244,ML,3,3,0
+E4245,ML,1,4,3
+E4246,Java,1,3,2
+E4247,ML,3,3,0
+E4248,Data Analysis,3,3,0
+E4249,SQL,1,3,2
+E4250,Data Analysis,2,4,2
+E4251,Python,1,3,2
+E4252,Excel,2,4,2
+E4253,Data Analysis,3,3,0
+E4254,SQL,2,3,1
+E4255,Data Analysis,2,4,2
+E4256,Java,2,3,1
+E4257,ML,3,3,0
+E4258,Java,1,4,3
+E4259,Java,2,3,1
+E4260,Python,2,3,1
+E4261,Java,1,3,2
+E4262,ML,2,4,2
+E4263,Data Analysis,3,3,0
+E4264,Python,1,3,2
+E4265,Python,2,3,1
+E4266,Data Analysis,2,3,1
+E4267,Data Analysis,1,3,2
+E4268,Data Analysis,1,3,2
+E4269,ML,3,3,0
+E4270,Java,3,4,1
+E4271,Data Analysis,2,3,1
+E4272,Python,3,3,0
+E4273,ML,3,3,0
+E4274,Data Analysis,3,4,1
+E4275,Data Analysis,2,3,1
+E4276,ML,2,3,1
+E4277,SQL,2,3,1
+E4278,Data Analysis,2,3,1
+E4279,SQL,2,3,1
+E4280,Data Analysis,2,4,2
+E4281,Java,3,3,0
+E4282,ML,3,4,1
+E4283,Excel,1,4,3
+E4284,Excel,3,4,1
+E4285,ML,3,3,0
+E4286,SQL,2,3,1
+E4287,Data Analysis,3,3,0
+E4288,Java,1,4,3
+E4289,SQL,2,4,2
+E4290,Excel,1,3,2
+E4291,Python,1,4,3
+E4292,Data Analysis,2,3,1
+E4293,SQL,3,3,0
+E4294,ML,2,4,2
+E4295,SQL,2,4,2
+E4296,Java,2,4,2
+E4297,Excel,3,3,0
+E4298,Java,1,3,2
+E4299,Python,3,3,0
+E4300,Excel,1,3,2
+E4301,SQL,3,4,1
+E4302,Java,3,3,0
+E4303,SQL,1,3,2
+E4304,Java,2,4,2
+E4305,SQL,1,3,2
+E4306,Excel,3,3,0
+E4307,Java,1,4,3
+E4308,Java,2,3,1
+E4309,Python,3,3,0
+E4310,Python,2,3,1
+E4311,Excel,1,3,2
+E4312,Excel,1,4,3
+E4313,ML,2,4,2
+E4314,Excel,3,3,0
+E4315,Data Analysis,3,3,0
+E4316,Python,3,3,0
+E4317,Python,1,3,2
+E4318,SQL,3,3,0
+E4319,SQL,3,3,0
+E4320,Java,1,3,2
+E4321,Python,1,3,2
+E4322,Python,3,4,1
+E4323,ML,2,3,1
+E4324,SQL,1,4,3
+E4325,Excel,2,4,2
+E4326,ML,3,3,0
+E4327,Data Analysis,3,3,0
+E4328,ML,3,4,1
+E4329,Python,1,4,3
+E4330,Java,3,3,0
+E4331,Excel,3,3,0
+E4332,Data Analysis,2,3,1
+E4333,Data Analysis,1,4,3
+E4334,SQL,3,3,0
+E4335,ML,3,3,0
+E4336,Python,1,4,3
+E4337,Python,1,3,2
+E4338,Excel,2,3,1
+E4339,Excel,2,3,1
+E4340,Python,2,4,2
+E4341,Data Analysis,2,3,1
+E4342,Python,3,3,0
+E4343,ML,1,3,2
+E4344,Excel,1,3,2
+E4345,Data Analysis,1,3,2
+E4346,ML,1,3,2
+E4347,Excel,1,3,2
+E4348,Python,1,4,3
+E4349,Java,1,3,2
+E4350,ML,2,4,2
+E4351,SQL,2,3,1
+E4352,ML,3,3,0
+E4353,ML,2,3,1
+E4354,Java,2,3,1
+E4355,Data Analysis,3,3,0
+E4356,Python,2,3,1
+E4357,Data Analysis,2,3,1
+E4358,Data Analysis,1,3,2
+E4359,Python,3,4,1
+E4360,SQL,2,3,1
+E4361,Python,2,3,1
+E4362,Excel,3,3,0
+E4363,Excel,3,3,0
+E4364,SQL,1,3,2
+E4365,ML,1,4,3
+E4366,Java,3,3,0
+E4367,ML,1,4,3
+E4368,SQL,3,4,1
+E4369,Python,2,3,1
+E4370,SQL,1,3,2
+E4371,ML,1,3,2
+E4372,SQL,2,3,1
+E4373,SQL,2,4,2
+E4374,ML,1,3,2
+E4375,Python,2,3,1
+E4376,Java,2,4,2
+E4377,Data Analysis,2,3,1
+E4378,SQL,2,3,1
+E4379,SQL,3,3,0
+E4380,Java,3,3,0
+E4381,Data Analysis,3,3,0
+E4382,Data Analysis,3,3,0
+E4383,Excel,1,3,2
+E4384,Java,1,4,3
+E4385,Java,3,3,0
+E4386,ML,2,3,1
+E4387,ML,1,3,2
+E4388,Excel,1,3,2
+E4389,SQL,3,3,0
+E4390,SQL,3,3,0
+E4391,Python,1,3,2
+E4392,ML,2,3,1
+E4393,Python,1,3,2
+E4394,Java,2,4,2
+E4395,Excel,3,4,1
+E4396,Java,1,3,2
+E4397,Data Analysis,2,4,2
+E4398,ML,2,3,1
+E4399,Excel,3,4,1
+E4400,SQL,3,3,0
+E4401,Java,1,4,3
+E4402,ML,2,3,1
+E4403,SQL,2,3,1
+E4404,Java,1,3,2
+E4405,Python,3,3,0
+E4406,SQL,3,3,0
+E4407,SQL,2,3,1
+E4408,Excel,3,3,0
+E4409,Java,1,3,2
+E4410,Excel,1,3,2
+E4411,Java,3,3,0
+E4412,Python,2,4,2
+E4413,Data Analysis,2,4,2
+E4414,ML,1,3,2
+E4415,Java,2,3,1
+E4416,Excel,3,4,1
+E4417,SQL,2,3,1
+E4418,Data Analysis,1,4,3
+E4419,SQL,2,3,1
+E4420,SQL,2,3,1
+E4421,Java,1,3,2
+E4422,ML,2,3,1
+E4423,Java,1,3,2
+E4424,Data Analysis,1,3,2
+E4425,Data Analysis,2,3,1
+E4426,Excel,1,4,3
+E4427,SQL,1,4,3
+E4428,Excel,2,3,1
+E4429,Python,1,4,3
+E4430,SQL,3,4,1
+E4431,Excel,3,3,0
+E4432,ML,2,3,1
+E4433,Data Analysis,3,3,0
+E4434,Java,1,3,2
+E4435,Data Analysis,2,3,1
+E4436,SQL,1,3,2
+E4437,ML,1,3,2
+E4438,Excel,3,3,0
+E4439,Python,3,3,0
+E4440,Data Analysis,2,3,1
+E4441,Java,1,3,2
+E4442,Java,3,3,0
+E4443,Java,1,3,2
+E4444,ML,1,4,3
+E4445,SQL,2,4,2
+E4446,Java,3,3,0
+E4447,SQL,1,3,2
+E4448,ML,3,4,1
+E4449,ML,2,4,2
+E4450,Excel,1,3,2
+E4451,SQL,3,4,1
+E4452,Java,3,3,0
+E4453,Data Analysis,1,3,2
+E4454,Data Analysis,3,3,0
+E4455,Java,2,3,1
+E4456,Data Analysis,1,4,3
+E4457,Java,3,3,0
+E4458,ML,2,4,2
+E4459,Java,2,3,1
+E4460,SQL,1,3,2
+E4461,Excel,2,3,1
+E4462,ML,1,3,2
+E4463,Java,1,3,2
+E4464,Python,1,3,2
+E4465,Java,1,4,3
+E4466,Python,3,3,0
+E4467,Data Analysis,2,3,1
+E4468,Excel,2,3,1
+E4469,Data Analysis,1,3,2
+E4470,SQL,1,3,2
+E4471,ML,2,4,2
+E4472,Data Analysis,3,4,1
+E4473,Java,3,3,0
+E4474,ML,3,3,0
+E4475,Excel,1,3,2
+E4476,Excel,3,3,0
+E4477,Data Analysis,3,3,0
+E4478,ML,1,4,3
+E4479,Java,3,4,1
+E4480,Java,3,3,0
+E4481,ML,2,4,2
+E4482,SQL,2,4,2
+E4483,ML,1,4,3
+E4484,Data Analysis,2,4,2
+E4485,ML,2,3,1
+E4486,Python,1,3,2
+E4487,SQL,1,4,3
+E4488,Java,3,3,0
+E4489,Excel,3,4,1
+E4490,SQL,3,4,1
+E4491,ML,2,3,1
+E4492,ML,2,4,2
+E4493,Python,3,3,0
+E4494,Java,2,3,1
+E4495,SQL,1,3,2
+E4496,Data Analysis,3,3,0
+E4497,Data Analysis,3,3,0
+E4498,Excel,2,4,2
+E4499,Python,3,4,1
+E4500,ML,1,3,2
+E4501,Data Analysis,2,3,1
+E4502,ML,2,3,1
+E4503,ML,1,3,2
+E4504,SQL,3,4,1
+E4505,Data Analysis,3,3,0
+E4506,Data Analysis,2,3,1
+E4507,Python,3,3,0
+E4508,Excel,1,3,2
+E4509,Data Analysis,3,4,1
+E4510,Python,1,4,3
+E4511,Python,2,3,1
+E4512,Data Analysis,2,4,2
+E4513,SQL,1,3,2
+E4514,SQL,3,3,0
+E4515,Java,3,3,0
+E4516,Data Analysis,2,4,2
+E4517,SQL,3,3,0
+E4518,Excel,2,3,1
+E4519,Java,1,4,3
+E4520,SQL,2,3,1
+E4521,Java,2,3,1
+E4522,ML,3,3,0
+E4523,SQL,2,3,1
+E4524,Data Analysis,1,3,2
+E4525,Data Analysis,1,3,2
+E4526,SQL,2,3,1
+E4527,SQL,2,3,1
+E4528,ML,3,3,0
+E4529,Java,1,4,3
+E4530,Java,1,3,2
+E4531,Python,1,3,2
+E4532,Python,1,4,3
+E4533,ML,3,4,1
+E4534,ML,2,4,2
+E4535,SQL,2,4,2
+E4536,Excel,2,4,2
+E4537,ML,3,3,0
+E4538,Excel,2,3,1
+E4539,SQL,1,4,3
+E4540,Python,3,3,0
+E4541,Excel,1,3,2
+E4542,Python,1,4,3
+E4543,Java,1,3,2
+E4544,Java,1,3,2
+E4545,Data Analysis,3,3,0
+E4546,Excel,1,3,2
+E4547,Data Analysis,3,4,1
+E4548,SQL,2,3,1
+E4549,Data Analysis,2,3,1
+E4550,SQL,1,3,2
+E4551,Python,3,4,1
+E4552,Data Analysis,2,3,1
+E4553,Python,1,4,3
+E4554,Data Analysis,1,3,2
+E4555,Excel,3,3,0
+E4556,ML,1,4,3
+E4557,Python,1,3,2
+E4558,Java,3,3,0
+E4559,Excel,2,3,1
+E4560,Python,3,4,1
+E4561,Data Analysis,3,3,0
+E4562,ML,1,3,2
+E4563,Data Analysis,1,4,3
+E4564,Data Analysis,2,3,1
+E4565,ML,2,3,1
+E4566,Excel,1,3,2
+E4567,ML,2,3,1
+E4568,Python,1,3,2
+E4569,Java,1,3,2
+E4570,Java,3,4,1
+E4571,Excel,3,3,0
+E4572,Python,2,4,2
+E4573,Java,2,3,1
+E4574,Java,2,3,1
+E4575,Data Analysis,1,3,2
+E4576,ML,2,3,1
+E4577,Excel,3,3,0
+E4578,Java,2,4,2
+E4579,SQL,1,4,3
+E4580,SQL,1,3,2
+E4581,Data Analysis,2,3,1
+E4582,Java,1,4,3
+E4583,Excel,2,3,1
+E4584,SQL,2,4,2
+E4585,Python,2,3,1
+E4586,Excel,1,3,2
+E4587,Data Analysis,2,4,2
+E4588,Data Analysis,3,3,0
+E4589,Java,3,3,0
+E4590,ML,3,3,0
+E4591,ML,2,3,1
+E4592,Python,1,3,2
+E4593,SQL,2,3,1
+E4594,SQL,3,3,0
+E4595,Excel,1,3,2
+E4596,SQL,3,3,0
+E4597,Data Analysis,1,3,2
+E4598,Excel,1,3,2
+E4599,Java,3,3,0
+E4600,Java,1,3,2
+E4601,Data Analysis,3,4,1
+E4602,Excel,1,3,2
+E4603,SQL,3,3,0
+E4604,SQL,3,3,0
+E4605,Python,3,3,0
+E4606,ML,3,3,0
+E4607,ML,2,3,1
+E4608,Excel,1,3,2
+E4609,Python,3,3,0
+E4610,Data Analysis,1,4,3
+E4611,Excel,3,3,0
+E4612,ML,2,3,1
+E4613,ML,3,3,0
+E4614,ML,2,3,1
+E4615,Excel,3,3,0
+E4616,Excel,1,4,3
+E4617,SQL,3,3,0
+E4618,Excel,1,3,2
+E4619,Excel,2,3,1
+E4620,ML,1,3,2
+E4621,Data Analysis,3,4,1
+E4622,SQL,3,4,1
+E4623,Python,3,3,0
+E4624,Data Analysis,3,3,0
+E4625,SQL,2,3,1
+E4626,Python,1,3,2
+E4627,Excel,2,3,1
+E4628,ML,2,3,1
+E4629,ML,3,3,0
+E4630,Python,2,3,1
+E4631,Data Analysis,2,3,1
+E4632,Excel,2,4,2
+E4633,Data Analysis,1,3,2
+E4634,ML,1,3,2
+E4635,Python,2,3,1
+E4636,Data Analysis,1,4,3
+E4637,Data Analysis,3,3,0
+E4638,Python,2,3,1
+E4639,Data Analysis,3,4,1
+E4640,SQL,1,3,2
+E4641,Data Analysis,1,3,2
+E4642,Data Analysis,1,3,2
+E4643,Java,3,4,1
+E4644,ML,2,4,2
+E4645,Java,3,4,1
+E4646,Excel,3,3,0
+E4647,ML,1,3,2
+E4648,Excel,2,4,2
+E4649,Python,3,3,0
+E4650,Excel,2,3,1
+E4651,ML,2,3,1
+E4652,Excel,1,3,2
+E4653,SQL,1,3,2
+E4654,Excel,2,3,1
+E4655,Python,3,3,0
+E4656,Java,2,4,2
+E4657,SQL,2,3,1
+E4658,Excel,2,3,1
+E4659,Excel,1,3,2
+E4660,ML,2,3,1
+E4661,Java,1,4,3
+E4662,Java,1,3,2
+E4663,Data Analysis,3,3,0
+E4664,SQL,3,3,0
+E4665,SQL,2,3,1
+E4666,SQL,2,3,1
+E4667,Data Analysis,2,4,2
+E4668,Data Analysis,3,3,0
+E4669,Data Analysis,2,3,1
+E4670,Python,3,4,1
+E4671,Data Analysis,3,4,1
+E4672,SQL,1,3,2
+E4673,SQL,3,3,0
+E4674,Java,3,3,0
+E4675,Java,2,3,1
+E4676,ML,1,3,2
+E4677,Java,1,3,2
+E4678,Data Analysis,1,3,2
+E4679,Java,2,3,1
+E4680,Excel,2,4,2
+E4681,SQL,2,3,1
+E4682,Python,3,3,0
+E4683,Excel,3,3,0
+E4684,SQL,1,4,3
+E4685,Java,1,3,2
+E4686,SQL,2,3,1
+E4687,Java,2,3,1
+E4688,Python,2,3,1
+E4689,ML,3,3,0
+E4690,ML,1,3,2
+E4691,ML,3,3,0
+E4692,Python,3,3,0
+E4693,Python,3,4,1
+E4694,Python,1,3,2
+E4695,ML,3,3,0
+E4696,Data Analysis,3,3,0
+E4697,SQL,1,3,2
+E4698,SQL,3,3,0
+E4699,Java,2,3,1
+E4700,ML,1,4,3
+E4701,ML,2,3,1
+E4702,Excel,1,3,2
+E4703,Python,3,3,0
+E4704,Excel,1,3,2
+E4705,ML,1,3,2
+E4706,Data Analysis,1,4,3
+E4707,Data Analysis,2,3,1
+E4708,Data Analysis,3,3,0
+E4709,SQL,3,3,0
+E4710,ML,2,3,1
+E4711,ML,3,4,1
+E4712,Data Analysis,2,3,1
+E4713,Java,2,3,1
+E4714,Excel,1,3,2
+E4715,SQL,2,3,1
+E4716,Python,1,3,2
+E4717,Data Analysis,3,3,0
+E4718,Data Analysis,3,4,1
+E4719,Java,1,3,2
+E4720,Python,3,3,0
+E4721,Data Analysis,3,4,1
+E4722,Java,3,3,0
+E4723,ML,3,4,1
+E4724,SQL,1,4,3
+E4725,Java,1,4,3
+E4726,Data Analysis,2,3,1
+E4727,Python,3,4,1
+E4728,Data Analysis,3,3,0
+E4729,SQL,2,3,1
+E4730,ML,3,4,1
+E4731,Python,3,4,1
+E4732,Python,3,3,0
+E4733,Python,3,3,0
+E4734,SQL,2,3,1
+E4735,Java,3,3,0
+E4736,Data Analysis,3,3,0
+E4737,Excel,2,4,2
+E4738,Java,1,4,3
+E4739,Data Analysis,3,3,0
+E4740,SQL,2,3,1
+E4741,Data Analysis,1,3,2
+E4742,Java,3,3,0
+E4743,Data Analysis,3,3,0
+E4744,ML,2,4,2
+E4745,Excel,1,4,3
+E4746,SQL,3,3,0
+E4747,SQL,2,3,1
+E4748,Data Analysis,2,3,1
+E4749,Excel,1,3,2
+E4750,ML,2,3,1
+E4751,Java,2,3,1
+E4752,Excel,3,3,0
+E4753,SQL,1,3,2
+E4754,Java,2,3,1
+E4755,Python,3,4,1
+E4756,Python,1,3,2
+E4757,SQL,2,3,1
+E4758,Python,2,3,1
+E4759,Excel,2,3,1
+E4760,ML,3,3,0
+E4761,Data Analysis,3,3,0
+E4762,SQL,3,3,0
+E4763,ML,3,3,0
+E4764,Python,3,4,1
+E4765,Java,3,3,0
+E4766,Data Analysis,2,3,1
+E4767,Data Analysis,2,3,1
+E4768,SQL,1,3,2
+E4769,Data Analysis,2,3,1
+E4770,Data Analysis,1,4,3
+E4771,Data Analysis,1,3,2
+E4772,Python,2,3,1
+E4773,Data Analysis,1,4,3
+E4774,ML,1,3,2
+E4775,Java,1,3,2
+E4776,ML,2,4,2
+E4777,Java,3,3,0
+E4778,Python,3,3,0
+E4779,ML,3,3,0
+E4780,Python,3,3,0
+E4781,SQL,1,3,2
+E4782,Data Analysis,3,4,1
+E4783,Java,1,3,2
+E4784,Python,3,3,0
+E4785,ML,3,3,0
+E4786,Java,1,3,2
+E4787,Python,1,3,2
+E4788,Python,3,3,0
+E4789,Python,3,3,0
+E4790,Java,3,3,0
+E4791,ML,1,4,3
+E4792,SQL,1,3,2
+E4793,Python,1,3,2
+E4794,Java,1,3,2
+E4795,SQL,3,3,0
+E4796,Excel,1,4,3
+E4797,ML,1,4,3
+E4798,Excel,1,4,3
+E4799,ML,2,4,2
+E4800,ML,2,3,1
+E4801,Java,3,3,0
+E4802,SQL,3,3,0
+E4803,SQL,3,3,0
+E4804,SQL,3,3,0
+E4805,Python,3,3,0
+E4806,Excel,2,3,1
+E4807,Excel,2,3,1
+E4808,SQL,3,3,0
+E4809,SQL,2,3,1
+E4810,Python,3,3,0
+E4811,ML,1,3,2
+E4812,Python,3,3,0
+E4813,Data Analysis,3,3,0
+E4814,ML,1,3,2
+E4815,Data Analysis,1,3,2
+E4816,Python,1,3,2
+E4817,Data Analysis,3,4,1
+E4818,Excel,3,3,0
+E4819,Python,1,3,2
+E4820,SQL,3,3,0
+E4821,Excel,2,3,1
+E4822,Data Analysis,2,3,1
+E4823,Data Analysis,3,3,0
+E4824,SQL,2,3,1
+E4825,Excel,1,4,3
+E4826,SQL,2,3,1
+E4827,SQL,3,3,0
+E4828,Python,3,3,0
+E4829,SQL,3,4,1
+E4830,ML,1,4,3
+E4831,SQL,3,3,0
+E4832,ML,3,3,0
+E4833,Python,1,3,2
+E4834,ML,3,4,1
+E4835,SQL,2,3,1
+E4836,Java,1,3,2
+E4837,Python,1,3,2
+E4838,Java,2,4,2
+E4839,Python,3,3,0
+E4840,Data Analysis,2,3,1
+E4841,SQL,3,3,0
+E4842,Python,3,3,0
+E4843,Excel,2,4,2
+E4844,Java,1,3,2
+E4845,ML,1,3,2
+E4846,SQL,2,3,1
+E4847,Data Analysis,3,3,0
+E4848,Java,3,4,1
+E4849,Data Analysis,1,3,2
+E4850,ML,1,3,2
+E4851,Python,3,3,0
+E4852,Java,2,3,1
+E4853,Data Analysis,1,3,2
+E4854,Data Analysis,1,3,2
+E4855,Data Analysis,3,3,0
+E4856,ML,1,3,2
+E4857,SQL,1,3,2
+E4858,Excel,3,4,1
+E4859,SQL,1,3,2
+E4860,ML,2,3,1
+E4861,Data Analysis,1,3,2
+E4862,Data Analysis,3,3,0
+E4863,SQL,1,3,2
+E4864,SQL,3,3,0
+E4865,Data Analysis,1,3,2
+E4866,Excel,3,3,0
+E4867,Data Analysis,2,3,1
+E4868,Python,3,4,1
+E4869,Python,3,3,0
+E4870,Java,2,3,1
+E4871,SQL,2,3,1
+E4872,SQL,1,4,3
+E4873,Java,1,3,2
+E4874,Excel,2,3,1
+E4875,Python,3,3,0
+E4876,SQL,3,3,0
+E4877,ML,3,3,0
+E4878,Data Analysis,3,3,0
+E4879,Excel,3,4,1
+E4880,Java,1,3,2
+E4881,Java,2,3,1
+E4882,ML,3,3,0
+E4883,Java,2,3,1
+E4884,ML,2,3,1
+E4885,SQL,2,3,1
+E4886,Python,2,3,1
+E4887,ML,1,3,2
+E4888,Java,3,3,0
+E4889,SQL,3,3,0
+E4890,Python,3,4,1
+E4891,Python,1,4,3
+E4892,SQL,1,4,3
+E4893,Excel,2,3,1
+E4894,ML,3,3,0
+E4895,ML,3,3,0
+E4896,SQL,2,4,2
+E4897,Python,3,3,0
+E4898,Excel,1,3,2
+E4899,Data Analysis,3,3,0
+E4900,Excel,2,3,1
+E4901,Excel,2,3,1
+E4902,Excel,2,3,1
+E4903,Data Analysis,2,4,2
+E4904,Data Analysis,2,3,1
+E4905,Python,3,3,0
+E4906,SQL,1,3,2
+E4907,Excel,3,3,0
+E4908,Python,3,3,0
+E4909,ML,2,3,1
+E4910,Data Analysis,1,4,3
+E4911,Excel,3,3,0
+E4912,Java,2,3,1
+E4913,Java,1,4,3
+E4914,Python,1,3,2
+E4915,ML,3,4,1
+E4916,ML,1,3,2
+E4917,ML,3,3,0
+E4918,SQL,3,3,0
+E4919,Python,2,3,1
+E4920,Excel,2,3,1
+E4921,Excel,1,3,2
+E4922,Excel,3,3,0
+E4923,Data Analysis,1,3,2
+E4924,Python,2,3,1
+E4925,Python,1,3,2
+E4926,Data Analysis,1,3,2
+E4927,Python,2,3,1
+E4928,Excel,2,3,1
+E4929,Excel,1,4,3
+E4930,Python,3,4,1
+E4931,Data Analysis,3,3,0
+E4932,Data Analysis,1,3,2
+E4933,Excel,1,4,3
+E4934,Java,2,3,1
+E4935,ML,3,3,0
+E4936,SQL,3,3,0
+E4937,ML,1,3,2
+E4938,Python,2,3,1
+E4939,Data Analysis,3,3,0
+E4940,Excel,2,3,1
+E4941,Python,2,4,2
+E4942,Data Analysis,1,3,2
+E4943,Excel,1,3,2
+E4944,Java,3,4,1
+E4945,SQL,2,3,1
+E4946,ML,3,3,0
+E4947,ML,1,3,2
+E4948,Java,2,3,1
+E4949,ML,3,3,0
+E4950,Java,2,4,2
+E4951,Data Analysis,3,3,0
+E4952,ML,3,3,0
+E4953,Excel,2,3,1
+E4954,ML,2,3,1
+E4955,Excel,2,3,1
+E4956,Python,1,3,2
+E4957,Java,3,3,0
+E4958,Python,3,3,0
+E4959,Excel,2,4,2
+E4960,Data Analysis,1,3,2
+E4961,Python,1,4,3
+E4962,ML,3,3,0
+E4963,Excel,3,4,1
+E4964,Excel,3,3,0
+E4965,Excel,3,3,0
+E4966,SQL,3,3,0
+E4967,Python,1,4,3
+E4968,Excel,3,3,0
+E4969,Data Analysis,2,4,2
+E4970,Python,2,4,2
+E4971,SQL,3,3,0
+E4972,Excel,2,4,2
+E4973,Python,3,3,0
+E4974,Excel,1,3,2
+E4975,Data Analysis,1,3,2
+E4976,Data Analysis,3,3,0
+E4977,SQL,1,4,3
+E4978,SQL,1,3,2
+E4979,ML,1,4,3
+E4980,Excel,3,3,0
+E4981,SQL,1,3,2
+E4982,SQL,3,3,0
+E4983,Python,3,3,0
+E4984,Data Analysis,3,4,1
+E4985,Java,3,3,0
+E4986,Excel,3,3,0
+E4987,Data Analysis,3,3,0
+E4988,Python,3,3,0
+E4989,ML,3,3,0
+E4990,Java,1,4,3
+E4991,ML,3,4,1
+E4992,Excel,1,3,2
+E4993,Python,3,4,1
+E4994,Python,3,3,0
+E4995,Java,3,4,1
+E4996,Java,1,4,3
+E4997,ML,3,3,0
+E4998,Excel,2,3,1
+E4999,Data Analysis,3,3,0
+E5000,SQL,2,3,1
+E5001,Data Analysis,2,3,1
+E5002,Excel,1,3,2
+E5003,Excel,1,3,2
+E5004,Excel,2,4,2
+E5005,Data Analysis,3,4,1
+E5006,Data Analysis,3,4,1
+E5007,Data Analysis,1,3,2
+E5008,Data Analysis,2,3,1
+E5009,SQL,3,3,0
+E5010,Excel,1,3,2
+E5011,Excel,2,3,1
+E5012,Python,2,4,2
+E5013,ML,2,3,1
+E5014,Java,2,3,1
+E5015,SQL,2,4,2
+E5016,Data Analysis,2,3,1
+E5017,Python,3,3,0
+E5018,SQL,1,3,2
+E5019,Data Analysis,1,4,3
+E5020,ML,1,3,2
+E5021,Java,2,3,1
+E5022,ML,3,3,0
+E5023,Data Analysis,3,3,0
+E5024,Data Analysis,1,3,2
+E5025,Java,1,4,3
+E5026,SQL,2,3,1
+E5027,Excel,3,4,1
+E5028,SQL,2,4,2
+E5029,Java,2,3,1
+E5030,Java,3,3,0
+E5031,Java,3,3,0
+E5032,SQL,3,3,0
+E5033,Excel,1,4,3
+E5034,ML,2,3,1
+E5035,ML,3,3,0
+E5036,ML,1,3,2
+E5037,Data Analysis,3,3,0
+E5038,Python,2,3,1
+E5039,ML,1,3,2
+E5040,ML,1,3,2
+E5041,Python,3,3,0
+E5042,Python,1,3,2
+E5043,Java,2,3,1
+E5044,Java,3,4,1
+E5045,ML,1,4,3
+E5046,Python,1,4,3
+E5047,Java,3,3,0
+E5048,Excel,2,3,1
+E5049,Excel,1,4,3
+E5050,Data Analysis,2,4,2
+E5051,SQL,1,3,2
+E5052,SQL,1,4,3
+E5053,SQL,3,3,0
+E5054,ML,1,3,2
+E5055,Java,2,3,1
+E5056,Python,1,4,3
+E5057,Java,3,3,0
+E5058,ML,1,3,2
+E5059,Python,1,3,2
+E5060,SQL,1,3,2
+E5061,ML,3,4,1
+E5062,ML,2,3,1
+E5063,Python,3,3,0
+E5064,Java,2,3,1
+E5065,SQL,2,3,1
+E5066,Data Analysis,2,3,1
+E5067,Python,1,3,2
+E5068,Excel,3,4,1
+E5069,SQL,1,3,2
+E5070,Python,3,4,1
+E5071,SQL,2,3,1
+E5072,Python,1,3,2
+E5073,Excel,3,3,0
+E5074,ML,1,3,2
+E5075,SQL,3,3,0
+E5076,Data Analysis,3,3,0
+E5077,Excel,3,3,0
+E5078,Excel,2,3,1
+E5079,Python,3,3,0
+E5080,Data Analysis,3,4,1
+E5081,Data Analysis,3,3,0
+E5082,Excel,3,4,1
+E5083,Java,3,4,1
+E5084,Excel,3,3,0
+E5085,ML,1,3,2
+E5086,Data Analysis,2,3,1
+E5087,Excel,2,3,1
+E5088,Java,1,3,2
+E5089,Data Analysis,3,3,0
+E5090,ML,1,4,3
+E5091,Python,3,4,1
+E5092,Java,2,3,1
+E5093,SQL,1,3,2
+E5094,ML,2,3,1
+E5095,Python,1,4,3
+E5096,Python,3,3,0
+E5097,ML,3,3,0
+E5098,Python,3,3,0
+E5099,Java,3,3,0
+E5100,Python,2,3,1
+E5101,Python,3,3,0
+E5102,ML,1,3,2
+E5103,Data Analysis,3,3,0
+E5104,ML,3,3,0
+E5105,SQL,3,4,1
+E5106,Excel,3,3,0
+E5107,ML,2,3,1
+E5108,ML,2,4,2
+E5109,Python,1,3,2
+E5110,ML,1,3,2
+E5111,ML,1,3,2
+E5112,Excel,3,4,1
+E5113,SQL,2,3,1
+E5114,Data Analysis,3,3,0
+E5115,Python,2,3,1
+E5116,Python,2,3,1
+E5117,Java,1,3,2
+E5118,Java,3,3,0
+E5119,Data Analysis,3,3,0
+E5120,Python,2,3,1
+E5121,Python,1,3,2
+E5122,Java,1,3,2
+E5123,Python,3,3,0
+E5124,Excel,3,3,0
+E5125,Excel,2,4,2
+E5126,Excel,3,3,0
+E5127,ML,2,4,2
+E5128,ML,2,3,1
+E5129,Excel,2,3,1
+E5130,SQL,2,3,1
+E5131,Python,3,3,0
+E5132,Excel,2,3,1
+E5133,Python,3,3,0
+E5134,SQL,3,3,0
+E5135,Data Analysis,2,3,1
+E5136,SQL,2,3,1
+E5137,Data Analysis,1,3,2
+E5138,SQL,3,3,0
+E5139,Java,3,3,0
+E5140,SQL,1,4,3
+E5141,SQL,2,3,1
+E5142,Excel,2,3,1
+E5143,SQL,1,4,3
+E5144,Data Analysis,1,3,2
+E5145,Python,3,3,0
+E5146,Excel,1,3,2
+E5147,Java,1,3,2
+E5148,ML,1,3,2
+E5149,Data Analysis,2,3,1
+E5150,Data Analysis,1,3,2
+E5151,ML,2,4,2
+E5152,Java,2,3,1
+E5153,Data Analysis,2,3,1
+E5154,Java,1,3,2
+E5155,Python,2,3,1
+E5156,SQL,3,4,1
+E5157,ML,3,3,0
+E5158,SQL,3,3,0
+E5159,ML,2,3,1
+E5160,ML,3,3,0
+E5161,Excel,1,3,2
+E5162,Data Analysis,2,4,2
+E5163,Python,1,3,2
+E5164,Data Analysis,3,3,0
+E5165,Excel,2,3,1
+E5166,Python,3,3,0
+E5167,Excel,1,3,2
+E5168,ML,2,3,1
+E5169,Python,3,4,1
+E5170,Data Analysis,3,3,0
+E5171,Data Analysis,1,3,2
+E5172,ML,3,3,0
+E5173,Data Analysis,3,4,1
+E5174,Python,1,3,2
+E5175,Data Analysis,3,3,0
+E5176,Java,1,3,2
+E5177,Excel,1,3,2
+E5178,Python,1,3,2
+E5179,Java,3,3,0
+E5180,Java,2,3,1
+E5181,SQL,3,3,0
+E5182,SQL,3,3,0
+E5183,Java,1,3,2
+E5184,Java,2,3,1
+E5185,Python,3,3,0
+E5186,Python,3,3,0
+E5187,Java,3,3,0
+E5188,Data Analysis,2,3,1
+E5189,Data Analysis,3,3,0
+E5190,Data Analysis,2,3,1
+E5191,SQL,2,3,1
+E5192,Java,3,3,0
+E5193,Java,3,3,0
+E5194,Excel,2,3,1
+E5195,Java,1,3,2
+E5196,Excel,3,3,0
+E5197,Python,2,3,1
+E5198,Java,3,4,1
+E5199,Java,1,3,2
+E5200,Java,3,3,0
+E5201,ML,1,3,2
+E5202,ML,3,3,0
+E5203,Python,1,4,3
+E5204,SQL,1,3,2
+E5205,Python,2,4,2
+E5206,Python,2,3,1
+E5207,ML,2,4,2
+E5208,Python,1,4,3
+E5209,Excel,1,3,2
+E5210,ML,2,4,2
+E5211,Java,3,3,0
+E5212,SQL,2,3,1
+E5213,Python,1,3,2
+E5214,SQL,3,3,0
+E5215,Python,1,3,2
+E5216,SQL,3,4,1
+E5217,Excel,3,3,0
+E5218,Data Analysis,3,3,0
+E5219,ML,1,3,2
+E5220,Excel,1,3,2
+E5221,Data Analysis,1,3,2
+E5222,Excel,3,3,0
+E5223,SQL,2,3,1
+E5224,Data Analysis,3,3,0
+E5225,Java,2,3,1
+E5226,SQL,1,3,2
+E5227,Excel,2,4,2
+E5228,Excel,1,3,2
+E5229,SQL,1,3,2
+E5230,Data Analysis,2,4,2
+E5231,Python,3,3,0
+E5232,ML,1,3,2
+E5233,ML,1,4,3
+E5234,ML,2,3,1
+E5235,Python,3,3,0
+E5236,Python,2,4,2
+E5237,Data Analysis,2,3,1
+E5238,Python,3,4,1
+E5239,Data Analysis,1,3,2
+E5240,Excel,1,3,2
+E5241,Data Analysis,3,3,0
+E5242,Python,2,3,1
+E5243,Python,1,3,2
+E5244,Java,1,4,3
+E5245,SQL,2,3,1
+E5246,ML,1,3,2
+E5247,Java,2,3,1
+E5248,ML,3,4,1
+E5249,Data Analysis,3,4,1
+E5250,Python,3,3,0
+E5251,Python,3,3,0
+E5252,SQL,1,3,2
+E5253,Java,2,4,2
+E5254,SQL,3,3,0
+E5255,Data Analysis,3,4,1
+E5256,SQL,1,3,2
+E5257,Python,1,3,2
+E5258,Excel,3,3,0
+E5259,Excel,2,3,1
+E5260,Data Analysis,3,3,0
+E5261,SQL,3,3,0
+E5262,SQL,1,3,2
+E5263,ML,2,4,2
+E5264,SQL,2,4,2
+E5265,SQL,2,3,1
+E5266,SQL,2,3,1
+E5267,ML,1,3,2
+E5268,Python,1,3,2
+E5269,Excel,3,3,0
+E5270,Data Analysis,2,3,1
+E5271,Python,3,3,0
+E5272,Data Analysis,3,3,0
+E5273,ML,2,3,1
+E5274,ML,2,4,2
+E5275,Java,3,3,0
+E5276,Data Analysis,2,3,1
+E5277,Data Analysis,2,4,2
+E5278,Data Analysis,3,3,0
+E5279,Excel,3,3,0
+E5280,Data Analysis,2,3,1
+E5281,Excel,1,4,3
+E5282,Data Analysis,2,4,2
+E5283,Data Analysis,3,3,0
+E5284,Data Analysis,2,3,1
+E5285,Data Analysis,3,3,0
+E5286,SQL,2,4,2
+E5287,Python,3,3,0
+E5288,Python,3,4,1
+E5289,Data Analysis,3,4,1
+E5290,Python,3,3,0
+E5291,Excel,1,3,2
+E5292,ML,1,3,2
+E5293,ML,2,3,1
+E5294,SQL,2,3,1
+E5295,Java,1,3,2
+E5296,Excel,2,3,1
+E5297,Java,3,3,0
+E5298,Python,3,3,0
+E5299,Python,3,3,0
+E5300,Data Analysis,3,3,0
+E5301,ML,2,3,1
+E5302,ML,3,3,0
+E5303,Data Analysis,3,3,0
+E5304,Data Analysis,1,3,2
+E5305,Java,2,3,1
+E5306,Data Analysis,3,3,0
+E5307,SQL,2,4,2
+E5308,ML,2,3,1
+E5309,Data Analysis,2,3,1
+E5310,Excel,1,3,2
+E5311,Excel,2,3,1
+E5312,Java,3,3,0
+E5313,Python,1,3,2
+E5314,Data Analysis,2,3,1
+E5315,Python,1,4,3
+E5316,SQL,3,3,0
+E5317,Data Analysis,2,4,2
+E5318,Python,3,3,0
+E5319,Java,1,3,2
+E5320,ML,1,3,2
+E5321,SQL,2,3,1
+E5322,SQL,1,3,2
+E5323,Excel,1,3,2
+E5324,SQL,2,3,1
+E5325,Python,2,3,1
+E5326,SQL,2,4,2
+E5327,ML,1,3,2
+E5328,Python,2,4,2
+E5329,Java,3,3,0
+E5330,Data Analysis,3,3,0
+E5331,Excel,1,3,2
+E5332,Data Analysis,2,3,1
+E5333,Data Analysis,1,3,2
+E5334,Java,3,3,0
+E5335,SQL,3,3,0
+E5336,Python,1,4,3
+E5337,Python,2,3,1
+E5338,ML,2,4,2
+E5339,Java,2,3,1
+E5340,Excel,1,3,2
+E5341,ML,1,3,2
+E5342,Python,1,3,2
+E5343,Data Analysis,2,3,1
+E5344,Java,2,3,1
+E5345,ML,2,3,1
+E5346,Data Analysis,3,3,0
+E5347,ML,3,3,0
+E5348,ML,3,4,1
+E5349,ML,2,3,1
+E5350,SQL,2,3,1
+E5351,SQL,1,3,2
+E5352,ML,2,4,2
+E5353,Python,3,3,0
+E5354,ML,2,3,1
+E5355,Excel,3,3,0
+E5356,ML,2,3,1
+E5357,Excel,1,3,2
+E5358,SQL,3,3,0
+E5359,Java,2,3,1
+E5360,Data Analysis,1,4,3
+E5361,SQL,2,3,1
+E5362,Data Analysis,3,3,0
+E5363,SQL,2,3,1
+E5364,ML,2,3,1
+E5365,Python,1,3,2
+E5366,Data Analysis,2,4,2
+E5367,SQL,3,3,0
+E5368,ML,2,4,2
+E5369,Excel,2,3,1
+E5370,Python,1,3,2
+E5371,Java,2,3,1
+E5372,SQL,2,4,2
+E5373,Python,1,3,2
+E5374,ML,1,3,2
+E5375,Data Analysis,3,3,0
+E5376,Python,3,3,0
+E5377,SQL,3,3,0
+E5378,Data Analysis,2,3,1
+E5379,Excel,2,3,1
+E5380,Python,3,3,0
+E5381,Data Analysis,2,3,1
+E5382,Excel,1,3,2
+E5383,Java,3,3,0
+E5384,ML,2,3,1
+E5385,ML,2,4,2
+E5386,ML,2,3,1
+E5387,ML,1,3,2
+E5388,Excel,1,4,3
+E5389,Excel,1,3,2
+E5390,Java,1,3,2
+E5391,Java,3,3,0
+E5392,Java,3,3,0
+E5393,Data Analysis,3,3,0
+E5394,Excel,2,3,1
+E5395,Python,3,3,0
+E5396,Java,2,3,1
+E5397,SQL,2,4,2
+E5398,Data Analysis,3,4,1
+E5399,Java,3,3,0
+E5400,Excel,2,3,1
+E5401,Python,3,3,0
+E5402,Data Analysis,3,3,0
+E5403,Java,3,3,0
+E5404,Python,3,3,0
+E5405,Data Analysis,2,3,1
+E5406,Data Analysis,1,3,2
+E5407,Java,1,4,3
+E5408,ML,3,4,1
+E5409,Java,2,4,2
+E5410,Excel,1,3,2
+E5411,Java,3,4,1
+E5412,SQL,2,3,1
+E5413,SQL,1,3,2
+E5414,ML,3,3,0
+E5415,Java,3,3,0
+E5416,ML,3,3,0
+E5417,ML,2,3,1
+E5418,Data Analysis,3,3,0
+E5419,Data Analysis,2,3,1
+E5420,Excel,2,3,1
+E5421,Data Analysis,1,3,2
+E5422,SQL,2,3,1
+E5423,Java,3,4,1
+E5424,Excel,3,3,0
+E5425,Data Analysis,2,4,2
+E5426,Excel,1,3,2
+E5427,Excel,3,3,0
+E5428,Python,2,4,2
+E5429,Python,2,3,1
+E5430,Java,1,3,2
+E5431,Python,2,3,1
+E5432,Python,2,3,1
+E5433,Data Analysis,1,4,3
+E5434,SQL,2,3,1
+E5435,Python,2,3,1
+E5436,Data Analysis,1,4,3
+E5437,SQL,1,4,3
+E5438,Python,2,3,1
+E5439,Excel,1,3,2
+E5440,Data Analysis,1,3,2
+E5441,Excel,2,3,1
+E5442,Data Analysis,2,3,1
+E5443,ML,2,3,1
+E5444,Excel,2,3,1
+E5445,SQL,1,3,2
+E5446,SQL,1,3,2
+E5447,Data Analysis,2,3,1
+E5448,SQL,1,3,2
+E5449,Data Analysis,3,4,1
+E5450,Python,1,4,3
+E5451,Java,1,4,3
+E5452,Data Analysis,2,3,1
+E5453,ML,1,4,3
+E5454,Excel,2,3,1
+E5455,ML,2,3,1
+E5456,Python,3,4,1
+E5457,Java,2,3,1
+E5458,ML,1,3,2
+E5459,Excel,2,4,2
+E5460,Python,2,3,1
+E5461,Java,3,4,1
+E5462,Excel,3,4,1
+E5463,Java,3,4,1
+E5464,Data Analysis,1,3,2
+E5465,Java,2,4,2
+E5466,ML,1,3,2
+E5467,SQL,2,3,1
+E5468,SQL,2,3,1
+E5469,SQL,2,3,1
+E5470,SQL,2,4,2
+E5471,SQL,3,3,0
+E5472,Java,3,3,0
+E5473,Python,3,3,0
+E5474,ML,3,4,1
+E5475,Java,2,3,1
+E5476,Data Analysis,2,4,2
+E5477,ML,3,3,0
+E5478,SQL,2,3,1
+E5479,Excel,3,3,0
+E5480,Data Analysis,3,4,1
+E5481,SQL,1,3,2
+E5482,ML,3,3,0
+E5483,Java,2,3,1
+E5484,Java,2,4,2
+E5485,SQL,1,3,2
+E5486,ML,2,3,1
+E5487,Excel,1,3,2
+E5488,Java,2,3,1
+E5489,Excel,2,3,1
+E5490,SQL,1,3,2
+E5491,Python,2,3,1
+E5492,Java,1,4,3
+E5493,SQL,1,3,2
+E5494,SQL,3,3,0
+E5495,Excel,3,3,0
+E5496,SQL,2,3,1
+E5497,Data Analysis,1,3,2
+E5498,Excel,3,3,0
+E5499,Java,1,3,2
+E5500,Data Analysis,1,3,2
+E5501,Data Analysis,2,3,1
+E5502,Java,2,3,1
+E5503,ML,3,3,0
+E5504,Python,2,3,1
+E5505,Java,2,3,1
+E5506,Python,3,3,0
+E5507,ML,3,3,0
+E5508,Java,1,4,3
+E5509,Excel,2,3,1
+E5510,SQL,3,3,0
+E5511,Python,3,4,1
+E5512,Data Analysis,1,3,2
+E5513,SQL,2,4,2
+E5514,Python,3,4,1
+E5515,ML,3,4,1
+E5516,Java,2,3,1
+E5517,ML,1,3,2
+E5518,ML,2,3,1
+E5519,Python,1,3,2
+E5520,SQL,2,3,1
+E5521,Excel,1,3,2
+E5522,SQL,1,3,2
+E5523,ML,2,3,1
+E5524,Excel,3,3,0
+E5525,Excel,2,3,1
+E5526,Java,3,4,1
+E5527,Data Analysis,1,4,3
+E5528,Excel,3,3,0
+E5529,Python,2,4,2
+E5530,Data Analysis,1,3,2
+E5531,SQL,2,3,1
+E5532,Excel,3,4,1
+E5533,Excel,3,3,0
+E5534,SQL,2,3,1
+E5535,SQL,3,4,1
+E5536,Python,3,3,0
+E5537,Data Analysis,1,3,2
+E5538,Data Analysis,2,3,1
+E5539,SQL,1,4,3
+E5540,Java,2,3,1
+E5541,Java,3,3,0
+E5542,Data Analysis,2,3,1
+E5543,Excel,1,4,3
+E5544,Java,1,3,2
+E5545,Python,2,3,1
+E5546,Data Analysis,3,4,1
+E5547,ML,1,3,2
+E5548,ML,3,4,1
+E5549,Excel,1,3,2
+E5550,Data Analysis,1,3,2
+E5551,Java,3,3,0
+E5552,Python,1,3,2
+E5553,SQL,3,3,0
+E5554,SQL,1,4,3
+E5555,ML,2,3,1
+E5556,Java,2,3,1
+E5557,Data Analysis,2,4,2
+E5558,Java,2,3,1
+E5559,Data Analysis,2,3,1
+E5560,SQL,1,3,2
+E5561,Java,1,3,2
+E5562,Java,1,3,2
+E5563,SQL,2,3,1
+E5564,Java,2,3,1
+E5565,ML,3,3,0
+E5566,SQL,3,3,0
+E5567,Java,2,3,1
+E5568,Java,2,3,1
+E5569,Excel,3,3,0
+E5570,SQL,3,3,0
+E5571,SQL,3,3,0
+E5572,SQL,2,3,1
+E5573,ML,3,3,0
+E5574,SQL,1,3,2
+E5575,Data Analysis,1,4,3
+E5576,Java,1,3,2
+E5577,ML,2,3,1
+E5578,Python,1,3,2
+E5579,SQL,3,3,0
+E5580,Python,3,3,0
+E5581,ML,2,4,2
+E5582,Java,2,4,2
+E5583,Java,1,3,2
+E5584,Data Analysis,1,3,2
+E5585,Data Analysis,1,3,2
+E5586,Java,3,3,0
+E5587,SQL,2,4,2
+E5588,Python,2,3,1
+E5589,Excel,2,3,1
+E5590,Excel,1,3,2
+E5591,Excel,1,4,3
+E5592,Excel,3,4,1
+E5593,Excel,3,4,1
+E5594,SQL,3,3,0
+E5595,Java,3,3,0
+E5596,Python,1,4,3
+E5597,Data Analysis,2,3,1
+E5598,Data Analysis,3,3,0
+E5599,Java,2,3,1
+E5600,Data Analysis,1,3,2
+E5601,Data Analysis,2,3,1
+E5602,ML,3,3,0
+E5603,SQL,1,3,2
+E5604,Excel,1,3,2
+E5605,Excel,2,3,1
+E5606,ML,3,3,0
+E5607,ML,3,3,0
+E5608,Excel,3,3,0
+E5609,Excel,3,3,0
+E5610,Python,3,3,0
+E5611,Excel,1,3,2
+E5612,Excel,1,3,2
+E5613,Data Analysis,3,4,1
+E5614,ML,1,4,3
+E5615,Data Analysis,3,4,1
+E5616,Data Analysis,1,3,2
+E5617,Python,1,3,2
+E5618,Excel,2,4,2
+E5619,ML,1,3,2
+E5620,Python,1,3,2
+E5621,Excel,1,4,3
+E5622,SQL,3,4,1
+E5623,ML,2,4,2
+E5624,Python,1,3,2
+E5625,Python,1,3,2
+E5626,SQL,1,3,2
+E5627,Python,1,4,3
+E5628,Excel,3,3,0
+E5629,Excel,3,3,0
+E5630,ML,2,3,1
+E5631,Python,3,4,1
+E5632,SQL,3,3,0
+E5633,Python,1,4,3
+E5634,SQL,2,3,1
+E5635,Java,3,3,0
+E5636,Python,2,3,1
+E5637,Java,3,4,1
+E5638,Data Analysis,1,3,2
+E5639,Java,3,3,0
+E5640,SQL,3,4,1
+E5641,Data Analysis,3,3,0
+E5642,Data Analysis,1,3,2
+E5643,ML,1,3,2
+E5644,Python,1,3,2
+E5645,SQL,1,3,2
+E5646,Python,1,3,2
+E5647,SQL,2,3,1
+E5648,Excel,2,3,1
+E5649,Java,1,4,3
+E5650,Java,1,4,3
+E5651,Python,1,3,2
+E5652,Java,3,4,1
+E5653,ML,3,4,1
+E5654,Excel,1,3,2
+E5655,Python,2,3,1
+E5656,Python,1,4,3
+E5657,SQL,2,3,1
+E5658,Java,2,4,2
+E5659,Java,3,3,0
+E5660,ML,1,3,2
+E5661,SQL,2,4,2
+E5662,Excel,3,4,1
+E5663,SQL,2,3,1
+E5664,Data Analysis,3,3,0
+E5665,Python,2,3,1
+E5666,Excel,3,4,1
+E5667,Excel,3,3,0
+E5668,Python,2,3,1
+E5669,Excel,1,3,2
+E5670,Excel,3,3,0
+E5671,Excel,3,3,0
+E5672,Excel,1,3,2
+E5673,Python,1,3,2
+E5674,ML,1,4,3
+E5675,Excel,1,4,3
+E5676,Python,3,4,1
+E5677,Excel,2,3,1
+E5678,SQL,1,3,2
+E5679,Python,3,3,0
+E5680,SQL,3,3,0
+E5681,Python,2,3,1
+E5682,SQL,2,3,1
+E5683,Data Analysis,2,4,2
+E5684,Python,3,3,0
+E5685,Python,2,4,2
+E5686,Python,2,3,1
+E5687,Java,3,3,0
+E5688,SQL,1,3,2
+E5689,Java,3,3,0
+E5690,Python,1,4,3
+E5691,Data Analysis,3,4,1
+E5692,Excel,1,4,3
+E5693,Python,2,4,2
+E5694,Excel,1,3,2
+E5695,ML,3,3,0
+E5696,Excel,1,3,2
+E5697,Excel,3,3,0
+E5698,SQL,3,3,0
+E5699,ML,2,3,1
+E5700,Excel,1,4,3
+E5701,ML,2,4,2
+E5702,Python,1,3,2
+E5703,Java,3,4,1
+E5704,Excel,1,3,2
+E5705,SQL,2,3,1
+E5706,Excel,3,3,0
+E5707,SQL,1,3,2
+E5708,Excel,2,3,1
+E5709,Data Analysis,3,4,1
+E5710,SQL,1,4,3
+E5711,Excel,1,3,2
+E5712,Java,3,3,0
+E5713,Python,1,3,2
+E5714,Java,3,3,0
+E5715,Excel,3,3,0
+E5716,SQL,2,3,1
+E5717,Excel,1,3,2
+E5718,Data Analysis,3,3,0
+E5719,Java,3,3,0
+E5720,Java,3,4,1
+E5721,Excel,1,3,2
+E5722,ML,2,4,2
+E5723,Python,3,3,0
+E5724,Excel,3,3,0
+E5725,Data Analysis,2,3,1
+E5726,ML,3,3,0
+E5727,SQL,2,3,1
+E5728,SQL,3,3,0
+E5729,Java,2,3,1
+E5730,Java,3,3,0
+E5731,Python,1,3,2
+E5732,SQL,1,3,2
+E5733,Java,2,3,1
+E5734,Excel,1,3,2
+E5735,Data Analysis,1,3,2
+E5736,Java,3,3,0
+E5737,ML,3,3,0
+E5738,Python,2,3,1
+E5739,Python,3,4,1
+E5740,Java,1,3,2
+E5741,Java,1,4,3
+E5742,Python,1,4,3
+E5743,ML,3,4,1
+E5744,Java,1,3,2
+E5745,Data Analysis,1,3,2
+E5746,ML,3,4,1
+E5747,Python,1,3,2
+E5748,ML,1,4,3
+E5749,Data Analysis,1,3,2
+E5750,Python,2,3,1
+E5751,Data Analysis,3,3,0
+E5752,Data Analysis,1,3,2
+E5753,ML,2,4,2
+E5754,Excel,3,3,0
+E5755,Java,3,4,1
+E5756,Python,1,3,2
+E5757,Python,3,3,0
+E5758,Data Analysis,2,3,1
+E5759,Excel,3,3,0
+E5760,Java,1,3,2
+E5761,ML,2,3,1
+E5762,Python,3,4,1
+E5763,ML,2,3,1
+E5764,Excel,3,3,0
+E5765,Python,1,3,2
+E5766,Python,2,3,1
+E5767,Data Analysis,2,3,1
+E5768,Python,3,3,0
+E5769,ML,1,3,2
+E5770,Data Analysis,3,3,0
+E5771,Data Analysis,2,3,1
+E5772,ML,1,4,3
+E5773,Python,1,4,3
+E5774,Excel,2,3,1
+E5775,Python,3,3,0
+E5776,SQL,2,4,2
+E5777,Python,3,3,0
+E5778,Data Analysis,1,4,3
+E5779,Java,2,3,1
+E5780,Data Analysis,2,3,1
+E5781,SQL,3,3,0
+E5782,SQL,1,3,2
+E5783,Python,2,3,1
+E5784,Data Analysis,3,3,0
+E5785,Excel,2,4,2
+E5786,Excel,2,3,1
+E5787,SQL,3,3,0
+E5788,Data Analysis,1,3,2
+E5789,ML,1,4,3
+E5790,Java,1,4,3
+E5791,Java,1,4,3
+E5792,Java,3,3,0
+E5793,ML,3,3,0
+E5794,Java,3,4,1
+E5795,ML,3,3,0
+E5796,Excel,2,3,1
+E5797,Java,2,4,2
+E5798,ML,2,4,2
+E5799,ML,3,4,1
+E5800,Java,1,3,2
+E5801,Python,3,3,0
+E5802,SQL,2,4,2
+E5803,SQL,1,3,2
+E5804,ML,3,3,0
+E5805,Data Analysis,3,3,0
+E5806,Excel,2,4,2
+E5807,Data Analysis,3,3,0
+E5808,Data Analysis,3,3,0
+E5809,SQL,1,3,2
+E5810,Python,3,4,1
+E5811,Java,3,3,0
+E5812,Excel,2,3,1
+E5813,SQL,2,4,2
+E5814,Java,2,4,2
+E5815,Java,1,3,2
+E5816,Java,3,3,0
+E5817,Excel,1,3,2
+E5818,Java,2,4,2
+E5819,Data Analysis,1,3,2
+E5820,ML,3,3,0
+E5821,Excel,1,3,2
+E5822,SQL,2,3,1
+E5823,SQL,1,3,2
+E5824,Excel,2,3,1
+E5825,ML,3,3,0
+E5826,Excel,1,4,3
+E5827,Data Analysis,1,3,2
+E5828,Python,3,3,0
+E5829,Python,2,3,1
+E5830,Excel,2,3,1
+E5831,Java,2,3,1
+E5832,Java,3,3,0
+E5833,Excel,1,3,2
+E5834,Java,2,3,1
+E5835,Java,1,3,2
+E5836,Excel,2,3,1
+E5837,ML,3,3,0
+E5838,Java,1,3,2
+E5839,SQL,3,3,0
+E5840,ML,2,3,1
+E5841,Excel,2,3,1
+E5842,ML,3,4,1
+E5843,Python,3,3,0
+E5844,SQL,1,3,2
+E5845,Data Analysis,2,3,1
+E5846,Python,1,3,2
+E5847,Excel,2,3,1
+E5848,Python,3,3,0
+E5849,SQL,3,4,1
+E5850,Python,2,3,1
+E5851,SQL,1,4,3
+E5852,ML,2,4,2
+E5853,Data Analysis,3,3,0
+E5854,Python,3,3,0
+E5855,Java,3,4,1
+E5856,SQL,2,3,1
+E5857,Java,1,3,2
+E5858,Data Analysis,1,4,3
+E5859,Data Analysis,1,3,2
+E5860,SQL,1,3,2
+E5861,ML,1,3,2
+E5862,ML,3,3,0
+E5863,Excel,1,4,3
+E5864,SQL,1,3,2
+E5865,Excel,1,3,2
+E5866,Data Analysis,3,3,0
+E5867,Excel,3,4,1
+E5868,Python,2,4,2
+E5869,ML,2,3,1
+E5870,SQL,1,3,2
+E5871,Python,3,3,0
+E5872,Data Analysis,2,3,1
+E5873,Excel,1,3,2
+E5874,SQL,1,3,2
+E5875,Java,1,3,2
+E5876,ML,1,3,2
+E5877,Excel,3,3,0
+E5878,Excel,1,3,2
+E5879,Excel,1,3,2
+E5880,Data Analysis,3,3,0
+E5881,Python,3,3,0
+E5882,Java,2,4,2
+E5883,ML,1,3,2
+E5884,Data Analysis,2,3,1
+E5885,Java,1,3,2
+E5886,Java,3,4,1
+E5887,Data Analysis,3,4,1
+E5888,ML,2,4,2
+E5889,Java,2,3,1
+E5890,Java,1,3,2
+E5891,ML,2,3,1
+E5892,Java,1,3,2
+E5893,Excel,3,4,1
+E5894,Python,2,4,2
+E5895,Python,2,4,2
+E5896,ML,2,4,2
+E5897,SQL,1,4,3
+E5898,Data Analysis,1,3,2
+E5899,SQL,1,3,2
+E5900,Python,1,3,2
+E5901,SQL,3,4,1
+E5902,ML,3,3,0
+E5903,Python,2,4,2
+E5904,Excel,3,3,0
+E5905,Excel,3,3,0
+E5906,SQL,2,3,1
+E5907,Java,3,3,0
+E5908,Data Analysis,2,3,1
+E5909,ML,2,3,1
+E5910,Python,3,4,1
+E5911,ML,3,3,0
+E5912,ML,3,3,0
+E5913,ML,2,3,1
+E5914,SQL,3,3,0
+E5915,Java,1,3,2
+E5916,Excel,2,4,2
+E5917,SQL,3,3,0
+E5918,Java,1,3,2
+E5919,Java,1,3,2
+E5920,ML,2,4,2
+E5921,Python,2,3,1
+E5922,Excel,1,3,2
+E5923,Data Analysis,1,3,2
+E5924,Excel,3,3,0
+E5925,SQL,2,4,2
+E5926,SQL,2,3,1
+E5927,SQL,3,4,1
+E5928,Data Analysis,1,3,2
+E5929,SQL,2,4,2
+E5930,SQL,2,3,1
+E5931,Python,3,3,0
+E5932,Python,1,4,3
+E5933,Java,1,3,2
+E5934,Java,2,3,1
+E5935,SQL,2,4,2
+E5936,Excel,3,4,1
+E5937,SQL,3,3,0
+E5938,Excel,3,4,1
+E5939,Excel,2,3,1
+E5940,Python,3,3,0
+E5941,Java,1,3,2
+E5942,Excel,3,3,0
+E5943,Java,2,3,1
+E5944,Java,1,3,2
+E5945,SQL,1,3,2
+E5946,Java,2,4,2
+E5947,ML,1,3,2
+E5948,ML,1,4,3
+E5949,Data Analysis,2,4,2
+E5950,Java,2,3,1
+E5951,ML,1,3,2
+E5952,Java,2,3,1
+E5953,Excel,3,3,0
+E5954,Data Analysis,3,4,1
+E5955,Python,3,3,0
+E5956,SQL,2,4,2
+E5957,SQL,3,3,0
+E5958,SQL,1,3,2
+E5959,Python,1,4,3
+E5960,ML,1,4,3
+E5961,Data Analysis,1,3,2
+E5962,Java,3,4,1
+E5963,ML,3,3,0
+E5964,SQL,2,3,1
+E5965,Data Analysis,2,4,2
+E5966,Java,1,3,2
+E5967,Data Analysis,3,4,1
+E5968,SQL,2,3,1
+E5969,Data Analysis,3,3,0
+E5970,Data Analysis,1,3,2
+E5971,Java,3,3,0
+E5972,Python,3,3,0
+E5973,Excel,3,3,0
+E5974,Python,2,4,2
+E5975,ML,2,3,1
+E5976,SQL,3,3,0
+E5977,Python,3,3,0
+E5978,Excel,2,4,2
+E5979,SQL,1,3,2
+E5980,Excel,3,3,0
+E5981,ML,1,3,2
+E5982,SQL,1,3,2
+E5983,Python,1,4,3
+E5984,Excel,1,3,2
+E5985,Java,2,3,1
+E5986,Excel,1,3,2
+E5987,ML,1,3,2
+E5988,Java,2,3,1
+E5989,Excel,2,4,2
+E5990,SQL,1,3,2
+E5991,ML,1,3,2
+E5992,Java,2,3,1
+E5993,ML,1,3,2
+E5994,Data Analysis,2,3,1
+E5995,Data Analysis,3,3,0
+E5996,Excel,1,3,2
+E5997,Data Analysis,1,3,2
+E5998,SQL,3,3,0
+E5999,Java,2,3,1
+E6000,Python,3,4,1
+E6001,Java,2,3,1
+E6002,SQL,1,3,2
+E6003,SQL,2,3,1
+E6004,Java,1,3,2
+E6005,SQL,2,3,1
+E6006,Data Analysis,2,3,1
+E6007,ML,2,4,2
+E6008,Excel,2,3,1
+E6009,Data Analysis,3,3,0
+E6010,ML,1,3,2
+E6011,SQL,2,4,2
+E6012,Data Analysis,3,3,0
+E6013,Python,1,3,2
+E6014,Python,1,3,2
+E6015,Python,1,3,2
+E6016,ML,1,3,2
+E6017,SQL,3,3,0
+E6018,Python,3,3,0
+E6019,Python,2,3,1
+E6020,ML,2,3,1
+E6021,ML,1,4,3
+E6022,ML,2,3,1
+E6023,Excel,3,3,0
+E6024,ML,1,3,2
+E6025,Python,2,3,1
+E6026,Python,2,3,1
+E6027,ML,1,4,3
+E6028,Python,2,4,2
+E6029,SQL,1,3,2
+E6030,Data Analysis,1,4,3
+E6031,Data Analysis,1,4,3
+E6032,Excel,1,3,2
+E6033,Data Analysis,2,4,2
+E6034,Python,2,3,1
+E6035,Python,3,4,1
+E6036,SQL,2,3,1
+E6037,Data Analysis,1,3,2
+E6038,Data Analysis,3,4,1
+E6039,ML,1,3,2
+E6040,Python,3,3,0
+E6041,SQL,1,4,3
+E6042,Data Analysis,3,3,0
+E6043,Python,1,4,3
+E6044,ML,1,4,3
+E6045,Java,2,3,1
+E6046,SQL,1,3,2
+E6047,Data Analysis,2,3,1
+E6048,Data Analysis,2,4,2
+E6049,Java,1,3,2
+E6050,Data Analysis,3,3,0
+E6051,SQL,1,3,2
+E6052,Python,3,3,0
+E6053,Python,3,3,0
+E6054,ML,1,3,2
+E6055,ML,3,4,1
+E6056,SQL,3,4,1
+E6057,ML,3,3,0
+E6058,Excel,3,3,0
+E6059,SQL,3,3,0
+E6060,Excel,2,3,1
+E6061,SQL,2,3,1
+E6062,SQL,2,3,1
+E6063,Data Analysis,1,4,3
+E6064,SQL,2,3,1
+E6065,Java,1,4,3
+E6066,Java,2,4,2
+E6067,ML,2,3,1
+E6068,Python,2,4,2
+E6069,ML,3,3,0
+E6070,Excel,2,3,1
+E6071,SQL,3,3,0
+E6072,Java,3,4,1
+E6073,SQL,1,3,2
+E6074,SQL,1,3,2
+E6075,Data Analysis,3,3,0
+E6076,Python,3,4,1
+E6077,Java,2,4,2
+E6078,Java,1,3,2
+E6079,Java,3,3,0
+E6080,Excel,1,4,3
+E6081,Excel,3,4,1
+E6082,Python,1,3,2
+E6083,Excel,2,3,1
+E6084,Excel,2,4,2
+E6085,Python,3,3,0
+E6086,Python,2,4,2
+E6087,Excel,3,3,0
+E6088,Java,2,4,2
+E6089,SQL,3,3,0
+E6090,Data Analysis,2,3,1
+E6091,Java,1,4,3
+E6092,SQL,3,3,0
+E6093,Data Analysis,2,4,2
+E6094,ML,2,4,2
+E6095,Data Analysis,1,3,2
+E6096,SQL,2,3,1
+E6097,SQL,3,4,1
+E6098,SQL,1,3,2
+E6099,Python,3,3,0
+E6100,ML,1,4,3
+E6101,SQL,2,3,1
+E6102,SQL,3,3,0
+E6103,Excel,1,3,2
+E6104,ML,2,3,1
+E6105,Excel,3,4,1
+E6106,Excel,3,3,0
+E6107,Excel,3,3,0
+E6108,Excel,3,3,0
+E6109,Excel,1,4,3
+E6110,Data Analysis,3,4,1
+E6111,Java,3,3,0
+E6112,Java,1,3,2
+E6113,ML,3,3,0
+E6114,ML,2,3,1
+E6115,Excel,1,3,2
+E6116,SQL,1,3,2
+E6117,Java,1,3,2
+E6118,Python,3,3,0
+E6119,Data Analysis,1,3,2
+E6120,Java,3,3,0
+E6121,Data Analysis,3,4,1
+E6122,Java,1,3,2
+E6123,ML,2,3,1
+E6124,Data Analysis,3,4,1
+E6125,SQL,1,3,2
+E6126,Java,2,3,1
+E6127,Python,3,4,1
+E6128,Data Analysis,2,4,2
+E6129,SQL,2,4,2
+E6130,Excel,1,3,2
+E6131,Excel,3,3,0
+E6132,Java,3,3,0
+E6133,Java,1,4,3
+E6134,ML,1,3,2
+E6135,ML,2,3,1
+E6136,Java,3,3,0
+E6137,ML,3,3,0
+E6138,Java,2,4,2
+E6139,SQL,3,3,0
+E6140,Java,2,3,1
+E6141,SQL,3,4,1
+E6142,Java,3,3,0
+E6143,Data Analysis,2,3,1
+E6144,ML,1,3,2
+E6145,Java,1,3,2
+E6146,Java,1,3,2
+E6147,Python,3,3,0
+E6148,Data Analysis,3,4,1
+E6149,SQL,3,3,0
+E6150,ML,2,3,1
+E6151,ML,1,3,2
+E6152,SQL,3,3,0
+E6153,Data Analysis,1,4,3
+E6154,Excel,1,3,2
+E6155,ML,3,3,0
+E6156,Python,2,3,1
+E6157,SQL,3,3,0
+E6158,Python,3,3,0
+E6159,SQL,1,3,2
+E6160,ML,3,4,1
+E6161,ML,1,3,2
+E6162,SQL,1,3,2
+E6163,SQL,2,3,1
+E6164,ML,3,3,0
+E6165,Java,2,3,1
+E6166,ML,1,3,2
+E6167,ML,1,3,2
+E6168,Python,3,3,0
+E6169,Data Analysis,2,4,2
+E6170,Excel,1,3,2
+E6171,Data Analysis,2,3,1
+E6172,Python,1,4,3
+E6173,ML,3,3,0
+E6174,Java,2,3,1
+E6175,ML,3,3,0
+E6176,Excel,3,3,0
+E6177,Python,3,3,0
+E6178,SQL,1,3,2
+E6179,ML,1,3,2
+E6180,Excel,1,3,2
+E6181,Data Analysis,2,3,1
+E6182,Python,3,3,0
+E6183,ML,3,4,1
+E6184,ML,2,3,1
+E6185,Python,3,3,0
+E6186,Java,1,3,2
+E6187,Excel,3,4,1
+E6188,Data Analysis,3,3,0
+E6189,Java,3,3,0
+E6190,Java,3,3,0
+E6191,Java,2,4,2
+E6192,Java,1,3,2
+E6193,SQL,1,3,2
+E6194,Excel,3,3,0
+E6195,Java,1,4,3
+E6196,SQL,1,3,2
+E6197,Data Analysis,1,3,2
+E6198,Excel,1,3,2
+E6199,ML,3,4,1
+E6200,Java,2,4,2
+E6201,Data Analysis,2,4,2
+E6202,Data Analysis,3,4,1
+E6203,Python,2,4,2
+E6204,Excel,3,4,1
+E6205,Python,2,4,2
+E6206,Excel,3,3,0
+E6207,Excel,1,4,3
+E6208,Python,2,3,1
+E6209,Excel,3,4,1
+E6210,Data Analysis,3,3,0
+E6211,ML,1,3,2
+E6212,Java,1,4,3
+E6213,Excel,2,4,2
+E6214,SQL,1,4,3
+E6215,Excel,2,3,1
+E6216,SQL,3,3,0
+E6217,Excel,2,3,1
+E6218,Excel,1,3,2
+E6219,ML,2,3,1
+E6220,Java,3,4,1
+E6221,ML,2,4,2
+E6222,ML,3,4,1
+E6223,Java,3,3,0
+E6224,Data Analysis,3,3,0
+E6225,Java,3,3,0
+E6226,Data Analysis,3,4,1
+E6227,ML,1,3,2
+E6228,Java,3,3,0
+E6229,Python,1,3,2
+E6230,Python,3,4,1
+E6231,Java,3,3,0
+E6232,Data Analysis,3,3,0
+E6233,SQL,2,3,1
+E6234,Python,3,3,0
+E6235,Data Analysis,2,3,1
+E6236,Python,2,4,2
+E6237,Data Analysis,3,3,0
+E6238,Java,3,3,0
+E6239,Data Analysis,2,3,1
+E6240,Java,2,3,1
+E6241,Excel,2,4,2
+E6242,Python,2,3,1
+E6243,Python,1,3,2
+E6244,Python,2,3,1
+E6245,Java,3,3,0
+E6246,SQL,1,3,2
+E6247,Excel,2,4,2
+E6248,ML,2,3,1
+E6249,Python,2,3,1
+E6250,ML,1,4,3
+E6251,SQL,1,3,2
+E6252,ML,3,4,1
+E6253,Java,2,3,1
+E6254,ML,1,4,3
+E6255,Java,1,3,2
+E6256,ML,1,3,2
+E6257,Java,3,4,1
+E6258,Python,2,4,2
+E6259,Python,2,4,2
+E6260,Java,2,4,2
+E6261,ML,1,4,3
+E6262,Python,2,3,1
+E6263,SQL,1,4,3
+E6264,ML,2,4,2
+E6265,Java,2,4,2
+E6266,SQL,1,3,2
+E6267,Java,1,4,3
+E6268,Java,3,3,0
+E6269,Data Analysis,2,3,1
+E6270,Excel,3,3,0
+E6271,Excel,2,3,1
+E6272,ML,1,4,3
+E6273,ML,2,4,2
+E6274,Python,3,3,0
+E6275,Excel,2,3,1
+E6276,Python,1,4,3
+E6277,ML,1,3,2
+E6278,SQL,1,3,2
+E6279,SQL,1,3,2
+E6280,ML,2,4,2
+E6281,Java,3,4,1
+E6282,Excel,2,3,1
+E6283,Excel,2,4,2
+E6284,Java,2,3,1
+E6285,Java,3,3,0
+E6286,Python,1,3,2
+E6287,Java,3,3,0
+E6288,Excel,3,3,0
+E6289,Python,2,4,2
+E6290,Java,3,3,0
+E6291,ML,1,4,3
+E6292,SQL,2,3,1
+E6293,Java,2,3,1
+E6294,Java,2,3,1
+E6295,Java,2,3,1
+E6296,Python,2,3,1
+E6297,SQL,3,3,0
+E6298,Java,2,4,2
+E6299,Java,1,4,3
+E6300,Java,2,3,1
+E6301,Java,1,3,2
+E6302,Excel,1,4,3
+E6303,Excel,3,3,0
+E6304,Data Analysis,3,3,0
+E6305,SQL,2,3,1
+E6306,Data Analysis,1,4,3
+E6307,Java,3,3,0
+E6308,Python,1,3,2
+E6309,Excel,2,4,2
+E6310,Data Analysis,1,4,3
+E6311,Python,1,3,2
+E6312,Excel,1,3,2
+E6313,Excel,2,4,2
+E6314,ML,3,3,0
+E6315,Python,1,3,2
+E6316,Python,3,4,1
+E6317,Excel,1,3,2
+E6318,SQL,1,3,2
+E6319,Excel,3,4,1
+E6320,SQL,1,3,2
+E6321,ML,3,3,0
+E6322,Java,1,3,2
+E6323,Data Analysis,1,3,2
+E6324,ML,1,3,2
+E6325,SQL,2,4,2
+E6326,Excel,2,3,1
+E6327,Python,1,3,2
+E6328,Java,3,3,0
+E6329,Excel,1,3,2
+E6330,Java,1,3,2
+E6331,Java,1,3,2
+E6332,Data Analysis,1,3,2
+E6333,Data Analysis,2,4,2
+E6334,SQL,2,3,1
+E6335,ML,3,4,1
+E6336,Data Analysis,3,3,0
+E6337,Java,3,3,0
+E6338,ML,3,4,1
+E6339,Python,3,3,0
+E6340,SQL,3,3,0
+E6341,Excel,2,3,1
+E6342,ML,3,3,0
+E6343,Java,3,3,0
+E6344,SQL,2,3,1
+E6345,Python,2,3,1
+E6346,SQL,2,4,2
+E6347,Excel,1,3,2
+E6348,Excel,3,3,0
+E6349,Excel,3,4,1
+E6350,ML,1,3,2
+E6351,Java,2,3,1
+E6352,Java,2,3,1
+E6353,Data Analysis,2,3,1
+E6354,Excel,3,3,0
+E6355,Excel,3,3,0
+E6356,Java,1,4,3
+E6357,Data Analysis,1,3,2
+E6358,ML,3,3,0
+E6359,Excel,3,3,0
+E6360,Java,1,4,3
+E6361,Excel,1,3,2
+E6362,Data Analysis,2,3,1
+E6363,Java,2,3,1
+E6364,SQL,1,3,2
+E6365,Data Analysis,1,3,2
+E6366,ML,1,3,2
+E6367,Python,1,4,3
+E6368,Excel,1,3,2
+E6369,Java,2,4,2
+E6370,Excel,2,4,2
+E6371,Python,3,3,0
+E6372,Java,1,3,2
+E6373,Python,2,3,1
+E6374,Data Analysis,3,3,0
+E6375,Excel,3,3,0
+E6376,Data Analysis,3,3,0
+E6377,Excel,3,3,0
+E6378,Excel,1,4,3
+E6379,Java,2,3,1
+E6380,Excel,2,3,1
+E6381,Java,1,3,2
+E6382,ML,3,3,0
+E6383,SQL,3,3,0
+E6384,SQL,2,3,1
+E6385,Data Analysis,3,4,1
+E6386,Excel,1,3,2
+E6387,Python,1,3,2
+E6388,SQL,1,4,3
+E6389,Python,3,3,0
+E6390,Excel,3,3,0
+E6391,Excel,3,3,0
+E6392,ML,1,3,2
+E6393,Java,1,3,2
+E6394,Python,1,4,3
+E6395,Data Analysis,3,4,1
+E6396,ML,3,3,0
+E6397,SQL,2,3,1
+E6398,Python,2,3,1
+E6399,Python,3,4,1
+E6400,ML,1,3,2
+E6401,Python,3,3,0
+E6402,Data Analysis,3,3,0
+E6403,SQL,2,3,1
+E6404,Java,2,4,2
+E6405,Python,2,3,1
+E6406,Data Analysis,3,3,0
+E6407,SQL,3,3,0
+E6408,Python,2,3,1
+E6409,ML,1,3,2
+E6410,Data Analysis,3,3,0
+E6411,Excel,2,3,1
+E6412,Java,3,3,0
+E6413,Python,2,3,1
+E6414,Python,3,3,0
+E6415,Data Analysis,2,3,1
+E6416,Data Analysis,3,3,0
+E6417,ML,2,3,1
+E6418,Excel,3,3,0
+E6419,Python,3,4,1
+E6420,Data Analysis,1,4,3
+E6421,SQL,3,3,0
+E6422,Java,1,4,3
+E6423,SQL,1,3,2
+E6424,Java,3,3,0
+E6425,Java,1,4,3
+E6426,Python,3,3,0
+E6427,ML,1,4,3
+E6428,ML,3,4,1
+E6429,SQL,2,3,1
+E6430,Data Analysis,3,3,0
+E6431,Java,3,3,0
+E6432,ML,1,3,2
+E6433,SQL,2,3,1
+E6434,Python,3,4,1
+E6435,Python,2,4,2
+E6436,Java,2,4,2
+E6437,ML,1,3,2
+E6438,Data Analysis,2,3,1
+E6439,Java,1,3,2
+E6440,Data Analysis,2,3,1
+E6441,Java,1,4,3
+E6442,Data Analysis,2,3,1
+E6443,Java,2,3,1
+E6444,SQL,1,4,3
+E6445,Python,3,3,0
+E6446,Data Analysis,2,3,1
+E6447,Python,1,3,2
+E6448,Java,1,4,3
+E6449,Python,2,4,2
+E6450,Data Analysis,2,3,1
+E6451,Data Analysis,3,3,0
+E6452,Excel,3,3,0
+E6453,ML,3,3,0
+E6454,Python,2,3,1
+E6455,Java,2,4,2
+E6456,Python,2,3,1
+E6457,Data Analysis,2,3,1
+E6458,Data Analysis,1,3,2
+E6459,Data Analysis,2,3,1
+E6460,Excel,3,4,1
+E6461,ML,1,3,2
+E6462,Data Analysis,1,3,2
+E6463,SQL,2,4,2
+E6464,ML,3,3,0
+E6465,Java,2,3,1
+E6466,Data Analysis,1,3,2
+E6467,Data Analysis,2,3,1
+E6468,Excel,3,4,1
+E6469,Excel,3,3,0
+E6470,Data Analysis,3,3,0
+E6471,Data Analysis,3,3,0
+E6472,Excel,3,3,0
+E6473,ML,3,3,0
+E6474,ML,1,4,3
+E6475,Data Analysis,3,3,0
+E6476,Excel,1,3,2
+E6477,ML,3,4,1
+E6478,Excel,2,4,2
+E6479,Excel,3,3,0
+E6480,Java,2,3,1
+E6481,ML,2,4,2
+E6482,Excel,3,4,1
+E6483,SQL,2,3,1
+E6484,Data Analysis,2,4,2
+E6485,Excel,3,3,0
+E6486,Python,1,3,2
+E6487,Python,2,3,1
+E6488,Excel,1,3,2
+E6489,Python,3,4,1
+E6490,Python,1,3,2
+E6491,Python,3,3,0
+E6492,Python,1,3,2
+E6493,Python,3,4,1
+E6494,SQL,2,3,1
+E6495,SQL,1,4,3
+E6496,Python,2,3,1
+E6497,Data Analysis,1,4,3
+E6498,Data Analysis,1,4,3
+E6499,Data Analysis,1,3,2
+E6500,Data Analysis,1,4,3
+E6501,Excel,2,4,2
+E6502,Python,1,4,3
+E6503,ML,1,3,2
+E6504,Excel,3,4,1
+E6505,Python,2,4,2
+E6506,ML,3,3,0
+E6507,Excel,2,3,1
+E6508,ML,3,3,0
+E6509,Excel,3,3,0
+E6510,ML,3,3,0
+E6511,SQL,2,4,2
+E6512,ML,2,3,1
+E6513,SQL,3,3,0
+E6514,Python,3,3,0
+E6515,Data Analysis,1,3,2
+E6516,Python,2,3,1
+E6517,Excel,1,3,2
+E6518,Java,1,3,2
+E6519,Python,1,3,2
+E6520,Excel,3,3,0
+E6521,Data Analysis,3,3,0
+E6522,SQL,2,3,1
+E6523,SQL,2,3,1
+E6524,Java,3,3,0
+E6525,Data Analysis,2,3,1
+E6526,SQL,1,3,2
+E6527,Excel,1,3,2
+E6528,ML,2,3,1
+E6529,Excel,1,3,2
+E6530,Excel,1,4,3
+E6531,ML,2,3,1
+E6532,SQL,2,4,2
+E6533,Data Analysis,1,4,3
+E6534,Python,3,4,1
+E6535,Excel,1,3,2
+E6536,Python,3,4,1
+E6537,Excel,2,3,1
+E6538,Java,3,3,0
+E6539,Java,3,3,0
+E6540,SQL,2,3,1
+E6541,Excel,1,3,2
+E6542,Data Analysis,2,3,1
+E6543,Data Analysis,1,3,2
+E6544,Data Analysis,1,3,2
+E6545,Excel,2,4,2
+E6546,Excel,1,3,2
+E6547,Excel,1,3,2
+E6548,Excel,1,3,2
+E6549,Data Analysis,3,3,0
+E6550,Data Analysis,3,3,0
+E6551,Data Analysis,2,3,1
+E6552,ML,1,3,2
+E6553,Python,1,3,2
+E6554,Excel,2,3,1
+E6555,Excel,2,4,2
+E6556,SQL,1,3,2
+E6557,SQL,2,3,1
+E6558,Excel,2,3,1
+E6559,Java,3,3,0
+E6560,Python,2,3,1
+E6561,Java,1,4,3
+E6562,Python,2,3,1
+E6563,Excel,3,3,0
+E6564,Excel,3,4,1
+E6565,ML,2,3,1
+E6566,SQL,3,3,0
+E6567,Java,3,3,0
+E6568,SQL,1,3,2
+E6569,SQL,2,3,1
+E6570,Data Analysis,3,3,0
+E6571,Excel,2,3,1
+E6572,Data Analysis,2,3,1
+E6573,ML,3,3,0
+E6574,Python,1,3,2
+E6575,Data Analysis,3,3,0
+E6576,Data Analysis,1,3,2
+E6577,SQL,3,3,0
+E6578,ML,1,3,2
+E6579,Python,3,3,0
+E6580,SQL,1,3,2
+E6581,SQL,1,3,2
+E6582,Data Analysis,1,3,2
+E6583,Data Analysis,2,3,1
+E6584,Python,2,4,2
+E6585,ML,1,3,2
+E6586,Data Analysis,2,3,1
+E6587,SQL,1,3,2
+E6588,Data Analysis,2,3,1
+E6589,Java,1,3,2
+E6590,Python,1,4,3
+E6591,Python,2,3,1
+E6592,SQL,2,3,1
+E6593,Excel,1,3,2
+E6594,Python,1,4,3
+E6595,Python,3,3,0
+E6596,Java,2,3,1
+E6597,Data Analysis,1,3,2
+E6598,SQL,3,3,0
+E6599,ML,1,3,2
+E6600,Python,2,4,2
+E6601,Excel,2,4,2
+E6602,Java,1,3,2
+E6603,SQL,2,3,1
+E6604,Java,2,3,1
+E6605,Data Analysis,3,3,0
+E6606,Data Analysis,2,4,2
+E6607,Data Analysis,3,3,0
+E6608,Python,1,3,2
+E6609,ML,3,3,0
+E6610,Excel,1,3,2
+E6611,Excel,2,3,1
+E6612,Excel,1,3,2
+E6613,SQL,2,3,1
+E6614,ML,1,3,2
+E6615,Data Analysis,2,3,1
+E6616,SQL,3,4,1
+E6617,ML,1,3,2
+E6618,Python,2,3,1
+E6619,SQL,2,4,2
+E6620,ML,1,4,3
+E6621,SQL,2,3,1
+E6622,ML,3,4,1
+E6623,Java,2,3,1
+E6624,SQL,1,3,2
+E6625,Excel,3,3,0
+E6626,SQL,1,3,2
+E6627,ML,2,3,1
+E6628,SQL,3,3,0
+E6629,ML,2,3,1
+E6630,Data Analysis,1,4,3
+E6631,Python,2,3,1
+E6632,SQL,1,3,2
+E6633,Python,2,3,1
+E6634,Python,2,3,1
+E6635,ML,3,3,0
+E6636,Python,1,4,3
+E6637,SQL,1,3,2
+E6638,Java,1,4,3
+E6639,Excel,2,3,1
+E6640,SQL,3,3,0
+E6641,Data Analysis,3,4,1
+E6642,Excel,2,4,2
+E6643,ML,1,4,3
+E6644,Data Analysis,1,3,2
+E6645,Python,3,4,1
+E6646,Python,3,3,0
+E6647,Excel,3,4,1
+E6648,SQL,1,3,2
+E6649,Python,2,3,1
+E6650,ML,3,3,0
+E6651,Excel,3,3,0
+E6652,Excel,1,4,3
+E6653,Data Analysis,1,3,2
+E6654,ML,3,3,0
+E6655,Python,3,3,0
+E6656,Excel,2,3,1
+E6657,Java,3,3,0
+E6658,SQL,2,4,2
+E6659,Data Analysis,2,3,1
+E6660,SQL,1,3,2
+E6661,Data Analysis,3,3,0
+E6662,Excel,3,3,0
+E6663,ML,3,3,0
+E6664,SQL,3,3,0
+E6665,Python,3,3,0
+E6666,Excel,2,4,2
+E6667,ML,2,3,1
+E6668,ML,2,4,2
+E6669,Data Analysis,3,3,0
+E6670,ML,3,3,0
+E6671,ML,3,3,0
+E6672,ML,3,3,0
+E6673,Java,1,3,2
+E6674,Excel,1,3,2
+E6675,Data Analysis,3,3,0
+E6676,SQL,1,3,2
+E6677,SQL,3,3,0
+E6678,ML,1,4,3
+E6679,Java,2,4,2
+E6680,Data Analysis,2,3,1
+E6681,ML,2,3,1
+E6682,ML,3,3,0
+E6683,SQL,1,4,3
+E6684,SQL,2,3,1
+E6685,SQL,2,3,1
+E6686,Data Analysis,3,3,0
+E6687,Data Analysis,3,3,0
+E6688,SQL,1,4,3
+E6689,Java,3,3,0
+E6690,Java,1,3,2
+E6691,Data Analysis,3,4,1
+E6692,Java,1,3,2
+E6693,Java,1,3,2
+E6694,ML,2,4,2
+E6695,Excel,2,3,1
+E6696,Java,1,3,2
+E6697,SQL,1,3,2
+E6698,SQL,1,4,3
+E6699,Excel,3,3,0
+E6700,SQL,2,3,1
+E6701,Excel,2,3,1
+E6702,Excel,1,3,2
+E6703,SQL,1,3,2
+E6704,Data Analysis,2,3,1
+E6705,Python,1,3,2
+E6706,Java,1,3,2
+E6707,Java,3,3,0
+E6708,Excel,1,3,2
+E6709,SQL,2,3,1
+E6710,SQL,1,4,3
+E6711,Excel,2,4,2
+E6712,Data Analysis,2,3,1
+E6713,ML,3,3,0
+E6714,Data Analysis,3,4,1
+E6715,Java,2,3,1
+E6716,ML,3,3,0
+E6717,ML,2,3,1
+E6718,Python,1,3,2
+E6719,Excel,3,3,0
+E6720,ML,1,4,3
+E6721,Java,1,3,2
+E6722,Data Analysis,2,3,1
+E6723,Data Analysis,1,3,2
+E6724,Python,3,3,0
+E6725,ML,1,4,3
+E6726,SQL,1,3,2
+E6727,Excel,2,3,1
+E6728,Excel,1,4,3
+E6729,Python,2,3,1
+E6730,SQL,3,4,1
+E6731,Excel,2,3,1
+E6732,ML,3,3,0
+E6733,Java,3,3,0
+E6734,ML,2,3,1
+E6735,Data Analysis,1,3,2
+E6736,Data Analysis,2,3,1
+E6737,Python,1,4,3
+E6738,ML,2,3,1
+E6739,Python,1,3,2
+E6740,ML,1,3,2
+E6741,SQL,1,3,2
+E6742,Excel,3,3,0
+E6743,Java,3,3,0
+E6744,Python,3,4,1
+E6745,Data Analysis,3,3,0
+E6746,SQL,2,4,2
+E6747,Excel,2,4,2
+E6748,Excel,1,3,2
+E6749,SQL,2,4,2
+E6750,ML,2,3,1
+E6751,Data Analysis,2,4,2
+E6752,ML,2,3,1
+E6753,Python,3,3,0
+E6754,Data Analysis,3,3,0
+E6755,Excel,1,3,2
+E6756,Java,2,3,1
+E6757,Python,1,3,2
+E6758,Java,2,4,2
+E6759,Excel,1,3,2
+E6760,Python,1,3,2
+E6761,Data Analysis,1,3,2
+E6762,Data Analysis,3,4,1
+E6763,Java,3,3,0
+E6764,Data Analysis,3,3,0
+E6765,Python,1,3,2
+E6766,Data Analysis,3,4,1
+E6767,ML,3,3,0
+E6768,Python,1,3,2
+E6769,ML,1,3,2
+E6770,Python,1,3,2
+E6771,Python,1,3,2
+E6772,ML,2,3,1
+E6773,Excel,2,3,1
+E6774,Java,3,3,0
+E6775,Java,1,4,3
+E6776,Java,2,4,2
+E6777,Python,2,3,1
+E6778,Python,3,4,1
+E6779,Excel,3,3,0
+E6780,Data Analysis,1,4,3
+E6781,ML,3,3,0
+E6782,Data Analysis,1,4,3
+E6783,SQL,1,3,2
+E6784,Python,3,4,1
+E6785,SQL,3,3,0
+E6786,Python,2,4,2
+E6787,SQL,1,3,2
+E6788,Java,1,3,2
+E6789,Java,2,4,2
+E6790,Java,1,3,2
+E6791,Excel,3,3,0
+E6792,Excel,3,3,0
+E6793,SQL,3,4,1
+E6794,Java,3,3,0
+E6795,Python,1,3,2
+E6796,Excel,3,4,1
+E6797,Python,1,3,2
+E6798,Excel,2,3,1
+E6799,Excel,2,4,2
+E6800,Java,3,3,0
+E6801,Excel,1,3,2
+E6802,Java,1,3,2
+E6803,Data Analysis,2,3,1
+E6804,Data Analysis,1,3,2
+E6805,Excel,3,3,0
+E6806,SQL,3,3,0
+E6807,Java,3,3,0
+E6808,Python,2,3,1
+E6809,ML,3,4,1
+E6810,Java,2,3,1
+E6811,Python,3,3,0
+E6812,SQL,3,4,1
+E6813,Excel,3,3,0
+E6814,Excel,1,3,2
+E6815,SQL,3,3,0
+E6816,ML,3,3,0
+E6817,Java,1,3,2
+E6818,Data Analysis,3,4,1
+E6819,Python,1,3,2
+E6820,Data Analysis,1,3,2
+E6821,Excel,2,3,1
+E6822,Data Analysis,3,3,0
+E6823,Excel,1,4,3
+E6824,Python,3,3,0
+E6825,Java,2,3,1
+E6826,Python,1,3,2
+E6827,SQL,1,3,2
+E6828,Excel,3,4,1
+E6829,ML,1,3,2
+E6830,SQL,2,3,1
+E6831,Data Analysis,2,3,1
+E6832,Data Analysis,3,3,0
+E6833,Data Analysis,2,3,1
+E6834,Excel,1,4,3
+E6835,SQL,1,4,3
+E6836,ML,2,3,1
+E6837,Java,3,3,0
+E6838,Python,1,3,2
+E6839,Excel,3,3,0
+E6840,Java,2,4,2
+E6841,Java,2,4,2
+E6842,Excel,3,3,0
+E6843,Java,2,3,1
+E6844,SQL,3,3,0
+E6845,SQL,1,4,3
+E6846,Python,1,3,2
+E6847,ML,3,3,0
+E6848,ML,1,3,2
+E6849,Java,3,3,0
+E6850,ML,1,4,3
+E6851,Java,1,3,2
+E6852,Java,2,3,1
+E6853,Excel,2,3,1
+E6854,Python,3,4,1
+E6855,ML,2,3,1
+E6856,Python,2,3,1
+E6857,SQL,3,3,0
+E6858,Python,1,3,2
+E6859,SQL,1,3,2
+E6860,Java,2,3,1
+E6861,ML,2,4,2
+E6862,Java,1,3,2
+E6863,Python,2,3,1
+E6864,Java,3,3,0
+E6865,ML,2,4,2
+E6866,Data Analysis,2,4,2
+E6867,Python,3,3,0
+E6868,SQL,2,4,2
+E6869,Data Analysis,3,3,0
+E6870,ML,2,3,1
+E6871,Excel,1,3,2
+E6872,Python,2,3,1
+E6873,Excel,1,3,2
+E6874,Excel,1,4,3
+E6875,Excel,1,4,3
+E6876,Python,3,3,0
+E6877,SQL,3,3,0
+E6878,Excel,1,3,2
+E6879,Python,3,4,1
+E6880,Java,2,4,2
+E6881,Excel,1,3,2
+E6882,Python,2,4,2
+E6883,ML,3,3,0
+E6884,Data Analysis,3,4,1
+E6885,Data Analysis,3,3,0
+E6886,Java,1,3,2
+E6887,SQL,1,4,3
+E6888,SQL,2,3,1
+E6889,Java,3,3,0
+E6890,Python,3,3,0
+E6891,Data Analysis,2,3,1
+E6892,Data Analysis,3,3,0
+E6893,ML,1,3,2
+E6894,Java,1,3,2
+E6895,Data Analysis,1,3,2
+E6896,ML,2,3,1
+E6897,ML,1,3,2
+E6898,Excel,2,3,1
+E6899,Excel,1,3,2
+E6900,Excel,1,3,2
+E6901,Python,3,3,0
+E6902,ML,1,3,2
+E6903,Excel,3,3,0
+E6904,Excel,3,3,0
+E6905,SQL,3,3,0
+E6906,Excel,1,3,2
+E6907,Python,1,3,2
+E6908,SQL,1,3,2
+E6909,Python,1,3,2
+E6910,Excel,2,3,1
+E6911,Java,3,3,0
+E6912,Data Analysis,2,4,2
+E6913,ML,2,4,2
+E6914,Java,1,3,2
+E6915,Java,3,4,1
+E6916,Python,3,3,0
+E6917,Data Analysis,2,3,1
+E6918,Python,1,3,2
+E6919,Excel,2,4,2
+E6920,SQL,2,3,1
+E6921,ML,2,4,2
+E6922,Excel,1,3,2
+E6923,Excel,1,3,2
+E6924,Java,3,3,0
+E6925,Data Analysis,2,4,2
+E6926,Java,3,3,0
+E6927,Excel,1,3,2
+E6928,SQL,3,3,0
+E6929,ML,2,3,1
+E6930,Python,2,3,1
+E6931,Data Analysis,1,3,2
+E6932,ML,3,3,0
+E6933,Data Analysis,1,3,2
+E6934,Python,1,4,3
+E6935,Data Analysis,3,3,0
+E6936,Python,3,4,1
+E6937,Excel,1,3,2
+E6938,Java,3,3,0
+E6939,Python,3,3,0
+E6940,Java,3,3,0
+E6941,ML,3,3,0
+E6942,Data Analysis,3,4,1
+E6943,Excel,3,3,0
+E6944,ML,3,3,0
+E6945,SQL,3,3,0
+E6946,SQL,3,3,0
+E6947,Data Analysis,2,3,1
+E6948,Java,3,3,0
+E6949,Python,2,3,1
+E6950,ML,3,3,0
+E6951,SQL,1,4,3
+E6952,Data Analysis,3,4,1
+E6953,Java,1,3,2
+E6954,Java,3,3,0
+E6955,Java,1,3,2
+E6956,Excel,2,3,1
+E6957,Excel,3,3,0
+E6958,ML,2,3,1
+E6959,Excel,2,3,1
+E6960,Python,3,3,0
+E6961,Python,1,3,2
+E6962,Python,2,3,1
+E6963,Java,3,3,0
+E6964,Python,2,3,1
+E6965,Data Analysis,3,4,1
+E6966,SQL,2,3,1
+E6967,Data Analysis,1,4,3
+E6968,Data Analysis,2,3,1
+E6969,Python,1,3,2
+E6970,Python,3,3,0
+E6971,Data Analysis,1,3,2
+E6972,Java,2,3,1
+E6973,Java,3,3,0
+E6974,Excel,3,3,0
+E6975,Python,2,4,2
+E6976,Excel,1,3,2
+E6977,SQL,1,3,2
+E6978,SQL,2,3,1
+E6979,Excel,2,3,1
+E6980,ML,1,3,2
+E6981,SQL,3,3,0
+E6982,ML,1,3,2
+E6983,Excel,1,4,3
+E6984,Data Analysis,2,4,2
+E6985,ML,2,3,1
+E6986,Python,2,3,1
+E6987,Java,3,3,0
+E6988,Excel,1,3,2
+E6989,ML,1,3,2
+E6990,ML,3,3,0
+E6991,Data Analysis,1,3,2
+E6992,SQL,2,4,2
+E6993,Excel,3,3,0
+E6994,Java,2,4,2
+E6995,Excel,3,3,0
+E6996,Python,2,3,1
+E6997,Java,2,3,1
+E6998,Python,3,3,0
+E6999,Java,3,3,0
+E7000,Java,2,3,1
+E7001,SQL,1,3,2
+E7002,SQL,1,3,2
+E7003,Java,2,3,1
+E7004,Excel,3,3,0
+E7005,Java,3,3,0
+E7006,SQL,1,3,2
+E7007,Java,1,3,2
+E7008,Data Analysis,1,3,2
+E7009,Data Analysis,2,3,1
+E7010,Python,3,3,0
+E7011,Python,3,3,0
+E7012,Excel,1,3,2
+E7013,Python,1,4,3
+E7014,Excel,1,3,2
+E7015,Python,2,4,2
+E7016,Data Analysis,1,3,2
+E7017,Java,1,3,2
+E7018,Java,1,3,2
+E7019,Data Analysis,2,4,2
+E7020,Python,1,3,2
+E7021,Python,1,3,2
+E7022,Java,1,3,2
+E7023,Python,2,3,1
+E7024,SQL,3,4,1
+E7025,SQL,1,3,2
+E7026,Java,1,3,2
+E7027,SQL,2,3,1
+E7028,ML,3,4,1
+E7029,SQL,1,3,2
+E7030,Java,2,3,1
+E7031,ML,2,3,1
+E7032,ML,2,3,1
+E7033,Java,1,4,3
+E7034,SQL,1,3,2
+E7035,Data Analysis,2,3,1
+E7036,ML,1,3,2
+E7037,Data Analysis,3,3,0
+E7038,Java,2,4,2
+E7039,SQL,2,3,1
+E7040,Data Analysis,2,3,1
+E7041,Data Analysis,1,3,2
+E7042,Excel,2,3,1
+E7043,ML,1,4,3
+E7044,Python,1,3,2
+E7045,ML,1,3,2
+E7046,Java,1,3,2
+E7047,Python,2,3,1
+E7048,Data Analysis,3,3,0
+E7049,Python,2,4,2
+E7050,ML,2,4,2
+E7051,Data Analysis,2,3,1
+E7052,Java,3,3,0
+E7053,Excel,2,4,2
+E7054,SQL,2,3,1
+E7055,Data Analysis,1,3,2
+E7056,SQL,3,4,1
+E7057,Data Analysis,2,4,2
+E7058,Python,2,4,2
+E7059,Python,1,3,2
+E7060,Python,3,3,0
+E7061,Excel,3,4,1
+E7062,SQL,2,3,1
+E7063,ML,3,3,0
+E7064,SQL,2,3,1
+E7065,ML,2,4,2
+E7066,SQL,3,3,0
+E7067,Excel,1,3,2
+E7068,Data Analysis,1,3,2
+E7069,SQL,3,3,0
+E7070,Python,3,3,0
+E7071,ML,2,3,1
+E7072,Data Analysis,2,3,1
+E7073,Excel,2,3,1
+E7074,Java,1,3,2
+E7075,Python,3,3,0
+E7076,Python,2,3,1
+E7077,Excel,1,3,2
+E7078,SQL,1,4,3
+E7079,Data Analysis,2,3,1
+E7080,Data Analysis,1,3,2
+E7081,SQL,3,3,0
+E7082,SQL,2,4,2
+E7083,Data Analysis,1,4,3
+E7084,Excel,3,3,0
+E7085,Java,2,4,2
+E7086,Java,2,3,1
+E7087,Java,2,3,1
+E7088,Python,1,3,2
+E7089,Data Analysis,1,3,2
+E7090,Data Analysis,3,3,0
+E7091,ML,1,3,2
+E7092,ML,3,3,0
+E7093,SQL,1,3,2
+E7094,Java,3,4,1
+E7095,Excel,3,3,0
+E7096,Python,2,4,2
+E7097,Excel,1,4,3
+E7098,Excel,3,3,0
+E7099,SQL,1,4,3
+E7100,Excel,2,3,1
+E7101,Python,3,3,0
+E7102,Data Analysis,3,3,0
+E7103,Excel,1,4,3
+E7104,Excel,3,3,0
+E7105,Excel,2,3,1
+E7106,Data Analysis,3,4,1
+E7107,Data Analysis,2,3,1
+E7108,Python,2,3,1
+E7109,Data Analysis,3,4,1
+E7110,ML,3,3,0
+E7111,SQL,2,4,2
+E7112,Python,2,3,1
+E7113,Python,3,3,0
+E7114,Excel,2,3,1
+E7115,Excel,3,3,0
+E7116,Python,2,3,1
+E7117,SQL,2,4,2
+E7118,Python,1,3,2
+E7119,Data Analysis,1,3,2
+E7120,SQL,2,3,1
+E7121,Data Analysis,2,3,1
+E7122,Python,1,4,3
+E7123,Python,2,3,1
+E7124,Data Analysis,3,3,0
+E7125,ML,1,3,2
+E7126,SQL,2,3,1
+E7127,Data Analysis,3,4,1
+E7128,Excel,2,4,2
+E7129,SQL,3,4,1
+E7130,SQL,3,3,0
+E7131,SQL,2,3,1
+E7132,Java,3,3,0
+E7133,SQL,1,3,2
+E7134,ML,2,3,1
+E7135,SQL,2,4,2
+E7136,Java,1,3,2
+E7137,ML,2,3,1
+E7138,Excel,2,3,1
+E7139,Java,2,4,2
+E7140,Python,2,3,1
+E7141,ML,3,3,0
+E7142,Data Analysis,1,3,2
+E7143,ML,1,4,3
+E7144,Python,1,4,3
+E7145,ML,1,4,3
+E7146,Data Analysis,3,3,0
+E7147,ML,3,3,0
+E7148,ML,3,3,0
+E7149,Excel,2,4,2
+E7150,ML,1,3,2
+E7151,Excel,2,3,1
+E7152,SQL,2,4,2
+E7153,ML,2,3,1
+E7154,Excel,2,3,1
+E7155,Java,1,3,2
+E7156,Data Analysis,2,3,1
+E7157,Python,1,4,3
+E7158,Excel,2,3,1
+E7159,Python,1,4,3
+E7160,ML,2,4,2
+E7161,Excel,3,4,1
+E7162,SQL,2,3,1
+E7163,Python,3,3,0
+E7164,Excel,3,4,1
+E7165,SQL,1,3,2
+E7166,ML,2,3,1
+E7167,Python,3,3,0
+E7168,SQL,2,4,2
+E7169,SQL,3,4,1
+E7170,Python,1,3,2
+E7171,Python,1,3,2
+E7172,Data Analysis,2,3,1
+E7173,ML,3,3,0
+E7174,Java,3,3,0
+E7175,Data Analysis,1,3,2
+E7176,ML,3,3,0
+E7177,Excel,2,3,1
+E7178,ML,3,3,0
+E7179,Excel,1,4,3
+E7180,Python,3,3,0
+E7181,Data Analysis,1,3,2
+E7182,Java,3,3,0
+E7183,SQL,2,3,1
+E7184,SQL,1,3,2
+E7185,Java,1,3,2
+E7186,ML,3,3,0
+E7187,ML,3,3,0
+E7188,ML,2,4,2
+E7189,ML,2,4,2
+E7190,Data Analysis,3,3,0
+E7191,Data Analysis,1,3,2
+E7192,Data Analysis,1,4,3
+E7193,Excel,1,4,3
+E7194,Data Analysis,1,4,3
+E7195,Python,2,3,1
+E7196,Data Analysis,2,3,1
+E7197,SQL,3,3,0
+E7198,Python,3,3,0
+E7199,Python,1,4,3
+E7200,Excel,2,4,2
+E7201,SQL,2,3,1
+E7202,SQL,1,3,2
+E7203,Excel,2,3,1
+E7204,Python,2,3,1
+E7205,Python,2,3,1
+E7206,Data Analysis,1,3,2
+E7207,Python,1,4,3
+E7208,Data Analysis,2,3,1
+E7209,Java,2,3,1
+E7210,SQL,3,4,1
+E7211,Data Analysis,1,3,2
+E7212,SQL,2,3,1
+E7213,Java,1,3,2
+E7214,Excel,3,4,1
+E7215,ML,1,3,2
+E7216,Python,1,3,2
+E7217,SQL,1,3,2
+E7218,ML,2,3,1
+E7219,Data Analysis,3,3,0
+E7220,SQL,1,3,2
+E7221,SQL,3,3,0
+E7222,ML,1,3,2
+E7223,ML,1,3,2
+E7224,Excel,3,3,0
+E7225,ML,2,4,2
+E7226,SQL,1,3,2
+E7227,Java,2,3,1
+E7228,Data Analysis,1,3,2
+E7229,ML,3,3,0
+E7230,ML,2,3,1
+E7231,Data Analysis,1,3,2
+E7232,ML,1,3,2
+E7233,Excel,2,3,1
+E7234,ML,3,4,1
+E7235,SQL,2,4,2
+E7236,Excel,2,3,1
+E7237,Excel,3,3,0
+E7238,Excel,2,4,2
+E7239,Data Analysis,3,3,0
+E7240,ML,1,3,2
+E7241,Excel,3,3,0
+E7242,Python,1,3,2
+E7243,Data Analysis,3,3,0
+E7244,Python,1,3,2
+E7245,Python,3,4,1
+E7246,Java,1,4,3
+E7247,Java,1,3,2
+E7248,Java,3,3,0
+E7249,ML,1,3,2
+E7250,Java,3,3,0
+E7251,ML,2,4,2
+E7252,ML,3,3,0
+E7253,Java,1,3,2
+E7254,SQL,3,4,1
+E7255,ML,2,3,1
+E7256,Java,3,3,0
+E7257,ML,1,3,2
+E7258,ML,1,4,3
+E7259,Python,3,3,0
+E7260,Python,2,4,2
+E7261,ML,2,4,2
+E7262,Java,2,4,2
+E7263,Python,1,3,2
+E7264,SQL,2,3,1
+E7265,SQL,3,3,0
+E7266,Data Analysis,3,3,0
+E7267,SQL,3,3,0
+E7268,SQL,3,3,0
+E7269,Java,1,4,3
+E7270,ML,1,3,2
+E7271,Excel,2,3,1
+E7272,Excel,3,3,0
+E7273,Python,1,3,2
+E7274,Data Analysis,2,4,2
+E7275,Java,1,3,2
+E7276,Java,2,3,1
+E7277,Excel,3,3,0
+E7278,Java,2,3,1
+E7279,SQL,3,4,1
+E7280,Python,3,3,0
+E7281,Java,2,4,2
+E7282,Java,1,3,2
+E7283,Data Analysis,3,3,0
+E7284,Data Analysis,2,3,1
+E7285,Excel,2,4,2
+E7286,Data Analysis,3,3,0
+E7287,SQL,1,3,2
+E7288,Java,3,3,0
+E7289,SQL,1,3,2
+E7290,SQL,2,4,2
+E7291,Java,2,3,1
+E7292,Java,3,3,0
+E7293,Excel,2,3,1
+E7294,Excel,3,3,0
+E7295,Python,1,3,2
+E7296,Excel,2,3,1
+E7297,Java,2,4,2
+E7298,Python,2,3,1
+E7299,Data Analysis,1,3,2
+E7300,Python,1,3,2
+E7301,Python,1,3,2
+E7302,Excel,3,3,0
+E7303,Java,2,3,1
+E7304,SQL,3,3,0
+E7305,SQL,3,3,0
+E7306,Data Analysis,1,3,2
+E7307,Data Analysis,2,3,1
+E7308,Data Analysis,1,4,3
+E7309,Data Analysis,2,3,1
+E7310,Python,3,3,0
+E7311,Data Analysis,1,3,2
+E7312,SQL,3,4,1
+E7313,Excel,1,3,2
+E7314,Python,2,4,2
+E7315,Python,2,3,1
+E7316,SQL,2,3,1
+E7317,Java,3,3,0
+E7318,Java,2,3,1
+E7319,ML,3,4,1
+E7320,Java,3,3,0
+E7321,ML,2,4,2
+E7322,Python,2,3,1
+E7323,SQL,3,3,0
+E7324,Python,3,4,1
+E7325,Python,1,4,3
+E7326,Excel,2,3,1
+E7327,Java,2,3,1
+E7328,Data Analysis,1,3,2
+E7329,Python,2,3,1
+E7330,Excel,1,3,2
+E7331,SQL,2,4,2
+E7332,Excel,2,3,1
+E7333,Excel,1,4,3
+E7334,Data Analysis,1,4,3
+E7335,Excel,3,3,0
+E7336,SQL,1,3,2
+E7337,Data Analysis,2,3,1
+E7338,ML,3,3,0
+E7339,Python,3,3,0
+E7340,SQL,2,4,2
+E7341,Data Analysis,2,3,1
+E7342,Python,3,3,0
+E7343,Java,1,3,2
+E7344,Java,2,3,1
+E7345,Python,2,3,1
+E7346,Python,2,4,2
+E7347,ML,3,3,0
+E7348,Java,1,4,3
+E7349,SQL,3,3,0
+E7350,SQL,3,4,1
+E7351,Excel,1,4,3
+E7352,SQL,3,3,0
+E7353,Java,2,3,1
+E7354,Data Analysis,2,4,2
+E7355,Data Analysis,2,3,1
+E7356,Python,2,3,1
+E7357,ML,2,3,1
+E7358,Python,3,3,0
+E7359,Java,2,3,1
+E7360,Java,3,3,0
+E7361,Excel,3,4,1
+E7362,SQL,3,3,0
+E7363,SQL,2,4,2
+E7364,ML,1,3,2
+E7365,Java,1,3,2
+E7366,Python,2,3,1
+E7367,Python,2,4,2
+E7368,Python,3,3,0
+E7369,ML,3,3,0
+E7370,Excel,1,4,3
+E7371,Java,1,3,2
+E7372,SQL,3,3,0
+E7373,Data Analysis,3,3,0
+E7374,Data Analysis,2,3,1
+E7375,ML,2,3,1
+E7376,Data Analysis,2,3,1
+E7377,Data Analysis,2,3,1
+E7378,Java,1,3,2
+E7379,ML,2,3,1
+E7380,Java,2,3,1
+E7381,SQL,3,4,1
+E7382,SQL,2,3,1
+E7383,Python,3,3,0
+E7384,Python,3,3,0
+E7385,SQL,1,3,2
+E7386,Excel,1,4,3
+E7387,Python,2,3,1
+E7388,Python,1,3,2
+E7389,Excel,3,3,0
+E7390,ML,1,3,2
+E7391,Java,1,4,3
+E7392,ML,3,3,0
+E7393,SQL,3,3,0
+E7394,Python,1,3,2
+E7395,Data Analysis,2,3,1
+E7396,Python,2,3,1
+E7397,SQL,2,4,2
+E7398,SQL,2,3,1
+E7399,Java,1,3,2
+E7400,ML,1,4,3
+E7401,Data Analysis,2,3,1
+E7402,SQL,2,3,1
+E7403,Python,3,3,0
+E7404,Data Analysis,3,3,0
+E7405,Excel,3,3,0
+E7406,Data Analysis,2,3,1
+E7407,Python,2,4,2
+E7408,Python,2,3,1
+E7409,SQL,1,3,2
+E7410,ML,3,3,0
+E7411,SQL,2,4,2
+E7412,Python,1,3,2
+E7413,Python,2,3,1
+E7414,SQL,3,3,0
+E7415,Java,1,3,2
+E7416,Excel,1,3,2
+E7417,SQL,3,4,1
+E7418,SQL,1,3,2
+E7419,SQL,1,4,3
+E7420,SQL,1,3,2
+E7421,Data Analysis,1,4,3
+E7422,Python,3,4,1
+E7423,Data Analysis,1,4,3
+E7424,Java,2,3,1
+E7425,Python,2,3,1
+E7426,SQL,1,4,3
+E7427,ML,3,3,0
+E7428,Data Analysis,2,4,2
+E7429,Python,2,3,1
+E7430,SQL,2,3,1
+E7431,Excel,3,4,1
+E7432,Excel,3,3,0
+E7433,Java,3,3,0
+E7434,Python,1,3,2
+E7435,Excel,2,4,2
+E7436,Java,1,3,2
+E7437,Java,1,3,2
+E7438,Java,3,3,0
+E7439,Excel,2,3,1
+E7440,ML,3,3,0
+E7441,Java,1,4,3
+E7442,Data Analysis,3,3,0
+E7443,Python,2,3,1
+E7444,Java,3,4,1
+E7445,Python,3,3,0
+E7446,Python,3,3,0
+E7447,ML,2,4,2
+E7448,Data Analysis,2,3,1
+E7449,SQL,2,3,1
+E7450,Python,3,3,0
+E7451,Data Analysis,2,3,1
+E7452,ML,2,4,2
+E7453,Data Analysis,2,4,2
+E7454,Python,2,4,2
+E7455,Java,3,3,0
+E7456,Data Analysis,3,3,0
+E7457,Java,2,3,1
+E7458,Java,3,3,0
+E7459,Data Analysis,1,3,2
+E7460,ML,2,3,1
+E7461,ML,3,3,0
+E7462,SQL,1,3,2
+E7463,Data Analysis,1,4,3
+E7464,Data Analysis,2,3,1
+E7465,ML,3,3,0
+E7466,Excel,1,3,2
+E7467,Excel,2,3,1
+E7468,Data Analysis,3,4,1
+E7469,Data Analysis,2,3,1
+E7470,SQL,2,3,1
+E7471,SQL,3,4,1
+E7472,Java,1,3,2
+E7473,ML,2,3,1
+E7474,Excel,2,4,2
+E7475,Java,2,3,1
+E7476,Python,3,3,0
+E7477,Data Analysis,1,3,2
+E7478,Python,3,3,0
+E7479,Python,2,3,1
+E7480,Excel,3,3,0
+E7481,Excel,2,3,1
+E7482,Java,3,3,0
+E7483,Java,2,4,2
+E7484,Data Analysis,2,3,1
+E7485,SQL,3,3,0
+E7486,Python,2,4,2
+E7487,ML,1,3,2
+E7488,ML,3,3,0
+E7489,Python,2,3,1
+E7490,Data Analysis,3,3,0
+E7491,Data Analysis,1,3,2
+E7492,ML,1,3,2
+E7493,Excel,2,3,1
+E7494,Excel,3,3,0
+E7495,Data Analysis,1,3,2
+E7496,SQL,3,3,0
+E7497,Java,2,4,2
+E7498,SQL,1,3,2
+E7499,SQL,1,3,2
+E7500,Python,3,4,1
+E7501,Python,2,3,1
+E7502,SQL,3,3,0
+E7503,Excel,3,3,0
+E7504,Data Analysis,2,3,1
+E7505,ML,1,3,2
+E7506,Data Analysis,2,3,1
+E7507,Java,1,3,2
+E7508,ML,2,3,1
+E7509,ML,3,3,0
+E7510,ML,1,3,2
+E7511,SQL,3,3,0
+E7512,Python,1,4,3
+E7513,ML,3,3,0
+E7514,Excel,1,3,2
+E7515,Python,1,3,2
+E7516,Data Analysis,1,3,2
+E7517,Data Analysis,2,3,1
+E7518,Excel,3,3,0
+E7519,ML,2,3,1
+E7520,Excel,1,3,2
+E7521,SQL,2,4,2
+E7522,SQL,3,4,1
+E7523,ML,1,4,3
+E7524,Excel,1,4,3
+E7525,Excel,2,3,1
+E7526,ML,3,3,0
+E7527,Java,2,3,1
+E7528,Excel,1,4,3
+E7529,Java,3,3,0
+E7530,ML,3,4,1
+E7531,ML,1,3,2
+E7532,Excel,1,3,2
+E7533,Excel,2,3,1
+E7534,SQL,3,3,0
+E7535,Excel,3,4,1
+E7536,Python,2,3,1
+E7537,ML,2,3,1
+E7538,SQL,1,4,3
+E7539,Java,1,3,2
+E7540,SQL,1,3,2
+E7541,SQL,2,4,2
+E7542,Excel,1,3,2
+E7543,Java,3,4,1
+E7544,Data Analysis,1,3,2
+E7545,Data Analysis,1,4,3
+E7546,SQL,3,3,0
+E7547,ML,3,3,0
+E7548,Excel,3,3,0
+E7549,Excel,2,3,1
+E7550,Excel,3,3,0
+E7551,Python,3,3,0
+E7552,Python,2,4,2
+E7553,Data Analysis,3,4,1
+E7554,Python,2,3,1
+E7555,Excel,3,3,0
+E7556,Excel,2,3,1
+E7557,Data Analysis,2,3,1
+E7558,Java,3,3,0
+E7559,Data Analysis,3,3,0
+E7560,Data Analysis,3,3,0
+E7561,Java,2,3,1
+E7562,ML,1,3,2
+E7563,Python,1,3,2
+E7564,Excel,2,3,1
+E7565,ML,3,3,0
+E7566,ML,1,4,3
+E7567,ML,3,3,0
+E7568,Java,3,3,0
+E7569,Python,3,3,0
+E7570,ML,2,3,1
+E7571,ML,3,3,0
+E7572,Python,2,3,1
+E7573,SQL,1,4,3
+E7574,ML,1,3,2
+E7575,Data Analysis,3,3,0
+E7576,Excel,3,3,0
+E7577,Data Analysis,3,4,1
+E7578,Java,1,3,2
+E7579,Data Analysis,3,3,0
+E7580,Data Analysis,3,3,0
+E7581,Excel,1,4,3
+E7582,ML,3,4,1
+E7583,SQL,3,3,0
+E7584,Python,3,3,0
+E7585,Java,2,4,2
+E7586,Python,3,4,1
+E7587,Java,2,4,2
+E7588,Python,1,3,2
+E7589,Java,1,4,3
+E7590,Python,2,4,2
+E7591,Python,1,3,2
+E7592,Python,3,3,0
+E7593,SQL,1,3,2
+E7594,Java,3,4,1
+E7595,SQL,2,3,1
+E7596,SQL,3,3,0
+E7597,Data Analysis,1,3,2
+E7598,Python,2,4,2
+E7599,SQL,1,4,3
+E7600,Python,3,3,0
+E7601,Java,2,4,2
+E7602,ML,3,3,0
+E7603,ML,3,4,1
+E7604,Excel,1,3,2
+E7605,ML,1,4,3
+E7606,Excel,1,3,2
+E7607,Python,2,3,1
+E7608,Python,2,3,1
+E7609,ML,3,4,1
+E7610,SQL,1,3,2
+E7611,ML,2,3,1
+E7612,Java,2,3,1
+E7613,Java,1,3,2
+E7614,ML,1,4,3
+E7615,Excel,2,4,2
+E7616,Java,1,3,2
+E7617,Java,2,3,1
+E7618,Python,1,3,2
+E7619,Java,2,3,1
+E7620,Excel,1,3,2
+E7621,Data Analysis,1,4,3
+E7622,Excel,1,4,3
+E7623,ML,1,4,3
+E7624,Data Analysis,3,3,0
+E7625,Java,2,3,1
+E7626,ML,3,3,0
+E7627,SQL,2,4,2
+E7628,Java,2,4,2
+E7629,SQL,2,3,1
+E7630,SQL,3,3,0
+E7631,SQL,3,3,0
+E7632,Python,1,3,2
+E7633,ML,3,3,0
+E7634,Excel,3,4,1
+E7635,Data Analysis,2,3,1
+E7636,Python,3,3,0
+E7637,Java,2,3,1
+E7638,Data Analysis,2,4,2
+E7639,Excel,1,3,2
+E7640,Data Analysis,2,3,1
+E7641,ML,2,3,1
+E7642,Python,1,4,3
+E7643,Data Analysis,3,3,0
+E7644,Python,2,3,1
+E7645,Python,2,4,2
+E7646,Excel,3,4,1
+E7647,Data Analysis,3,4,1
+E7648,Data Analysis,3,3,0
+E7649,Java,2,3,1
+E7650,ML,3,4,1
+E7651,ML,3,3,0
+E7652,Java,2,4,2
+E7653,Excel,2,4,2
+E7654,SQL,2,4,2
+E7655,Python,3,3,0
+E7656,Excel,3,3,0
+E7657,ML,3,4,1
+E7658,Excel,3,3,0
+E7659,ML,3,4,1
+E7660,SQL,3,3,0
+E7661,Data Analysis,2,3,1
+E7662,Python,3,3,0
+E7663,Data Analysis,2,3,1
+E7664,Data Analysis,1,4,3
+E7665,Python,2,4,2
+E7666,ML,1,3,2
+E7667,Data Analysis,2,3,1
+E7668,ML,1,3,2
+E7669,Python,3,3,0
+E7670,Python,2,3,1
+E7671,Data Analysis,2,3,1
+E7672,Data Analysis,3,3,0
+E7673,Data Analysis,3,3,0
+E7674,ML,3,3,0
+E7675,Python,2,4,2
+E7676,ML,2,3,1
+E7677,Python,2,3,1
+E7678,SQL,3,3,0
+E7679,SQL,2,3,1
+E7680,Java,3,3,0
+E7681,Java,1,4,3
+E7682,Java,2,3,1
+E7683,ML,2,4,2
+E7684,Excel,2,3,1
+E7685,Excel,3,4,1
+E7686,Python,2,4,2
+E7687,Python,1,4,3
+E7688,Excel,3,3,0
+E7689,Java,2,3,1
+E7690,Java,3,3,0
+E7691,Python,3,3,0
+E7692,Python,2,3,1
+E7693,Python,1,3,2
+E7694,SQL,3,3,0
+E7695,SQL,2,3,1
+E7696,SQL,3,3,0
+E7697,Java,1,3,2
+E7698,Excel,2,3,1
+E7699,Data Analysis,2,4,2
+E7700,Excel,2,4,2
+E7701,ML,1,3,2
+E7702,Java,1,3,2
+E7703,Excel,2,4,2
+E7704,Python,2,4,2
+E7705,ML,2,3,1
+E7706,Excel,3,3,0
+E7707,Excel,1,3,2
+E7708,Data Analysis,2,3,1
+E7709,SQL,2,3,1
+E7710,SQL,3,3,0
+E7711,Excel,1,3,2
+E7712,Python,1,4,3
+E7713,Excel,1,4,3
+E7714,Data Analysis,2,3,1
+E7715,Excel,2,3,1
+E7716,SQL,1,3,2
+E7717,Java,1,3,2
+E7718,Excel,1,3,2
+E7719,Excel,2,3,1
+E7720,SQL,2,3,1
+E7721,ML,1,3,2
+E7722,ML,3,3,0
+E7723,SQL,3,4,1
+E7724,ML,2,3,1
+E7725,ML,3,3,0
+E7726,Excel,1,3,2
+E7727,Java,1,4,3
+E7728,SQL,2,4,2
+E7729,ML,3,3,0
+E7730,ML,2,3,1
+E7731,Java,2,3,1
+E7732,ML,2,3,1
+E7733,SQL,3,3,0
+E7734,Python,1,3,2
+E7735,Python,3,3,0
+E7736,Data Analysis,2,3,1
+E7737,Python,1,3,2
+E7738,Data Analysis,3,3,0
+E7739,SQL,1,3,2
+E7740,Python,3,3,0
+E7741,SQL,3,3,0
+E7742,Java,2,3,1
+E7743,Python,1,3,2
+E7744,ML,1,3,2
+E7745,SQL,1,3,2
+E7746,Excel,2,3,1
+E7747,Data Analysis,3,3,0
+E7748,Python,1,3,2
+E7749,Excel,1,3,2
+E7750,Data Analysis,3,3,0
+E7751,Python,1,4,3
+E7752,Excel,2,3,1
+E7753,Java,2,3,1
+E7754,Python,3,3,0
+E7755,ML,1,3,2
+E7756,SQL,3,3,0
+E7757,SQL,2,3,1
+E7758,Python,1,4,3
+E7759,Excel,2,3,1
+E7760,SQL,2,4,2
+E7761,ML,1,3,2
+E7762,ML,3,3,0
+E7763,Data Analysis,2,3,1
+E7764,Python,1,3,2
+E7765,Data Analysis,1,3,2
+E7766,Python,2,3,1
+E7767,Excel,2,3,1
+E7768,ML,3,4,1
+E7769,Data Analysis,1,3,2
+E7770,Excel,3,4,1
+E7771,Data Analysis,1,3,2
+E7772,Python,2,3,1
+E7773,Java,2,3,1
+E7774,Data Analysis,3,3,0
+E7775,Python,2,3,1
+E7776,Java,2,3,1
+E7777,Data Analysis,1,3,2
+E7778,SQL,1,3,2
+E7779,SQL,1,4,3
+E7780,Data Analysis,1,3,2
+E7781,Excel,3,3,0
+E7782,ML,3,3,0
+E7783,Python,3,4,1
+E7784,SQL,1,3,2
+E7785,Excel,2,4,2
+E7786,SQL,1,3,2
+E7787,SQL,1,3,2
+E7788,Java,2,4,2
+E7789,Python,1,4,3
+E7790,ML,3,3,0
+E7791,ML,1,3,2
+E7792,Data Analysis,1,3,2
+E7793,Excel,3,3,0
+E7794,Excel,2,3,1
+E7795,ML,1,3,2
+E7796,Java,2,3,1
+E7797,Python,3,3,0
+E7798,SQL,1,3,2
+E7799,ML,2,3,1
+E7800,Python,2,3,1
+E7801,Java,2,3,1
+E7802,Python,1,3,2
+E7803,ML,1,3,2
+E7804,ML,2,4,2
+E7805,Java,3,4,1
+E7806,Java,2,3,1
+E7807,Python,1,3,2
+E7808,SQL,1,4,3
+E7809,SQL,3,4,1
+E7810,Excel,3,4,1
+E7811,Excel,3,3,0
+E7812,SQL,1,3,2
+E7813,Data Analysis,1,3,2
+E7814,Excel,2,3,1
+E7815,Data Analysis,2,4,2
+E7816,Java,2,4,2
+E7817,Data Analysis,1,3,2
+E7818,ML,1,3,2
+E7819,Excel,3,4,1
+E7820,Python,3,3,0
+E7821,Java,1,3,2
+E7822,Data Analysis,3,4,1
+E7823,ML,1,3,2
+E7824,SQL,1,3,2
+E7825,SQL,3,4,1
+E7826,ML,2,4,2
+E7827,Python,2,3,1
+E7828,Excel,2,4,2
+E7829,Python,1,4,3
+E7830,ML,2,3,1
+E7831,Python,3,3,0
+E7832,ML,3,3,0
+E7833,Data Analysis,2,3,1
+E7834,ML,3,4,1
+E7835,Python,1,3,2
+E7836,Data Analysis,3,3,0
+E7837,Excel,3,3,0
+E7838,Python,3,4,1
+E7839,Data Analysis,2,3,1
+E7840,Python,2,3,1
+E7841,ML,1,4,3
+E7842,ML,2,3,1
+E7843,ML,3,3,0
+E7844,Python,3,4,1
+E7845,Excel,1,3,2
+E7846,ML,1,4,3
+E7847,ML,2,3,1
+E7848,Excel,1,3,2
+E7849,Java,3,3,0
+E7850,Java,1,3,2
+E7851,ML,3,3,0
+E7852,Python,2,3,1
+E7853,Excel,3,3,0
+E7854,Python,1,3,2
+E7855,Excel,3,3,0
+E7856,SQL,1,3,2
+E7857,Java,3,3,0
+E7858,Excel,2,3,1
+E7859,SQL,2,3,1
+E7860,ML,3,3,0
+E7861,Python,1,3,2
+E7862,Excel,3,3,0
+E7863,Data Analysis,3,4,1
+E7864,Data Analysis,2,3,1
+E7865,ML,2,4,2
+E7866,Data Analysis,3,4,1
+E7867,Data Analysis,3,3,0
+E7868,Python,3,3,0
+E7869,SQL,1,3,2
+E7870,Excel,1,3,2
+E7871,Excel,2,3,1
+E7872,Data Analysis,3,3,0
+E7873,Python,1,3,2
+E7874,Python,2,3,1
+E7875,Java,2,3,1
+E7876,Python,1,4,3
+E7877,ML,3,3,0
+E7878,ML,3,4,1
+E7879,SQL,3,3,0
+E7880,Excel,1,3,2
+E7881,Excel,3,3,0
+E7882,Excel,2,3,1
+E7883,ML,2,3,1
+E7884,Python,2,3,1
+E7885,Data Analysis,2,4,2
+E7886,Python,1,3,2
+E7887,Data Analysis,2,3,1
+E7888,Excel,2,3,1
+E7889,Excel,3,3,0
+E7890,ML,3,3,0
+E7891,Excel,2,3,1
+E7892,ML,2,3,1
+E7893,SQL,1,3,2
+E7894,SQL,1,4,3
+E7895,Python,2,3,1
+E7896,Python,2,4,2
+E7897,Data Analysis,3,3,0
+E7898,Python,1,3,2
+E7899,Data Analysis,1,4,3
+E7900,Excel,2,3,1
+E7901,Python,3,3,0
+E7902,ML,2,4,2
+E7903,SQL,3,3,0
+E7904,Java,3,3,0
+E7905,Python,3,3,0
+E7906,ML,2,3,1
+E7907,ML,1,3,2
+E7908,Python,3,4,1
+E7909,Python,1,3,2
+E7910,Java,2,4,2
+E7911,ML,1,3,2
+E7912,Excel,3,3,0
+E7913,Java,2,4,2
+E7914,Data Analysis,1,3,2
+E7915,Java,1,3,2
+E7916,Data Analysis,1,3,2
+E7917,Java,2,3,1
+E7918,Java,2,3,1
+E7919,Excel,2,3,1
+E7920,Data Analysis,1,4,3
+E7921,Python,1,3,2
+E7922,Excel,3,4,1
+E7923,SQL,3,3,0
+E7924,ML,3,3,0
+E7925,Data Analysis,1,3,2
+E7926,ML,3,3,0
+E7927,Excel,1,4,3
+E7928,Data Analysis,3,3,0
+E7929,Java,3,3,0
+E7930,Python,1,4,3
+E7931,ML,1,3,2
+E7932,Excel,2,3,1
+E7933,Data Analysis,2,4,2
+E7934,Excel,1,4,3
+E7935,SQL,3,3,0
+E7936,Python,1,4,3
+E7937,ML,3,3,0
+E7938,Data Analysis,3,3,0
+E7939,Excel,3,3,0
+E7940,Java,1,3,2
+E7941,SQL,2,4,2
+E7942,Excel,3,4,1
+E7943,Excel,1,3,2
+E7944,ML,2,4,2
+E7945,Data Analysis,3,3,0
+E7946,Excel,3,4,1
+E7947,Excel,3,3,0
+E7948,Java,2,3,1
+E7949,Python,3,3,0
+E7950,Python,3,3,0
+E7951,SQL,3,3,0
+E7952,ML,3,3,0
+E7953,Excel,1,3,2
+E7954,SQL,3,3,0
+E7955,Java,2,3,1
+E7956,Data Analysis,1,3,2
+E7957,Python,2,3,1
+E7958,Excel,2,3,1
+E7959,ML,1,3,2
+E7960,Data Analysis,1,3,2
+E7961,ML,1,3,2
+E7962,ML,2,4,2
+E7963,SQL,2,4,2
+E7964,Python,2,3,1
+E7965,Data Analysis,2,3,1
+E7966,Java,1,3,2
+E7967,Python,1,3,2
+E7968,Python,1,3,2
+E7969,ML,3,3,0
+E7970,Python,1,3,2
+E7971,Data Analysis,1,3,2
+E7972,Python,3,3,0
+E7973,SQL,1,4,3
+E7974,Python,1,3,2
+E7975,Java,3,4,1
+E7976,Data Analysis,3,3,0
+E7977,Data Analysis,2,3,1
+E7978,Python,3,3,0
+E7979,ML,1,3,2
+E7980,Excel,2,3,1
+E7981,SQL,2,3,1
+E7982,Python,2,3,1
+E7983,Python,1,3,2
+E7984,Python,1,3,2
+E7985,Data Analysis,1,3,2
+E7986,ML,3,3,0
+E7987,ML,2,4,2
+E7988,Excel,2,3,1
+E7989,Python,3,3,0
+E7990,Java,3,3,0
+E7991,SQL,1,4,3
+E7992,Excel,3,3,0
+E7993,Java,3,3,0
+E7994,SQL,2,3,1
+E7995,Data Analysis,3,3,0
+E7996,Python,1,3,2
+E7997,Java,2,3,1
+E7998,SQL,2,3,1
+E7999,ML,2,4,2
+E8000,Data Analysis,1,3,2
+E8001,Python,1,3,2
+E8002,SQL,2,4,2
+E8003,ML,1,3,2
+E8004,Excel,3,3,0
+E8005,Java,3,3,0
+E8006,Data Analysis,2,4,2
+E8007,ML,3,3,0
+E8008,Data Analysis,2,4,2
+E8009,ML,3,4,1
+E8010,Python,1,3,2
+E8011,SQL,2,4,2
+E8012,Data Analysis,1,4,3
+E8013,Python,3,3,0
+E8014,Data Analysis,3,3,0
+E8015,Java,3,4,1
+E8016,Java,2,3,1
+E8017,SQL,2,3,1
+E8018,ML,3,3,0
+E8019,Excel,3,3,0
+E8020,Excel,1,3,2
+E8021,Python,2,3,1
+E8022,SQL,2,4,2
+E8023,Java,2,3,1
+E8024,Excel,1,4,3
+E8025,Data Analysis,1,3,2
+E8026,Java,1,3,2
+E8027,Python,1,3,2
+E8028,SQL,3,3,0
+E8029,Excel,1,3,2
+E8030,Excel,2,3,1
+E8031,Excel,3,4,1
+E8032,SQL,3,3,0
+E8033,Excel,1,3,2
+E8034,Java,1,3,2
+E8035,Python,3,3,0
+E8036,Java,2,4,2
+E8037,SQL,3,4,1
+E8038,ML,2,3,1
+E8039,SQL,1,3,2
+E8040,Java,3,4,1
+E8041,Java,3,3,0
+E8042,SQL,2,4,2
+E8043,ML,2,4,2
+E8044,ML,3,4,1
+E8045,SQL,2,4,2
+E8046,Python,2,3,1
+E8047,Excel,2,3,1
+E8048,Excel,3,3,0
+E8049,SQL,1,3,2
+E8050,Excel,3,4,1
+E8051,Data Analysis,1,3,2
+E8052,SQL,3,3,0
+E8053,ML,3,3,0
+E8054,Data Analysis,2,3,1
+E8055,Java,3,3,0
+E8056,Data Analysis,2,4,2
+E8057,SQL,2,3,1
+E8058,SQL,1,3,2
+E8059,Excel,1,3,2
+E8060,Data Analysis,3,3,0
+E8061,Data Analysis,2,3,1
+E8062,ML,3,3,0
+E8063,SQL,2,4,2
+E8064,Excel,1,3,2
+E8065,Data Analysis,3,4,1
+E8066,SQL,2,3,1
+E8067,SQL,3,3,0
+E8068,ML,3,3,0
+E8069,Java,2,3,1
+E8070,Java,2,3,1
+E8071,Excel,2,3,1
+E8072,Data Analysis,1,4,3
+E8073,ML,2,4,2
+E8074,ML,1,4,3
+E8075,ML,2,3,1
+E8076,ML,3,3,0
+E8077,ML,2,3,1
+E8078,SQL,3,4,1
+E8079,SQL,1,3,2
+E8080,Excel,1,3,2
+E8081,Python,1,3,2
+E8082,Data Analysis,3,3,0
+E8083,SQL,1,3,2
+E8084,Data Analysis,2,3,1
+E8085,SQL,2,4,2
+E8086,Python,1,3,2
+E8087,Data Analysis,3,3,0
+E8088,Data Analysis,2,3,1
+E8089,Python,2,3,1
+E8090,Python,3,3,0
+E8091,Python,2,3,1
+E8092,ML,3,4,1
+E8093,Python,3,3,0
+E8094,Java,2,3,1
+E8095,Excel,3,3,0
+E8096,Python,2,3,1
+E8097,SQL,3,3,0
+E8098,ML,2,3,1
+E8099,Excel,2,3,1
+E8100,Java,2,3,1
+E8101,Data Analysis,1,4,3
+E8102,Java,2,4,2
+E8103,Java,1,4,3
+E8104,ML,3,3,0
+E8105,Java,2,4,2
+E8106,Python,2,3,1
+E8107,Excel,3,4,1
+E8108,Data Analysis,3,3,0
+E8109,ML,3,4,1
+E8110,Data Analysis,1,3,2
+E8111,ML,2,3,1
+E8112,Java,3,4,1
+E8113,Excel,3,4,1
+E8114,Java,3,4,1
+E8115,ML,3,3,0
+E8116,Java,2,3,1
+E8117,Python,2,3,1
+E8118,Excel,2,3,1
+E8119,Excel,2,3,1
+E8120,ML,2,3,1
+E8121,Data Analysis,2,3,1
+E8122,SQL,2,3,1
+E8123,Python,3,4,1
+E8124,Java,3,4,1
+E8125,ML,1,3,2
+E8126,Data Analysis,2,3,1
+E8127,Python,1,3,2
+E8128,SQL,1,3,2
+E8129,Excel,2,3,1
+E8130,Python,2,3,1
+E8131,ML,1,3,2
+E8132,Excel,1,3,2
+E8133,SQL,1,3,2
+E8134,Excel,3,4,1
+E8135,ML,1,3,2
+E8136,Data Analysis,3,3,0
+E8137,Data Analysis,3,3,0
+E8138,Excel,2,3,1
+E8139,Python,2,4,2
+E8140,Python,3,3,0
+E8141,SQL,3,3,0
+E8142,Data Analysis,1,3,2
+E8143,Java,1,3,2
+E8144,ML,3,4,1
+E8145,SQL,3,4,1
+E8146,SQL,2,3,1
+E8147,Python,3,4,1
+E8148,Java,3,4,1
+E8149,Python,2,3,1
+E8150,Excel,1,3,2
+E8151,Python,2,3,1
+E8152,Python,2,4,2
+E8153,SQL,2,3,1
+E8154,ML,3,3,0
+E8155,Java,1,3,2
+E8156,Data Analysis,3,3,0
+E8157,Excel,1,3,2
+E8158,Excel,1,3,2
+E8159,ML,1,3,2
+E8160,Excel,3,3,0
+E8161,Data Analysis,1,3,2
+E8162,ML,2,3,1
+E8163,ML,2,3,1
+E8164,SQL,3,4,1
+E8165,Excel,2,3,1
+E8166,Python,1,3,2
+E8167,SQL,3,3,0
+E8168,ML,3,4,1
+E8169,Java,3,4,1
+E8170,Python,3,4,1
+E8171,SQL,1,3,2
+E8172,Python,3,3,0
+E8173,ML,1,4,3
+E8174,Data Analysis,2,4,2
+E8175,Java,3,3,0
+E8176,Python,3,3,0
+E8177,ML,1,4,3
+E8178,ML,2,3,1
+E8179,Excel,1,3,2
+E8180,Data Analysis,1,4,3
+E8181,Python,3,3,0
+E8182,Java,1,4,3
+E8183,Data Analysis,1,4,3
+E8184,ML,1,3,2
+E8185,Python,2,3,1
+E8186,Excel,1,3,2
+E8187,Java,1,3,2
+E8188,Data Analysis,3,3,0
+E8189,Java,1,3,2
+E8190,Python,2,3,1
+E8191,SQL,1,4,3
+E8192,Excel,1,3,2
+E8193,Java,3,3,0
+E8194,Data Analysis,3,4,1
+E8195,Data Analysis,2,3,1
+E8196,Data Analysis,3,4,1
+E8197,Python,3,3,0
+E8198,ML,3,3,0
+E8199,Excel,2,3,1
+E8200,Python,1,3,2
+E8201,Data Analysis,2,4,2
+E8202,SQL,3,3,0
+E8203,Java,3,3,0
+E8204,Python,3,3,0
+E8205,Python,3,3,0
+E8206,Data Analysis,3,4,1
+E8207,Java,3,3,0
+E8208,SQL,2,4,2
+E8209,SQL,3,3,0
+E8210,Excel,3,3,0
+E8211,SQL,3,3,0
+E8212,Python,3,3,0
+E8213,Python,2,3,1
+E8214,Python,3,3,0
+E8215,Excel,1,3,2
+E8216,ML,1,4,3
+E8217,Java,2,4,2
+E8218,Java,2,3,1
+E8219,ML,1,3,2
+E8220,SQL,1,3,2
+E8221,SQL,3,4,1
+E8222,Python,3,3,0
+E8223,Python,1,3,2
+E8224,Excel,2,3,1
+E8225,Python,3,3,0
+E8226,Java,3,3,0
+E8227,Python,2,4,2
+E8228,ML,1,3,2
+E8229,Python,1,3,2
+E8230,ML,1,3,2
+E8231,ML,3,3,0
+E8232,Excel,1,4,3
+E8233,Python,1,3,2
+E8234,Data Analysis,3,3,0
+E8235,SQL,3,4,1
+E8236,SQL,3,3,0
+E8237,ML,3,3,0
+E8238,Java,2,3,1
+E8239,SQL,1,3,2
+E8240,Data Analysis,3,3,0
+E8241,ML,3,3,0
+E8242,SQL,1,3,2
+E8243,Java,2,3,1
+E8244,ML,2,3,1
+E8245,Python,2,4,2
+E8246,Python,2,3,1
+E8247,ML,1,3,2
+E8248,Data Analysis,3,3,0
+E8249,Java,3,3,0
+E8250,Java,2,3,1
+E8251,ML,2,3,1
+E8252,ML,2,3,1
+E8253,Excel,1,3,2
+E8254,Data Analysis,3,4,1
+E8255,SQL,2,3,1
+E8256,SQL,1,3,2
+E8257,SQL,2,3,1
+E8258,Excel,3,3,0
+E8259,Data Analysis,2,4,2
+E8260,Java,3,3,0
+E8261,ML,1,3,2
+E8262,Java,3,3,0
+E8263,ML,3,3,0
+E8264,ML,1,3,2
+E8265,Python,3,3,0
+E8266,SQL,1,3,2
+E8267,SQL,2,4,2
+E8268,Java,2,3,1
+E8269,Python,2,3,1
+E8270,Data Analysis,1,3,2
+E8271,Python,1,3,2
+E8272,Java,2,3,1
+E8273,SQL,1,4,3
+E8274,Excel,2,3,1
+E8275,Python,1,3,2
+E8276,Data Analysis,1,3,2
+E8277,Data Analysis,3,3,0
+E8278,Data Analysis,3,3,0
+E8279,SQL,1,3,2
+E8280,Java,2,3,1
+E8281,SQL,3,3,0
+E8282,Excel,3,3,0
+E8283,SQL,3,3,0
+E8284,Python,2,3,1
+E8285,Python,3,4,1
+E8286,Data Analysis,2,3,1
+E8287,SQL,1,3,2
+E8288,Data Analysis,1,3,2
+E8289,SQL,2,3,1
+E8290,SQL,3,4,1
+E8291,Java,2,3,1
+E8292,SQL,1,4,3
+E8293,Python,3,4,1
+E8294,Python,1,3,2
+E8295,Data Analysis,1,3,2
+E8296,Data Analysis,1,4,3
+E8297,Excel,1,4,3
+E8298,SQL,2,3,1
+E8299,SQL,3,3,0
+E8300,Data Analysis,3,3,0
+E8301,Data Analysis,1,4,3
+E8302,Data Analysis,3,3,0
+E8303,Python,3,3,0
+E8304,Python,1,3,2
+E8305,Java,1,3,2
+E8306,Excel,3,4,1
+E8307,Python,3,3,0
+E8308,Java,2,3,1
+E8309,SQL,3,3,0
+E8310,SQL,1,3,2
+E8311,Java,1,4,3
+E8312,Python,2,4,2
+E8313,Java,3,4,1
+E8314,Data Analysis,1,3,2
+E8315,SQL,3,3,0
+E8316,Data Analysis,1,3,2
+E8317,Data Analysis,1,3,2
+E8318,Python,3,3,0
+E8319,Data Analysis,3,3,0
+E8320,Java,2,3,1
+E8321,SQL,2,3,1
+E8322,Data Analysis,2,3,1
+E8323,Excel,2,4,2
+E8324,SQL,3,4,1
+E8325,Data Analysis,2,4,2
+E8326,Data Analysis,2,3,1
+E8327,Excel,3,3,0
+E8328,SQL,3,3,0
+E8329,Data Analysis,3,3,0
+E8330,Python,1,3,2
+E8331,Python,2,3,1
+E8332,Data Analysis,3,3,0
+E8333,ML,1,3,2
+E8334,ML,2,3,1
+E8335,Excel,2,3,1
+E8336,Excel,1,3,2
+E8337,Java,2,4,2
+E8338,Java,3,3,0
+E8339,Java,1,3,2
+E8340,Data Analysis,2,3,1
+E8341,Data Analysis,3,3,0
+E8342,SQL,2,3,1
+E8343,Data Analysis,1,3,2
+E8344,Excel,1,3,2
+E8345,Java,2,3,1
+E8346,Excel,2,3,1
+E8347,SQL,2,3,1
+E8348,Python,1,3,2
+E8349,SQL,3,4,1
+E8350,SQL,2,3,1
+E8351,Data Analysis,2,3,1
+E8352,Java,3,3,0
+E8353,Data Analysis,1,3,2
+E8354,Data Analysis,3,3,0
+E8355,SQL,3,3,0
+E8356,SQL,3,3,0
+E8357,Excel,3,3,0
+E8358,SQL,3,4,1
+E8359,Java,3,3,0
+E8360,Data Analysis,2,3,1
+E8361,Data Analysis,2,4,2
+E8362,Python,3,4,1
+E8363,Data Analysis,1,3,2
+E8364,Java,2,4,2
+E8365,ML,2,3,1
+E8366,Java,2,3,1
+E8367,Java,1,3,2
+E8368,Excel,1,3,2
+E8369,SQL,1,3,2
+E8370,Java,3,3,0
+E8371,Excel,3,4,1
+E8372,Python,1,3,2
+E8373,Excel,2,4,2
+E8374,Excel,2,4,2
+E8375,Data Analysis,2,3,1
+E8376,SQL,1,3,2
+E8377,SQL,3,3,0
+E8378,SQL,3,4,1
+E8379,ML,2,4,2
+E8380,Excel,2,3,1
+E8381,Excel,3,3,0
+E8382,Python,3,4,1
+E8383,Java,3,3,0
+E8384,Python,2,3,1
+E8385,Data Analysis,1,3,2
+E8386,Excel,3,3,0
+E8387,Data Analysis,1,3,2
+E8388,Data Analysis,1,3,2
+E8389,Python,1,3,2
+E8390,ML,3,4,1
+E8391,Data Analysis,1,3,2
+E8392,Excel,2,3,1
+E8393,Python,3,3,0
+E8394,SQL,3,3,0
+E8395,ML,3,3,0
+E8396,SQL,2,3,1
+E8397,Excel,1,4,3
+E8398,Excel,2,3,1
+E8399,Java,1,4,3
+E8400,Excel,1,4,3
+E8401,Python,2,3,1
+E8402,Excel,3,4,1
+E8403,SQL,3,3,0
+E8404,SQL,3,3,0
+E8405,SQL,2,3,1
+E8406,Java,2,4,2
+E8407,Java,3,3,0
+E8408,ML,1,3,2
+E8409,Data Analysis,3,3,0
+E8410,Python,2,3,1
+E8411,ML,2,3,1
+E8412,SQL,1,3,2
+E8413,Data Analysis,2,4,2
+E8414,ML,3,4,1
+E8415,ML,3,3,0
+E8416,SQL,1,3,2
+E8417,Python,2,3,1
+E8418,SQL,2,3,1
+E8419,Java,2,4,2
+E8420,SQL,1,3,2
+E8421,Excel,3,3,0
+E8422,Python,2,3,1
+E8423,Excel,3,3,0
+E8424,Data Analysis,2,3,1
+E8425,Excel,1,4,3
+E8426,Excel,1,4,3
+E8427,Python,3,3,0
+E8428,Python,2,3,1
+E8429,Data Analysis,1,3,2
+E8430,Java,2,3,1
+E8431,ML,2,3,1
+E8432,ML,3,3,0
+E8433,Java,1,3,2
+E8434,Excel,2,3,1
+E8435,Java,1,3,2
+E8436,SQL,2,4,2
+E8437,Data Analysis,1,4,3
+E8438,ML,2,4,2
+E8439,Python,3,4,1
+E8440,Data Analysis,3,3,0
+E8441,Data Analysis,1,3,2
+E8442,Java,3,3,0
+E8443,Python,3,4,1
+E8444,Excel,3,3,0
+E8445,Python,2,3,1
+E8446,ML,1,4,3
+E8447,Data Analysis,2,3,1
+E8448,SQL,1,3,2
+E8449,SQL,3,3,0
+E8450,Java,1,3,2
+E8451,SQL,3,3,0
+E8452,Python,3,3,0
+E8453,Excel,3,3,0
+E8454,Java,3,4,1
+E8455,Python,2,4,2
+E8456,Data Analysis,3,3,0
+E8457,Data Analysis,2,3,1
+E8458,ML,2,3,1
+E8459,ML,3,3,0
+E8460,Java,3,4,1
+E8461,Python,3,3,0
+E8462,SQL,1,4,3
+E8463,SQL,2,3,1
+E8464,Data Analysis,2,3,1
+E8465,Excel,2,4,2
+E8466,Python,3,3,0
+E8467,SQL,1,3,2
+E8468,Python,3,3,0
+E8469,Python,1,4,3
+E8470,Python,3,3,0
+E8471,ML,2,4,2
+E8472,SQL,2,3,1
+E8473,ML,1,3,2
+E8474,Python,2,3,1
+E8475,Java,2,3,1
+E8476,Java,2,4,2
+E8477,ML,1,3,2
+E8478,ML,2,3,1
+E8479,Excel,2,3,1
+E8480,SQL,1,3,2
+E8481,Excel,1,4,3
+E8482,Excel,2,3,1
+E8483,SQL,3,4,1
+E8484,Excel,2,3,1
+E8485,Excel,2,3,1
+E8486,Python,3,3,0
+E8487,Java,3,4,1
+E8488,Data Analysis,3,3,0
+E8489,Data Analysis,3,3,0
+E8490,ML,2,3,1
+E8491,SQL,3,3,0
+E8492,SQL,1,3,2
+E8493,Data Analysis,3,4,1
+E8494,Java,1,3,2
+E8495,Data Analysis,3,3,0
+E8496,ML,2,3,1
+E8497,Excel,2,3,1
+E8498,ML,3,3,0
+E8499,Data Analysis,2,3,1
+E8500,ML,2,3,1
+E8501,Python,1,3,2
+E8502,ML,1,3,2
+E8503,Python,1,3,2
+E8504,Python,2,4,2
+E8505,ML,1,4,3
+E8506,ML,1,4,3
+E8507,Java,3,3,0
+E8508,ML,1,3,2
+E8509,SQL,3,3,0
+E8510,Data Analysis,1,3,2
+E8511,Java,1,3,2
+E8512,Java,2,4,2
+E8513,Python,3,4,1
+E8514,SQL,3,4,1
+E8515,Excel,3,3,0
+E8516,Java,3,4,1
+E8517,Java,1,4,3
+E8518,SQL,3,3,0
+E8519,Data Analysis,1,3,2
+E8520,Python,1,3,2
+E8521,SQL,1,3,2
+E8522,Excel,2,3,1
+E8523,Python,1,3,2
+E8524,SQL,2,3,1
+E8525,ML,2,3,1
+E8526,Java,3,3,0
+E8527,Excel,2,3,1
+E8528,ML,1,3,2
+E8529,SQL,2,3,1
+E8530,Python,2,3,1
+E8531,Excel,1,3,2
+E8532,Python,3,3,0
+E8533,Python,1,3,2
+E8534,Java,1,3,2
+E8535,ML,1,3,2
+E8536,SQL,2,3,1
+E8537,Excel,1,3,2
+E8538,Data Analysis,1,3,2
+E8539,Python,1,3,2
+E8540,SQL,2,3,1
+E8541,Java,2,3,1
+E8542,Python,3,3,0
+E8543,Java,2,3,1
+E8544,SQL,1,4,3
+E8545,Python,3,3,0
+E8546,Java,3,4,1
+E8547,Java,1,3,2
+E8548,Excel,2,3,1
+E8549,Python,3,3,0
+E8550,Excel,1,4,3
+E8551,ML,1,3,2
+E8552,Data Analysis,2,3,1
+E8553,ML,1,4,3
+E8554,ML,3,3,0
+E8555,Java,2,3,1
+E8556,SQL,1,3,2
+E8557,Java,2,3,1
+E8558,Excel,3,4,1
+E8559,Python,3,3,0
+E8560,Java,3,3,0
+E8561,Data Analysis,2,3,1
+E8562,Python,1,3,2
+E8563,Excel,3,3,0
+E8564,Excel,2,3,1
+E8565,SQL,2,3,1
+E8566,SQL,3,3,0
+E8567,SQL,3,3,0
+E8568,SQL,2,3,1
+E8569,ML,2,3,1
+E8570,Python,1,3,2
+E8571,SQL,1,4,3
+E8572,Excel,2,3,1
+E8573,SQL,3,3,0
+E8574,SQL,3,3,0
+E8575,SQL,1,3,2
+E8576,ML,2,4,2
+E8577,ML,3,4,1
+E8578,Data Analysis,2,3,1
+E8579,Data Analysis,2,3,1
+E8580,ML,2,3,1
+E8581,SQL,1,3,2
+E8582,Java,1,3,2
+E8583,Python,1,3,2
+E8584,Python,1,4,3
+E8585,ML,2,3,1
+E8586,SQL,3,3,0
+E8587,Python,2,3,1
+E8588,Python,2,3,1
+E8589,SQL,1,3,2
+E8590,Data Analysis,3,3,0
+E8591,SQL,1,3,2
+E8592,Excel,1,3,2
+E8593,Excel,2,3,1
+E8594,Python,1,4,3
+E8595,Python,3,3,0
+E8596,Excel,3,3,0
+E8597,Excel,2,3,1
+E8598,SQL,2,3,1
+E8599,ML,1,3,2
+E8600,Python,2,3,1
+E8601,Java,3,3,0
+E8602,SQL,2,3,1
+E8603,Data Analysis,3,4,1
+E8604,Python,3,3,0
+E8605,Java,2,3,1
+E8606,Python,3,3,0
+E8607,Java,3,3,0
+E8608,Excel,3,3,0
+E8609,ML,3,3,0
+E8610,Excel,2,3,1
+E8611,SQL,1,4,3
+E8612,Excel,3,4,1
+E8613,Excel,1,3,2
+E8614,SQL,2,4,2
+E8615,ML,2,4,2
+E8616,Java,3,3,0
+E8617,Data Analysis,2,4,2
+E8618,Python,2,3,1
+E8619,SQL,3,3,0
+E8620,Data Analysis,1,3,2
+E8621,Java,1,3,2
+E8622,Java,3,3,0
+E8623,Java,2,4,2
+E8624,Data Analysis,3,4,1
+E8625,Java,3,3,0
+E8626,SQL,2,4,2
+E8627,Data Analysis,2,3,1
+E8628,Data Analysis,3,3,0
+E8629,Data Analysis,1,3,2
+E8630,SQL,3,3,0
+E8631,Python,1,3,2
+E8632,Excel,2,3,1
+E8633,Data Analysis,3,3,0
+E8634,Data Analysis,1,3,2
+E8635,Excel,1,3,2
+E8636,SQL,2,4,2
+E8637,SQL,3,3,0
+E8638,Java,1,4,3
+E8639,Data Analysis,1,4,3
+E8640,Java,2,3,1
+E8641,SQL,3,3,0
+E8642,ML,3,3,0
+E8643,Java,2,3,1
+E8644,SQL,1,4,3
+E8645,Python,1,3,2
+E8646,SQL,1,4,3
+E8647,Excel,1,4,3
+E8648,Python,2,3,1
+E8649,Excel,1,4,3
+E8650,Python,2,3,1
+E8651,ML,3,3,0
+E8652,Excel,2,3,1
+E8653,SQL,1,3,2
+E8654,Data Analysis,2,4,2
+E8655,Data Analysis,3,3,0
+E8656,Python,1,3,2
+E8657,ML,3,3,0
+E8658,Python,3,3,0
+E8659,Java,2,4,2
+E8660,Data Analysis,2,3,1
+E8661,ML,1,3,2
+E8662,Python,1,3,2
+E8663,SQL,2,3,1
+E8664,Java,1,3,2
+E8665,ML,3,3,0
+E8666,SQL,3,3,0
+E8667,SQL,3,3,0
+E8668,Python,3,3,0
+E8669,Data Analysis,3,3,0
+E8670,Java,2,3,1
+E8671,Data Analysis,1,3,2
+E8672,SQL,2,3,1
+E8673,Data Analysis,2,3,1
+E8674,Java,1,4,3
+E8675,SQL,3,3,0
+E8676,Excel,1,4,3
+E8677,ML,1,3,2
+E8678,Excel,2,3,1
+E8679,Data Analysis,1,3,2
+E8680,Python,1,3,2
+E8681,ML,3,3,0
+E8682,Python,3,3,0
+E8683,Java,1,4,3
+E8684,Java,2,3,1
+E8685,ML,3,3,0
+E8686,Java,2,3,1
+E8687,Data Analysis,1,3,2
+E8688,SQL,2,3,1
+E8689,Python,3,4,1
+E8690,Excel,2,3,1
+E8691,SQL,2,3,1
+E8692,Data Analysis,3,3,0
+E8693,SQL,1,4,3
+E8694,Data Analysis,2,3,1
+E8695,ML,2,4,2
+E8696,SQL,3,3,0
+E8697,Excel,1,3,2
+E8698,Excel,1,4,3
+E8699,Java,2,4,2
+E8700,Excel,2,3,1
+E8701,Java,2,3,1
+E8702,SQL,1,4,3
+E8703,ML,3,3,0
+E8704,Data Analysis,3,3,0
+E8705,Java,3,4,1
+E8706,Python,2,3,1
+E8707,Python,3,3,0
+E8708,Excel,1,3,2
+E8709,Excel,3,3,0
+E8710,Python,2,4,2
+E8711,Data Analysis,3,3,0
+E8712,ML,3,4,1
+E8713,Data Analysis,2,3,1
+E8714,Python,2,4,2
+E8715,ML,1,3,2
+E8716,Java,2,4,2
+E8717,Python,3,4,1
+E8718,Java,1,3,2
+E8719,SQL,2,3,1
+E8720,Python,1,3,2
+E8721,Java,1,3,2
+E8722,Java,1,4,3
+E8723,Data Analysis,3,3,0
+E8724,SQL,1,4,3
+E8725,Java,3,3,0
+E8726,SQL,2,3,1
+E8727,SQL,3,3,0
+E8728,Java,2,3,1
+E8729,SQL,3,4,1
+E8730,ML,2,4,2
+E8731,ML,2,3,1
+E8732,SQL,1,3,2
+E8733,Java,1,3,2
+E8734,Data Analysis,2,3,1
+E8735,SQL,1,3,2
+E8736,Python,1,3,2
+E8737,Python,2,3,1
+E8738,Data Analysis,1,3,2
+E8739,ML,2,3,1
+E8740,Excel,1,3,2
+E8741,Python,2,3,1
+E8742,Python,3,3,0
+E8743,SQL,1,3,2
+E8744,ML,2,4,2
+E8745,Python,1,4,3
+E8746,Python,2,3,1
+E8747,Python,3,3,0
+E8748,Java,2,3,1
+E8749,Data Analysis,1,4,3
+E8750,Excel,2,3,1
+E8751,Java,2,3,1
+E8752,SQL,1,3,2
+E8753,SQL,1,3,2
+E8754,ML,1,4,3
+E8755,Java,3,3,0
+E8756,ML,3,3,0
+E8757,Python,1,3,2
+E8758,ML,2,3,1
+E8759,Excel,2,3,1
+E8760,Python,1,3,2
+E8761,SQL,3,3,0
+E8762,Data Analysis,2,3,1
+E8763,SQL,3,4,1
+E8764,Python,3,3,0
+E8765,Data Analysis,1,3,2
+E8766,Python,3,3,0
+E8767,Java,3,3,0
+E8768,SQL,2,3,1
+E8769,Python,2,3,1
+E8770,SQL,3,3,0
+E8771,Excel,1,4,3
+E8772,Python,3,3,0
+E8773,ML,3,3,0
+E8774,ML,1,3,2
+E8775,Excel,3,3,0
+E8776,SQL,1,4,3
+E8777,Java,1,3,2
+E8778,SQL,3,4,1
+E8779,Python,1,3,2
+E8780,Data Analysis,2,4,2
+E8781,Excel,3,4,1
+E8782,SQL,1,4,3
+E8783,Java,1,4,3
+E8784,Java,2,3,1
+E8785,Data Analysis,3,3,0
+E8786,Excel,3,4,1
+E8787,Python,3,4,1
+E8788,Excel,3,3,0
+E8789,Python,3,3,0
+E8790,Excel,2,3,1
+E8791,Excel,3,3,0
+E8792,Excel,2,3,1
+E8793,SQL,3,3,0
+E8794,ML,3,3,0
+E8795,Data Analysis,3,3,0
+E8796,ML,1,3,2
+E8797,Java,1,3,2
+E8798,SQL,1,4,3
+E8799,Python,2,4,2
+E8800,SQL,2,4,2
+E8801,Excel,2,3,1
+E8802,Python,2,3,1
+E8803,Data Analysis,3,3,0
+E8804,Python,3,4,1
+E8805,Excel,1,3,2
+E8806,SQL,3,3,0
+E8807,Data Analysis,1,3,2
+E8808,Java,1,3,2
+E8809,Excel,3,3,0
+E8810,SQL,1,3,2
+E8811,Data Analysis,1,4,3
+E8812,Excel,1,3,2
+E8813,Java,3,3,0
+E8814,Excel,2,4,2
+E8815,Python,3,4,1
+E8816,Data Analysis,2,3,1
+E8817,SQL,1,4,3
+E8818,Java,3,4,1
+E8819,Java,3,3,0
+E8820,SQL,3,3,0
+E8821,Excel,3,3,0
+E8822,Python,2,3,1
+E8823,Data Analysis,2,3,1
+E8824,ML,1,4,3
+E8825,Python,1,3,2
+E8826,Data Analysis,1,3,2
+E8827,Excel,2,3,1
+E8828,Excel,1,3,2
+E8829,Python,1,3,2
+E8830,SQL,1,3,2
+E8831,Data Analysis,1,4,3
+E8832,SQL,1,3,2
+E8833,Python,2,3,1
+E8834,ML,3,4,1
+E8835,Excel,3,3,0
+E8836,Data Analysis,2,3,1
+E8837,Excel,3,3,0
+E8838,Excel,3,4,1
+E8839,ML,3,3,0
+E8840,ML,2,3,1
+E8841,Python,1,3,2
+E8842,Python,1,3,2
+E8843,SQL,2,3,1
+E8844,SQL,1,3,2
+E8845,Data Analysis,3,4,1
+E8846,ML,2,3,1
+E8847,SQL,2,4,2
+E8848,Excel,3,3,0
+E8849,ML,1,3,2
+E8850,ML,2,3,1
+E8851,ML,1,4,3
+E8852,Java,3,3,0
+E8853,ML,2,3,1
+E8854,Java,2,4,2
+E8855,Data Analysis,3,3,0
+E8856,Excel,2,3,1
+E8857,Python,3,4,1
+E8858,Data Analysis,2,3,1
+E8859,Java,3,3,0
+E8860,Python,2,3,1
+E8861,SQL,3,3,0
+E8862,ML,2,3,1
+E8863,SQL,2,3,1
+E8864,Data Analysis,3,4,1
+E8865,Java,2,3,1
+E8866,ML,1,3,2
+E8867,Java,1,4,3
+E8868,ML,1,3,2
+E8869,SQL,3,3,0
+E8870,ML,1,4,3
+E8871,Excel,2,3,1
+E8872,ML,1,3,2
+E8873,SQL,2,3,1
+E8874,Data Analysis,2,3,1
+E8875,SQL,1,3,2
+E8876,SQL,1,4,3
+E8877,Java,2,4,2
+E8878,Python,1,4,3
+E8879,Python,3,3,0
+E8880,ML,2,3,1
+E8881,Excel,2,3,1
+E8882,SQL,2,3,1
+E8883,Data Analysis,2,3,1
+E8884,Data Analysis,1,3,2
+E8885,Data Analysis,1,3,2
+E8886,SQL,2,3,1
+E8887,Data Analysis,3,3,0
+E8888,Excel,2,3,1
+E8889,Java,2,3,1
+E8890,Java,2,4,2
+E8891,Python,1,3,2
+E8892,Java,2,3,1
+E8893,Data Analysis,3,4,1
+E8894,Python,1,4,3
+E8895,Python,1,3,2
+E8896,Data Analysis,3,3,0
+E8897,Python,2,3,1
+E8898,Python,1,3,2
+E8899,Java,1,3,2
+E8900,SQL,3,3,0
+E8901,Python,3,3,0
+E8902,Data Analysis,2,3,1
+E8903,Python,1,4,3
+E8904,Python,2,3,1
+E8905,ML,2,4,2
+E8906,Java,1,3,2
+E8907,Java,3,4,1
+E8908,ML,3,4,1
+E8909,Java,1,3,2
+E8910,ML,1,3,2
+E8911,Python,1,3,2
+E8912,SQL,1,4,3
+E8913,Java,3,3,0
+E8914,Python,2,3,1
+E8915,SQL,2,3,1
+E8916,Java,3,3,0
+E8917,ML,3,3,0
+E8918,SQL,3,3,0
+E8919,Java,3,4,1
+E8920,Python,3,3,0
+E8921,SQL,3,3,0
+E8922,ML,3,4,1
+E8923,Java,3,3,0
+E8924,SQL,2,3,1
+E8925,Data Analysis,3,3,0
+E8926,Java,2,4,2
+E8927,Data Analysis,2,3,1
+E8928,Data Analysis,2,3,1
+E8929,SQL,1,3,2
+E8930,ML,3,3,0
+E8931,Python,2,3,1
+E8932,Python,3,3,0
+E8933,Python,3,3,0
+E8934,SQL,1,3,2
+E8935,Data Analysis,3,3,0
+E8936,ML,1,3,2
+E8937,Data Analysis,3,3,0
+E8938,Data Analysis,3,4,1
+E8939,Data Analysis,1,4,3
+E8940,SQL,1,4,3
+E8941,Data Analysis,1,3,2
+E8942,ML,1,3,2
+E8943,Data Analysis,1,4,3
+E8944,Data Analysis,1,3,2
+E8945,Python,1,4,3
+E8946,SQL,1,3,2
+E8947,Java,1,3,2
+E8948,Data Analysis,2,3,1
+E8949,SQL,2,4,2
+E8950,ML,3,4,1
+E8951,Excel,1,4,3
+E8952,Java,1,3,2
+E8953,Excel,1,3,2
+E8954,SQL,1,3,2
+E8955,ML,3,3,0
+E8956,Python,1,3,2
+E8957,Java,2,3,1
+E8958,Java,1,3,2
+E8959,Excel,1,3,2
+E8960,Excel,2,3,1
+E8961,Excel,2,3,1
+E8962,ML,3,3,0
+E8963,Python,3,3,0
+E8964,Python,1,3,2
+E8965,Data Analysis,3,3,0
+E8966,SQL,1,3,2
+E8967,ML,2,3,1
+E8968,Excel,3,3,0
+E8969,Python,1,3,2
+E8970,ML,1,3,2
+E8971,Python,3,3,0
+E8972,ML,2,3,1
+E8973,ML,3,4,1
+E8974,Python,2,3,1
+E8975,Excel,1,4,3
+E8976,Python,1,3,2
+E8977,ML,1,4,3
+E8978,ML,1,3,2
+E8979,ML,1,4,3
+E8980,Java,3,4,1
+E8981,Data Analysis,3,3,0
+E8982,Java,3,3,0
+E8983,Java,3,3,0
+E8984,Data Analysis,3,4,1
+E8985,Excel,2,3,1
+E8986,Data Analysis,1,3,2
+E8987,SQL,3,4,1
+E8988,ML,3,3,0
+E8989,SQL,2,4,2
+E8990,Java,2,4,2
+E8991,Excel,1,4,3
+E8992,Excel,2,4,2
+E8993,Java,2,3,1
+E8994,ML,2,3,1
+E8995,Excel,1,3,2
+E8996,ML,3,3,0
+E8997,ML,1,4,3
+E8998,Java,3,3,0
+E8999,Java,2,3,1
+E9000,Data Analysis,3,3,0
+E9001,Java,3,3,0
+E9002,Java,3,3,0
+E9003,Excel,1,3,2
+E9004,Java,3,3,0
+E9005,Java,3,4,1
+E9006,Data Analysis,3,3,0
+E9007,SQL,1,4,3
+E9008,SQL,1,3,2
+E9009,Java,2,3,1
+E9010,ML,3,3,0
+E9011,Java,3,4,1
+E9012,SQL,1,3,2
+E9013,Python,3,3,0
+E9014,Java,1,4,3
+E9015,Data Analysis,2,3,1
+E9016,Python,1,3,2
+E9017,Python,3,4,1
+E9018,Excel,2,3,1
+E9019,SQL,3,4,1
+E9020,SQL,2,3,1
+E9021,Data Analysis,3,4,1
+E9022,SQL,3,3,0
+E9023,Excel,3,3,0
+E9024,Data Analysis,1,4,3
+E9025,Excel,1,3,2
+E9026,Python,1,3,2
+E9027,Excel,1,3,2
+E9028,Python,3,3,0
+E9029,Python,3,3,0
+E9030,Excel,1,3,2
+E9031,Python,3,3,0
+E9032,Python,3,3,0
+E9033,ML,3,4,1
+E9034,Excel,1,3,2
+E9035,Excel,2,3,1
+E9036,SQL,2,3,1
+E9037,Java,1,3,2
+E9038,Data Analysis,2,3,1
+E9039,Java,3,3,0
+E9040,Excel,1,3,2
+E9041,Data Analysis,1,4,3
+E9042,SQL,1,3,2
+E9043,Python,1,3,2
+E9044,Java,1,3,2
+E9045,ML,2,4,2
+E9046,Data Analysis,3,3,0
+E9047,SQL,3,3,0
+E9048,Data Analysis,2,3,1
+E9049,Excel,1,3,2
+E9050,Python,2,3,1
+E9051,Python,3,3,0
+E9052,ML,1,4,3
+E9053,Java,3,4,1
+E9054,Python,1,3,2
+E9055,Java,3,3,0
+E9056,Java,1,3,2
+E9057,Java,2,3,1
+E9058,ML,1,4,3
+E9059,Data Analysis,1,3,2
+E9060,Python,3,3,0
+E9061,SQL,2,3,1
+E9062,SQL,1,3,2
+E9063,Python,1,3,2
+E9064,SQL,3,3,0
+E9065,Excel,1,3,2
+E9066,Data Analysis,2,3,1
+E9067,SQL,2,4,2
+E9068,Data Analysis,1,3,2
+E9069,Java,2,3,1
+E9070,Java,1,3,2
+E9071,Java,3,3,0
+E9072,SQL,1,3,2
+E9073,Java,2,3,1
+E9074,Java,1,3,2
+E9075,ML,2,3,1
+E9076,ML,2,4,2
+E9077,Python,1,4,3
+E9078,Excel,1,3,2
+E9079,SQL,3,3,0
+E9080,Java,1,3,2
+E9081,Java,3,3,0
+E9082,Python,1,3,2
+E9083,ML,1,3,2
+E9084,SQL,1,3,2
+E9085,Java,3,3,0
+E9086,Excel,3,3,0
+E9087,Java,2,3,1
+E9088,Python,3,3,0
+E9089,ML,3,3,0
+E9090,Excel,1,3,2
+E9091,Python,2,3,1
+E9092,Python,2,3,1
+E9093,Excel,2,3,1
+E9094,Python,2,3,1
+E9095,Python,1,4,3
+E9096,ML,3,3,0
+E9097,SQL,3,3,0
+E9098,Data Analysis,2,4,2
+E9099,SQL,3,3,0
+E9100,Data Analysis,3,4,1
+E9101,SQL,2,3,1
+E9102,Excel,2,3,1
+E9103,Excel,1,3,2
+E9104,ML,1,4,3
+E9105,ML,2,4,2
+E9106,SQL,2,3,1
+E9107,ML,3,3,0
+E9108,Data Analysis,2,4,2
+E9109,Python,1,3,2
+E9110,Excel,3,3,0
+E9111,ML,3,4,1
+E9112,SQL,1,3,2
+E9113,Java,1,3,2
+E9114,Python,3,3,0
+E9115,Python,2,3,1
+E9116,SQL,1,3,2
+E9117,Excel,1,3,2
+E9118,Java,1,4,3
+E9119,ML,3,4,1
+E9120,Python,1,3,2
+E9121,Excel,2,3,1
+E9122,ML,2,3,1
+E9123,Excel,2,3,1
+E9124,Python,1,3,2
+E9125,Python,3,3,0
+E9126,Python,1,3,2
+E9127,ML,1,3,2
+E9128,ML,3,3,0
+E9129,Data Analysis,1,4,3
+E9130,SQL,2,4,2
+E9131,Excel,2,3,1
+E9132,SQL,2,3,1
+E9133,Excel,1,3,2
+E9134,Data Analysis,2,3,1
+E9135,Excel,2,3,1
+E9136,Java,3,3,0
+E9137,ML,1,3,2
+E9138,Excel,1,3,2
+E9139,SQL,1,3,2
+E9140,SQL,1,3,2
+E9141,ML,2,4,2
+E9142,SQL,2,4,2
+E9143,Java,1,3,2
+E9144,Python,3,4,1
+E9145,Java,1,4,3
+E9146,ML,1,3,2
+E9147,Python,3,4,1
+E9148,Data Analysis,1,4,3
+E9149,Data Analysis,1,3,2
+E9150,Python,3,4,1
+E9151,Python,1,3,2
+E9152,ML,3,3,0
+E9153,Excel,1,3,2
+E9154,Python,2,4,2
+E9155,Python,3,4,1
+E9156,Excel,3,4,1
+E9157,Data Analysis,2,3,1
+E9158,Java,2,3,1
+E9159,SQL,2,3,1
+E9160,ML,1,4,3
+E9161,SQL,1,4,3
+E9162,Python,2,3,1
+E9163,Java,3,4,1
+E9164,Python,1,3,2
+E9165,ML,2,3,1
+E9166,ML,1,3,2
+E9167,Java,3,4,1
+E9168,Python,3,3,0
+E9169,Excel,2,3,1
+E9170,SQL,2,3,1
+E9171,Data Analysis,1,3,2
+E9172,Excel,2,3,1
+E9173,ML,2,4,2
+E9174,Excel,2,3,1
+E9175,Python,3,3,0
+E9176,ML,2,3,1
+E9177,Excel,2,3,1
+E9178,SQL,3,3,0
+E9179,Excel,3,3,0
+E9180,Excel,3,3,0
+E9181,Java,1,4,3
+E9182,ML,3,3,0
+E9183,Excel,1,3,2
+E9184,SQL,2,4,2
+E9185,Java,2,3,1
+E9186,ML,3,3,0
+E9187,Data Analysis,2,3,1
+E9188,Python,1,3,2
+E9189,Python,2,3,1
+E9190,Excel,1,3,2
+E9191,SQL,2,3,1
+E9192,Excel,2,3,1
+E9193,SQL,3,3,0
+E9194,SQL,3,3,0
+E9195,Excel,1,3,2
+E9196,SQL,1,4,3
+E9197,Data Analysis,3,3,0
+E9198,Python,2,3,1
+E9199,ML,2,3,1
+E9200,Java,3,3,0
+E9201,Data Analysis,2,4,2
+E9202,SQL,3,3,0
+E9203,Data Analysis,3,3,0
+E9204,Python,3,4,1
+E9205,Data Analysis,3,3,0
+E9206,SQL,3,3,0
+E9207,Data Analysis,3,3,0
+E9208,ML,3,3,0
+E9209,SQL,3,3,0
+E9210,Python,3,3,0
+E9211,Java,1,3,2
+E9212,Excel,1,3,2
+E9213,Python,2,3,1
+E9214,SQL,2,3,1
+E9215,Java,1,3,2
+E9216,Java,3,4,1
+E9217,Excel,2,3,1
+E9218,Excel,1,4,3
+E9219,Data Analysis,1,3,2
+E9220,ML,1,4,3
+E9221,SQL,2,3,1
+E9222,Python,3,4,1
+E9223,Excel,1,3,2
+E9224,Data Analysis,3,4,1
+E9225,Python,1,4,3
+E9226,SQL,3,3,0
+E9227,SQL,3,3,0
+E9228,Data Analysis,2,3,1
+E9229,SQL,1,4,3
+E9230,Excel,2,3,1
+E9231,Data Analysis,1,3,2
+E9232,SQL,2,3,1
+E9233,Data Analysis,1,4,3
+E9234,Excel,1,3,2
+E9235,Python,1,3,2
+E9236,Data Analysis,2,4,2
+E9237,Java,2,3,1
+E9238,Python,2,3,1
+E9239,ML,3,4,1
+E9240,Excel,3,4,1
+E9241,SQL,3,4,1
+E9242,Data Analysis,1,3,2
+E9243,Excel,2,4,2
+E9244,Python,1,3,2
+E9245,SQL,3,3,0
+E9246,ML,1,3,2
+E9247,Java,2,3,1
+E9248,Java,1,3,2
+E9249,Excel,3,4,1
+E9250,Java,3,4,1
+E9251,ML,3,3,0
+E9252,Excel,3,3,0
+E9253,SQL,1,3,2
+E9254,SQL,1,3,2
+E9255,SQL,2,3,1
+E9256,Java,1,3,2
+E9257,Java,1,4,3
+E9258,SQL,2,3,1
+E9259,ML,3,4,1
+E9260,Data Analysis,1,4,3
+E9261,SQL,3,4,1
+E9262,ML,2,3,1
+E9263,ML,1,3,2
+E9264,ML,2,3,1
+E9265,SQL,1,3,2
+E9266,SQL,2,4,2
+E9267,SQL,1,3,2
+E9268,Excel,1,3,2
+E9269,SQL,1,3,2
+E9270,SQL,2,4,2
+E9271,Java,2,3,1
+E9272,ML,3,3,0
+E9273,Excel,2,4,2
+E9274,Java,2,3,1
+E9275,Excel,1,3,2
+E9276,Java,1,4,3
+E9277,SQL,3,3,0
+E9278,SQL,1,3,2
+E9279,Python,2,3,1
+E9280,Excel,2,4,2
+E9281,Data Analysis,2,3,1
+E9282,Excel,2,3,1
+E9283,ML,3,3,0
+E9284,Excel,3,3,0
+E9285,Python,1,3,2
+E9286,Data Analysis,1,4,3
+E9287,Excel,2,4,2
+E9288,SQL,1,4,3
+E9289,SQL,2,4,2
+E9290,Data Analysis,2,3,1
+E9291,SQL,1,4,3
+E9292,Excel,3,3,0
+E9293,Data Analysis,3,4,1
+E9294,Data Analysis,2,3,1
+E9295,Java,2,4,2
+E9296,SQL,1,4,3
+E9297,SQL,1,3,2
+E9298,SQL,2,3,1
+E9299,ML,1,3,2
+E9300,Java,2,3,1
+E9301,Excel,1,3,2
+E9302,Data Analysis,2,3,1
+E9303,ML,2,3,1
+E9304,ML,2,3,1
+E9305,Python,3,3,0
+E9306,Excel,3,3,0
+E9307,Data Analysis,1,4,3
+E9308,Data Analysis,3,3,0
+E9309,Data Analysis,2,3,1
+E9310,ML,3,3,0
+E9311,ML,2,3,1
+E9312,SQL,1,3,2
+E9313,Python,2,3,1
+E9314,SQL,3,4,1
+E9315,Python,1,3,2
+E9316,SQL,1,4,3
+E9317,Excel,3,3,0
+E9318,Excel,2,4,2
+E9319,ML,3,4,1
+E9320,Python,2,4,2
+E9321,SQL,2,3,1
+E9322,ML,1,3,2
+E9323,Excel,2,3,1
+E9324,Excel,1,4,3
+E9325,ML,1,4,3
+E9326,ML,2,3,1
+E9327,SQL,2,4,2
+E9328,ML,2,3,1
+E9329,Excel,3,3,0
+E9330,SQL,2,3,1
+E9331,Excel,1,3,2
+E9332,Python,2,3,1
+E9333,Data Analysis,1,3,2
+E9334,Python,3,4,1
+E9335,Excel,1,3,2
+E9336,SQL,3,3,0
+E9337,Data Analysis,2,3,1
+E9338,Excel,3,3,0
+E9339,ML,2,3,1
+E9340,Python,3,3,0
+E9341,Java,1,4,3
+E9342,ML,3,3,0
+E9343,Java,2,4,2
+E9344,Excel,1,3,2
+E9345,Java,2,3,1
+E9346,Data Analysis,3,3,0
+E9347,Data Analysis,3,4,1
+E9348,Data Analysis,3,3,0
+E9349,Python,3,3,0
+E9350,Excel,1,3,2
+E9351,Python,1,3,2
+E9352,ML,3,3,0
+E9353,Python,1,3,2
+E9354,Python,1,3,2
+E9355,Java,2,4,2
+E9356,Java,2,3,1
+E9357,Excel,2,3,1
+E9358,SQL,1,3,2
+E9359,Python,1,4,3
+E9360,Python,3,4,1
+E9361,Python,1,3,2
+E9362,Data Analysis,1,3,2
+E9363,Python,1,3,2
+E9364,Java,1,3,2
+E9365,SQL,1,3,2
+E9366,Python,2,3,1
+E9367,Python,1,3,2
+E9368,SQL,3,4,1
+E9369,SQL,3,3,0
+E9370,Python,1,4,3
+E9371,SQL,1,3,2
+E9372,SQL,2,4,2
+E9373,ML,2,3,1
+E9374,SQL,3,3,0
+E9375,Excel,2,3,1
+E9376,Python,1,3,2
+E9377,Data Analysis,2,3,1
+E9378,Data Analysis,3,3,0
+E9379,Java,2,3,1
+E9380,Excel,2,3,1
+E9381,Data Analysis,1,4,3
+E9382,ML,1,3,2
+E9383,ML,2,3,1
+E9384,Excel,2,3,1
+E9385,Java,2,3,1
+E9386,SQL,1,3,2
+E9387,SQL,2,3,1
+E9388,Python,1,3,2
+E9389,SQL,1,4,3
+E9390,SQL,3,3,0
+E9391,ML,1,4,3
+E9392,Excel,2,3,1
+E9393,Python,1,3,2
+E9394,Excel,3,3,0
+E9395,SQL,2,4,2
+E9396,Python,3,3,0
+E9397,Python,1,4,3
+E9398,Java,2,3,1
+E9399,Excel,3,3,0
+E9400,ML,1,3,2
+E9401,SQL,2,4,2
+E9402,Data Analysis,1,3,2
+E9403,Python,1,3,2
+E9404,SQL,1,3,2
+E9405,Python,1,4,3
+E9406,ML,1,4,3
+E9407,Java,2,3,1
+E9408,Excel,3,3,0
+E9409,SQL,3,3,0
+E9410,SQL,3,3,0
+E9411,ML,3,3,0
+E9412,Python,2,3,1
+E9413,Java,3,3,0
+E9414,SQL,1,3,2
+E9415,Data Analysis,2,3,1
+E9416,Python,3,3,0
+E9417,SQL,1,3,2
+E9418,SQL,2,3,1
+E9419,SQL,3,3,0
+E9420,Python,3,3,0
+E9421,Java,1,3,2
+E9422,Python,2,3,1
+E9423,Data Analysis,3,3,0
+E9424,Data Analysis,1,3,2
+E9425,Java,3,3,0
+E9426,Java,1,3,2
+E9427,ML,1,3,2
+E9428,ML,3,4,1
+E9429,Excel,2,4,2
+E9430,Python,2,3,1
+E9431,Excel,2,3,1
+E9432,SQL,3,4,1
+E9433,SQL,2,3,1
+E9434,Data Analysis,3,3,0
+E9435,Data Analysis,2,3,1
+E9436,SQL,3,3,0
+E9437,SQL,2,3,1
+E9438,Java,1,3,2
+E9439,ML,2,4,2
+E9440,SQL,3,3,0
+E9441,Java,1,3,2
+E9442,Excel,2,3,1
+E9443,Excel,2,3,1
+E9444,SQL,1,3,2
+E9445,Data Analysis,3,3,0
+E9446,Data Analysis,2,4,2
+E9447,SQL,1,4,3
+E9448,ML,2,4,2
+E9449,Excel,1,3,2
+E9450,ML,3,3,0
+E9451,Excel,2,3,1
+E9452,SQL,1,3,2
+E9453,Python,3,3,0
+E9454,ML,3,3,0
+E9455,SQL,3,3,0
+E9456,Data Analysis,3,3,0
+E9457,Data Analysis,1,3,2
+E9458,Data Analysis,1,4,3
+E9459,Python,2,4,2
+E9460,Data Analysis,1,4,3
+E9461,Java,2,3,1
+E9462,Java,1,3,2
+E9463,Excel,3,3,0
+E9464,ML,3,3,0
+E9465,Java,2,3,1
+E9466,Python,2,3,1
+E9467,Data Analysis,3,3,0
+E9468,Java,2,3,1
+E9469,Java,3,3,0
+E9470,Python,1,3,2
+E9471,Excel,3,4,1
+E9472,ML,3,3,0
+E9473,Java,2,4,2
+E9474,Excel,3,3,0
+E9475,ML,1,3,2
+E9476,Excel,2,3,1
+E9477,ML,1,3,2
+E9478,Data Analysis,2,3,1
+E9479,ML,1,4,3
+E9480,ML,3,4,1
+E9481,Java,3,3,0
+E9482,ML,1,3,2
+E9483,ML,3,3,0
+E9484,SQL,2,3,1
+E9485,ML,3,3,0
+E9486,Data Analysis,2,3,1
+E9487,Excel,2,3,1
+E9488,Java,2,3,1
+E9489,Excel,2,3,1
+E9490,ML,2,3,1
+E9491,Excel,3,3,0
+E9492,Python,1,3,2
+E9493,Java,1,3,2
+E9494,Excel,2,4,2
+E9495,Python,1,4,3
+E9496,Data Analysis,3,3,0
+E9497,Java,2,4,2
+E9498,Excel,1,3,2
+E9499,Python,1,3,2
+E9500,Java,3,3,0
+E9501,Python,2,4,2
+E9502,SQL,2,4,2
+E9503,Excel,1,3,2
+E9504,Data Analysis,3,3,0
+E9505,Excel,1,3,2
+E9506,ML,3,3,0
+E9507,ML,3,3,0
+E9508,Excel,1,3,2
+E9509,Data Analysis,1,3,2
+E9510,Java,2,4,2
+E9511,SQL,3,3,0
+E9512,Java,3,4,1
+E9513,Excel,3,4,1
+E9514,Excel,2,3,1
+E9515,ML,3,4,1
+E9516,Excel,2,3,1
+E9517,Excel,3,3,0
+E9518,ML,2,4,2
+E9519,ML,1,3,2
+E9520,Python,2,3,1
+E9521,Java,2,3,1
+E9522,Excel,1,3,2
+E9523,Data Analysis,3,4,1
+E9524,ML,1,3,2
+E9525,SQL,2,3,1
+E9526,Python,1,3,2
+E9527,Java,2,3,1
+E9528,SQL,3,3,0
+E9529,Java,3,3,0
+E9530,Java,1,3,2
+E9531,Java,3,4,1
+E9532,Excel,2,3,1
+E9533,ML,1,3,2
+E9534,Java,2,3,1
+E9535,Python,3,4,1
+E9536,ML,2,3,1
+E9537,Java,3,3,0
+E9538,Data Analysis,2,3,1
+E9539,ML,3,3,0
+E9540,ML,2,3,1
+E9541,Excel,1,3,2
+E9542,Excel,2,4,2
+E9543,Data Analysis,1,3,2
+E9544,SQL,1,3,2
+E9545,Data Analysis,3,3,0
+E9546,Data Analysis,2,3,1
+E9547,Data Analysis,2,3,1
+E9548,ML,3,3,0
+E9549,Java,3,3,0
+E9550,Data Analysis,1,3,2
+E9551,ML,1,3,2
+E9552,Python,3,3,0
+E9553,Java,2,4,2
+E9554,SQL,2,4,2
+E9555,SQL,1,3,2
+E9556,ML,3,3,0
+E9557,Python,1,3,2
+E9558,Python,2,4,2
+E9559,SQL,1,4,3
+E9560,SQL,1,3,2
+E9561,Excel,2,4,2
+E9562,ML,2,3,1
+E9563,SQL,2,3,1
+E9564,ML,1,3,2
+E9565,Python,1,3,2
+E9566,ML,2,4,2
+E9567,SQL,2,3,1
+E9568,Data Analysis,1,3,2
+E9569,SQL,3,3,0
+E9570,Data Analysis,2,3,1
+E9571,Excel,2,4,2
+E9572,SQL,3,3,0
+E9573,Python,2,3,1
+E9574,Data Analysis,1,3,2
+E9575,SQL,3,3,0
+E9576,Python,2,3,1
+E9577,Excel,2,3,1
+E9578,Excel,3,3,0
+E9579,Data Analysis,2,3,1
+E9580,ML,3,3,0
+E9581,ML,1,3,2
+E9582,Python,3,3,0
+E9583,SQL,2,4,2
+E9584,Python,2,3,1
+E9585,SQL,3,3,0
+E9586,Data Analysis,3,3,0
+E9587,Excel,1,3,2
+E9588,Data Analysis,1,4,3
+E9589,ML,2,3,1
+E9590,ML,3,4,1
+E9591,Excel,2,3,1
+E9592,SQL,2,3,1
+E9593,SQL,1,4,3
+E9594,Data Analysis,3,3,0
+E9595,Python,2,3,1
+E9596,ML,1,3,2
+E9597,Java,1,3,2
+E9598,Python,3,3,0
+E9599,Java,1,3,2
+E9600,ML,2,4,2
+E9601,Python,2,3,1
+E9602,SQL,3,4,1
+E9603,Data Analysis,3,3,0
+E9604,Data Analysis,3,3,0
+E9605,ML,3,3,0
+E9606,SQL,3,3,0
+E9607,Data Analysis,2,3,1
+E9608,Data Analysis,3,3,0
+E9609,Java,2,3,1
+E9610,Data Analysis,2,3,1
+E9611,Data Analysis,3,4,1
+E9612,Java,1,4,3
+E9613,Excel,3,3,0
+E9614,Python,3,3,0
+E9615,SQL,2,3,1
+E9616,Data Analysis,2,4,2
+E9617,Excel,1,3,2
+E9618,Excel,2,4,2
+E9619,Excel,2,3,1
+E9620,SQL,3,3,0
+E9621,ML,3,4,1
+E9622,ML,2,4,2
+E9623,ML,2,3,1
+E9624,Java,3,3,0
+E9625,Python,1,4,3
+E9626,Excel,3,3,0
+E9627,ML,1,3,2
+E9628,Excel,3,4,1
+E9629,Java,3,3,0
+E9630,Excel,1,3,2
+E9631,Java,1,3,2
+E9632,Java,2,3,1
+E9633,ML,1,3,2
+E9634,Excel,3,3,0
+E9635,SQL,2,3,1
+E9636,Java,3,3,0
+E9637,Data Analysis,1,3,2
+E9638,Python,2,3,1
+E9639,Python,2,3,1
+E9640,ML,2,3,1
+E9641,Java,1,4,3
+E9642,Java,2,3,1
+E9643,SQL,3,3,0
+E9644,ML,3,3,0
+E9645,Excel,3,4,1
+E9646,SQL,1,3,2
+E9647,ML,3,3,0
+E9648,SQL,3,3,0
+E9649,Excel,1,3,2
+E9650,Data Analysis,2,4,2
+E9651,SQL,1,3,2
+E9652,Python,3,3,0
+E9653,Python,1,3,2
+E9654,SQL,3,4,1
+E9655,SQL,2,3,1
+E9656,SQL,1,3,2
+E9657,Data Analysis,2,3,1
+E9658,SQL,2,3,1
+E9659,SQL,1,4,3
+E9660,Java,3,4,1
+E9661,Excel,1,3,2
+E9662,ML,1,3,2
+E9663,SQL,2,3,1
+E9664,Python,2,3,1
+E9665,Java,2,4,2
+E9666,Python,2,3,1
+E9667,ML,2,3,1
+E9668,Data Analysis,2,3,1
+E9669,Java,3,3,0
+E9670,ML,3,3,0
+E9671,SQL,3,3,0
+E9672,ML,2,3,1
+E9673,ML,1,4,3
+E9674,Data Analysis,2,3,1
+E9675,Python,1,4,3
+E9676,SQL,3,4,1
+E9677,Python,2,3,1
+E9678,Java,3,3,0
+E9679,Data Analysis,1,3,2
+E9680,SQL,3,4,1
+E9681,SQL,1,3,2
+E9682,ML,2,3,1
+E9683,Excel,2,3,1
+E9684,SQL,2,3,1
+E9685,Data Analysis,3,3,0
+E9686,Python,1,3,2
+E9687,Python,1,3,2
+E9688,ML,3,3,0
+E9689,Python,1,3,2
+E9690,ML,3,4,1
+E9691,Java,2,4,2
+E9692,Python,3,4,1
+E9693,SQL,3,4,1
+E9694,Java,1,3,2
+E9695,SQL,3,4,1
+E9696,Java,2,3,1
+E9697,Data Analysis,2,4,2
+E9698,Excel,2,3,1
+E9699,Data Analysis,3,3,0
+E9700,ML,3,3,0
+E9701,Excel,2,4,2
+E9702,Data Analysis,2,4,2
+E9703,Java,1,3,2
+E9704,Excel,2,3,1
+E9705,Excel,3,3,0
+E9706,Python,1,3,2
+E9707,Excel,2,3,1
+E9708,SQL,1,4,3
+E9709,Excel,1,3,2
+E9710,SQL,1,3,2
+E9711,SQL,1,3,2
+E9712,Excel,2,3,1
+E9713,Data Analysis,2,3,1
+E9714,Excel,1,3,2
+E9715,Java,1,3,2
+E9716,ML,3,3,0
+E9717,ML,2,3,1
+E9718,Excel,2,3,1
+E9719,ML,1,3,2
+E9720,ML,2,3,1
+E9721,Excel,1,4,3
+E9722,SQL,2,3,1
+E9723,Data Analysis,3,3,0
+E9724,SQL,3,3,0
+E9725,SQL,1,3,2
+E9726,Python,3,3,0
+E9727,Python,1,3,2
+E9728,SQL,1,3,2
+E9729,Python,1,4,3
+E9730,ML,3,4,1
+E9731,SQL,1,3,2
+E9732,ML,2,3,1
+E9733,SQL,1,3,2
+E9734,Python,2,3,1
+E9735,Data Analysis,1,3,2
+E9736,Excel,3,4,1
+E9737,Python,1,4,3
+E9738,Java,2,3,1
+E9739,Python,3,3,0
+E9740,Data Analysis,2,4,2
+E9741,Java,3,3,0
+E9742,Data Analysis,2,3,1
+E9743,ML,1,3,2
+E9744,Data Analysis,1,3,2
+E9745,Excel,1,4,3
+E9746,Data Analysis,3,3,0
+E9747,ML,2,3,1
+E9748,ML,3,3,0
+E9749,Python,3,3,0
+E9750,Excel,1,3,2
+E9751,ML,1,3,2
+E9752,Java,3,3,0
+E9753,Excel,1,4,3
+E9754,Python,3,4,1
+E9755,Excel,3,3,0
+E9756,Data Analysis,2,4,2
+E9757,ML,1,4,3
+E9758,Excel,3,3,0
+E9759,Java,3,4,1
+E9760,ML,1,3,2
+E9761,Excel,2,3,1
+E9762,SQL,1,4,3
+E9763,Java,2,3,1
+E9764,Python,1,3,2
+E9765,ML,2,4,2
+E9766,Data Analysis,2,3,1
+E9767,Data Analysis,3,3,0
+E9768,Python,2,4,2
+E9769,ML,3,4,1
+E9770,Java,3,4,1
+E9771,SQL,2,4,2
+E9772,Excel,3,4,1
+E9773,Python,3,4,1
+E9774,ML,2,3,1
+E9775,Java,3,3,0
+E9776,Excel,1,4,3
+E9777,Java,1,4,3
+E9778,Java,2,3,1
+E9779,Excel,1,3,2
+E9780,ML,2,4,2
+E9781,Data Analysis,1,4,3
+E9782,SQL,1,3,2
+E9783,Python,1,3,2
+E9784,SQL,2,3,1
+E9785,ML,3,3,0
+E9786,Python,3,3,0
+E9787,ML,3,3,0
+E9788,Python,1,3,2
+E9789,Data Analysis,2,3,1
+E9790,Data Analysis,3,4,1
+E9791,ML,2,3,1
+E9792,Data Analysis,3,3,0
+E9793,SQL,2,4,2
+E9794,Data Analysis,1,3,2
+E9795,Python,1,3,2
+E9796,Excel,1,4,3
+E9797,Java,3,3,0
+E9798,Excel,1,3,2
+E9799,Java,1,3,2
+E9800,Excel,2,3,1
+E9801,Excel,2,3,1
+E9802,ML,3,3,0
+E9803,Excel,3,3,0
+E9804,Excel,3,3,0
+E9805,Excel,3,3,0
+E9806,SQL,2,3,1
+E9807,Java,1,3,2
+E9808,Python,2,3,1
+E9809,SQL,3,3,0
+E9810,Data Analysis,3,3,0
+E9811,Python,2,3,1
+E9812,Excel,2,4,2
+E9813,Python,3,3,0
+E9814,Python,3,3,0
+E9815,Data Analysis,3,3,0
+E9816,Excel,2,4,2
+E9817,Data Analysis,1,3,2
+E9818,Java,3,3,0
+E9819,SQL,2,3,1
+E9820,Excel,3,3,0
+E9821,Data Analysis,2,3,1
+E9822,Excel,3,3,0
+E9823,Python,3,3,0
+E9824,Java,2,3,1
+E9825,Excel,1,4,3
+E9826,Java,3,4,1
+E9827,Java,2,3,1
+E9828,Excel,2,3,1
+E9829,SQL,3,3,0
+E9830,Java,2,3,1
+E9831,Data Analysis,1,3,2
+E9832,SQL,3,3,0
+E9833,ML,1,3,2
+E9834,Python,2,3,1
+E9835,SQL,2,3,1
+E9836,Python,2,3,1
+E9837,Data Analysis,1,3,2
+E9838,ML,3,3,0
+E9839,Excel,2,4,2
+E9840,Data Analysis,3,4,1
+E9841,Excel,2,4,2
+E9842,Java,2,3,1
+E9843,Data Analysis,1,3,2
+E9844,ML,2,3,1
+E9845,Python,1,4,3
+E9846,Java,1,3,2
+E9847,ML,2,3,1
+E9848,SQL,1,3,2
+E9849,Excel,2,4,2
+E9850,Java,2,4,2
+E9851,Python,3,4,1
+E9852,Python,2,3,1
+E9853,Java,1,3,2
+E9854,Data Analysis,2,3,1
+E9855,SQL,2,3,1
+E9856,Java,3,3,0
+E9857,Python,2,3,1
+E9858,Data Analysis,1,4,3
+E9859,ML,1,4,3
+E9860,Data Analysis,3,4,1
+E9861,Excel,3,3,0
+E9862,Java,1,3,2
+E9863,ML,1,4,3
+E9864,Java,3,3,0
+E9865,Python,3,3,0
+E9866,SQL,1,3,2
+E9867,Excel,1,4,3
+E9868,Excel,1,4,3
+E9869,Java,1,3,2
+E9870,SQL,1,3,2
+E9871,Data Analysis,3,3,0
+E9872,Java,2,4,2
+E9873,SQL,2,3,1
+E9874,ML,1,3,2
+E9875,ML,3,3,0
+E9876,Excel,2,3,1
+E9877,Data Analysis,1,3,2
+E9878,Java,3,3,0
+E9879,Python,1,3,2
+E9880,Python,3,3,0
+E9881,Python,1,3,2
+E9882,SQL,2,3,1
+E9883,Data Analysis,1,3,2
+E9884,Data Analysis,1,4,3
+E9885,Data Analysis,1,4,3
+E9886,Data Analysis,1,3,2
+E9887,Java,3,3,0
+E9888,Excel,1,3,2
+E9889,Data Analysis,2,3,1
+E9890,ML,1,4,3
+E9891,ML,1,4,3
+E9892,Python,3,3,0
+E9893,ML,2,3,1
+E9894,Java,3,4,1
+E9895,ML,3,3,0
+E9896,ML,1,3,2
+E9897,Excel,3,4,1
+E9898,SQL,3,3,0
+E9899,Python,3,3,0
+E9900,Excel,1,4,3
+E9901,Data Analysis,1,3,2
+E9902,ML,2,3,1
+E9903,Python,1,3,2
+E9904,ML,3,3,0
+E9905,Java,2,3,1
+E9906,SQL,1,3,2
+E9907,Data Analysis,3,3,0
+E9908,Excel,3,3,0
+E9909,Java,2,3,1
+E9910,ML,3,3,0
+E9911,Data Analysis,1,3,2
+E9912,Java,3,3,0
+E9913,SQL,2,3,1
+E9914,SQL,1,3,2
+E9915,ML,2,3,1
+E9916,Python,2,4,2
+E9917,Python,1,4,3
+E9918,Java,3,4,1
+E9919,Python,1,3,2
+E9920,Python,1,3,2
+E9921,SQL,3,3,0
+E9922,Java,3,3,0
+E9923,Excel,3,3,0
+E9924,ML,2,3,1
+E9925,Data Analysis,2,4,2
+E9926,Java,1,3,2
+E9927,Data Analysis,2,3,1
+E9928,Data Analysis,1,3,2
+E9929,ML,2,3,1
+E9930,Excel,2,3,1
+E9931,Python,1,3,2
+E9932,Data Analysis,3,3,0
+E9933,Python,3,3,0
+E9934,Java,1,3,2
+E9935,Python,3,3,0
+E9936,Excel,1,3,2
+E9937,ML,3,3,0
+E9938,Data Analysis,1,3,2
+E9939,Java,2,3,1
+E9940,Java,1,3,2
+E9941,SQL,3,4,1
+E9942,Data Analysis,3,4,1
+E9943,Java,1,3,2
+E9944,ML,2,4,2
+E9945,ML,3,3,0
+E9946,Excel,3,3,0
+E9947,Data Analysis,1,4,3
+E9948,Python,2,3,1
+E9949,ML,1,3,2
+E9950,Excel,2,3,1
+E9951,ML,2,3,1
+E9952,Excel,3,3,0
+E9953,Java,2,3,1
+E9954,Excel,1,3,2
+E9955,ML,2,4,2
+E9956,Python,3,3,0
+E9957,SQL,3,3,0
+E9958,SQL,2,3,1
+E9959,SQL,1,3,2
+E9960,Excel,3,3,0
+E9961,Java,3,4,1
+E9962,Python,2,3,1
+E9963,Excel,3,4,1
+E9964,Java,2,4,2
+E9965,Excel,3,3,0
+E9966,SQL,1,4,3
+E9967,Excel,2,4,2
+E9968,Excel,2,3,1
+E9969,Python,1,3,2
+E9970,Python,2,4,2
+E9971,Python,3,3,0
+E9972,Data Analysis,1,3,2
+E9973,Excel,3,3,0
+E9974,Excel,3,4,1
+E9975,Python,1,3,2
+E9976,SQL,3,3,0
+E9977,SQL,2,4,2
+E9978,Data Analysis,3,3,0
+E9979,Python,3,4,1
+E9980,Python,2,4,2
+E9981,Java,2,3,1
+E9982,Python,3,4,1
+E9983,Data Analysis,2,3,1
+E9984,Excel,3,3,0
+E9985,Python,3,3,0
+E9986,Excel,2,3,1
+E9987,Data Analysis,2,3,1
+E9988,Data Analysis,2,3,1
+E9989,Java,3,3,0
+E9990,SQL,3,3,0
+E9991,Data Analysis,3,3,0
+E9992,Java,1,4,3
+E9993,Python,1,3,2
+E9994,ML,2,3,1
+E9995,Data Analysis,1,3,2
+E9996,Data Analysis,2,4,2
+E9997,Java,1,3,2
+E9998,Data Analysis,2,3,1
+E9999,Excel,2,3,1
